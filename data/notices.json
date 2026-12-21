@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T11:20:28.553Z",
-  "count": 207,
+  "generated_at": "2026-12-21T20:35:26.421Z",
+  "count": 135,
   "notices": [
     {
       "id": "gh-401",
@@ -33,7 +33,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:17.208Z",
+      "fetched_at": "2026-12-21T20:31:37.079Z",
       "data_source_type": "file"
     },
     {
@@ -85,7 +85,7 @@
           "rent_note": "공고문 참조"
         }
       ],
-      "fetched_at": "2026-12-21T11:19:18.961Z",
+      "fetched_at": "2026-12-21T20:31:38.820Z",
       "data_source_type": "api"
     },
     {
@@ -362,7 +362,7 @@
           "rent_note": "공고문 참조"
         }
       ],
-      "fetched_at": "2026-12-21T11:20:00.596Z",
+      "fetched_at": "2026-12-21T20:32:20.226Z",
       "data_source_type": "api"
     },
     {
@@ -411,481 +411,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:20:09.623Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-apt-2026820015",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026820015",
-      "title": "시흥 거모 아테라(시흥거모 A-6BL) 신혼희망타운(공공분양)(본청약)",
-      "notice_type": "APT 분양",
-      "region_sido": "경기도",
-      "region_sigungu": null,
-      "address_detail": "경기도 시흥시 거모지구 내 A-6블록",
-      "household_count": 480,
-      "area_range": null,
-      "supply_kind": "분양",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-11-16",
-      "apply_end_date": "2026-11-27",
-      "announce_date": "2026-11-06",
-      "winner_date": "2026-12-08",
-      "move_in_date": "202909",
-      "contact_phone": "16615596",
-      "contact_address": "경기도 시흥시 거모지구 내 A-6블록",
-      "contact_note": "사업주체: 한국토지주택공사경기남부지역본부 · 시공사: 금호건설 주식회사",
-      "etc_note": "분양주택 · 신혼희망타운 · 국민",
-      "status": null,
-      "special_supply_tags": [
-        "1순위",
-        "2순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026820015&pblancNo=2026820015",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.893Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-apt-2026000598",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026000598",
-      "title": "고창 데시앙 2블록(공공분양)",
-      "notice_type": "APT 분양",
-      "region_sido": "전북",
-      "region_sigungu": null,
-      "address_detail": "전북특별자치도 고창군 덕산지구 도시개발구역 내 공동주택 BL2",
-      "household_count": 180,
-      "area_range": null,
-      "supply_kind": "분양",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-11-30",
-      "apply_end_date": "2026-12-02",
-      "announce_date": "2026-11-20",
-      "winner_date": "2026-12-08",
-      "move_in_date": "203002",
-      "contact_phone": "0635628881",
-      "contact_address": "전북특별자치도 고창군 덕산지구 도시개발구역 내 공동주택 BL2",
-      "contact_note": "사업주체: 전북개발공사 · 시공사: (주)태영건설",
-      "etc_note": "분양주택 · APT · 국민",
-      "status": null,
-      "special_supply_tags": [
-        "특별공급",
-        "1순위",
-        "2순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000598&pblancNo=2026000598",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.893Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-apt-2026000597",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026000597",
-      "title": "고창 데시앙 3블록(공공분양)",
-      "notice_type": "APT 분양",
-      "region_sido": "전북",
-      "region_sigungu": null,
-      "address_detail": "전북특별자치도 고창군 덕산지구 도시개발구역 내 공동주택 BL3",
-      "household_count": 531,
-      "area_range": null,
-      "supply_kind": "분양",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-11-30",
-      "apply_end_date": "2026-12-02",
-      "announce_date": "2026-11-20",
-      "winner_date": "2026-12-08",
-      "move_in_date": "203002",
-      "contact_phone": "0635628881",
-      "contact_address": "전북특별자치도 고창군 덕산지구 도시개발구역 내 공동주택 BL3",
-      "contact_note": "사업주체: 전북개발공사 · 시공사: (주)태영건설",
-      "etc_note": "분양주택 · APT · 국민",
-      "status": null,
-      "special_supply_tags": [
-        "특별공급",
-        "1순위",
-        "2순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000597&pblancNo=2026000597",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.893Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-apt-2026000596",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026000596",
-      "title": "고창 데시앙 2블록(민영)",
-      "notice_type": "APT 분양",
-      "region_sido": "전북",
-      "region_sigungu": null,
-      "address_detail": "전북특별자치도 고창군 덕산지구 도시개발구역 내 공동주택 BL2",
-      "household_count": 177,
-      "area_range": null,
-      "supply_kind": "분양",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-11-30",
-      "apply_end_date": "2026-12-02",
-      "announce_date": "2026-11-20",
-      "winner_date": "2026-12-08",
-      "move_in_date": "203002",
-      "contact_phone": "0635628881",
-      "contact_address": "전북특별자치도 고창군 덕산지구 도시개발구역 내 공동주택 BL2",
-      "contact_note": "사업주체: 전북개발공사 · 시공사: (주)태영건설",
-      "etc_note": "분양주택 · APT · 민영",
-      "status": null,
-      "special_supply_tags": [
-        "특별공급",
-        "1순위",
-        "2순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000596&pblancNo=2026000596",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.893Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-apt-2026000591",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026000591",
-      "title": "소사 휴먼빌",
-      "notice_type": "APT 분양",
-      "region_sido": "경기도",
-      "region_sigungu": null,
-      "address_detail": "경기도 부천시 소사구 소사본동 277-30번지 일원",
-      "household_count": 45,
-      "area_range": null,
-      "supply_kind": "분양",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-11-30",
-      "apply_end_date": "2026-12-02",
-      "announce_date": "2026-11-20",
-      "winner_date": "2026-12-08",
-      "move_in_date": "202805",
-      "contact_phone": "0326750022",
-      "contact_address": "경기도 부천시 소사구 소사본동 277-30번지 일원",
-      "contact_note": "사업주체: 소사본동277의30번지일원가로주택정비사업조합 · 시공사: 일신건영(주)",
-      "etc_note": "분양주택 · APT · 민영",
-      "status": null,
-      "special_supply_tags": [
-        "특별공급",
-        "1순위",
-        "2순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000591&pblancNo=2026000591",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.893Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-apt-2026000590",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026000590",
-      "title": "두산위브 시그니처 광양",
-      "notice_type": "APT 분양",
-      "region_sido": "전남",
-      "region_sigungu": null,
-      "address_detail": "전남광주통합특별시 광양시 중동 1294, 1294-1번지",
-      "household_count": 120,
-      "area_range": null,
-      "supply_kind": "분양",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-11-30",
-      "apply_end_date": "2026-12-02",
-      "announce_date": "2026-11-20",
-      "winner_date": "2026-12-08",
-      "move_in_date": "202808",
-      "contact_phone": "0617912691",
-      "contact_address": "전남광주통합특별시 광양시 중동 1294, 1294-1번지",
-      "contact_note": "사업주체: 광양중마주공지역주택조합 · 시공사: 두산건설 주식회사",
-      "etc_note": "분양주택 · APT · 민영",
-      "status": null,
-      "special_supply_tags": [
-        "특별공급",
-        "1순위",
-        "2순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000590&pblancNo=2026000590",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.893Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-apt-2026000510",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026000510",
-      "title": "연산역 수자인 센트리오",
-      "notice_type": "APT 분양",
-      "region_sido": "부산",
-      "region_sigungu": null,
-      "address_detail": "부산광역시 연제구 연산동 580-4번지 일원",
-      "household_count": 139,
-      "area_range": null,
-      "supply_kind": "분양",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-11-30",
-      "apply_end_date": "2026-12-02",
-      "announce_date": "2026-11-20",
-      "winner_date": "2026-12-08",
-      "move_in_date": "202912",
-      "contact_phone": "0518520335",
-      "contact_address": "부산광역시 연제구 연산동 580-4번지 일원",
-      "contact_note": "사업주체: 삼보아파트 가로주택정비사업조합 · 시공사: 주식회사 비에스한양",
-      "etc_note": "분양주택 · APT · 민영",
-      "status": null,
-      "special_supply_tags": [
-        "특별공급",
-        "1순위",
-        "2순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000510&pblancNo=2026000510",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.893Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-apt-2026000585",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026000585",
-      "title": "고양 한신더휴 퍼스트원",
-      "notice_type": "APT 분양",
-      "region_sido": "경기도",
-      "region_sigungu": null,
-      "address_detail": "경기도 고양시 덕양구 행신동 173-1번지 일원",
-      "household_count": 102,
-      "area_range": null,
-      "supply_kind": "분양",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-11-30",
-      "apply_end_date": "2026-12-02",
-      "announce_date": "2026-11-19",
-      "winner_date": "2026-12-09",
-      "move_in_date": "202905",
-      "contact_phone": "0231593428",
-      "contact_address": "경기도 고양시 덕양구 행신동 173-1번지 일원",
-      "contact_note": "사업주체: 행신2의1구역재건축정비사업조합 · 시공사: 한신공영 주식회사",
-      "etc_note": "분양주택 · APT · 민영",
-      "status": null,
-      "special_supply_tags": [
-        "특별공급",
-        "1순위",
-        "2순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000585&pblancNo=2026000585",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.893Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-apt-2026000575",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026000575",
-      "title": "왕숙 한신더휴 센텀(남양주 왕숙 A-17BL) 공공분양주택",
-      "notice_type": "APT 분양",
-      "region_sido": "경기도",
-      "region_sigungu": null,
-      "address_detail": "경기도 남양주시 진건읍 진관리 일원 남양주 왕숙 공공주택지구 A-17BL",
-      "household_count": 379,
-      "area_range": null,
-      "supply_kind": "분양",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-11-30",
-      "apply_end_date": "2026-12-02",
-      "announce_date": "2026-11-19",
-      "winner_date": "2026-12-08",
-      "move_in_date": "202907",
-      "contact_phone": "18336650",
-      "contact_address": "경기도 남양주시 진건읍 진관리 일원 남양주 왕숙 공공주택지구 A-17BL",
-      "contact_note": "사업주체: 한신공영(주) · 시공사: 한신공영(주),쌍용건설(주),(주)대승글로벌,(주)고덕종합건설,(주)지아이",
-      "etc_note": "분양주택 · APT · 국민",
-      "status": null,
-      "special_supply_tags": [
-        "특별공급",
-        "1순위",
-        "2순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000575&pblancNo=2026000575",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.893Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-apt-2026000521",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026000521",
-      "title": "더샵 천안라크원",
-      "notice_type": "APT 분양",
-      "region_sido": "충남",
-      "region_sigungu": null,
-      "address_detail": "충청남도 천안시 서북구 부대동 354번지 일원",
-      "household_count": 1032,
-      "area_range": null,
-      "supply_kind": "분양",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-11-30",
-      "apply_end_date": "2026-12-02",
-      "announce_date": "2026-11-19",
-      "winner_date": "2026-12-09",
-      "move_in_date": "203002",
-      "contact_phone": "16006833",
-      "contact_address": "충청남도 천안시 서북구 부대동 354번지 일원",
-      "contact_note": "사업주체: 신한자산신탁 주식회사 · 시공사: (주)포스코이앤씨",
-      "etc_note": "분양주택 · APT · 민영",
-      "status": null,
-      "special_supply_tags": [
-        "특별공급",
-        "1순위",
-        "2순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000521&pblancNo=2026000521",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.893Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-remndr-2026930047",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026930047",
-      "title": "청량리 롯데캐슬 하이루체",
-      "notice_type": "무순위·잔여세대",
-      "region_sido": "서울",
-      "region_sigungu": null,
-      "address_detail": "서울특별시 동대문구 청량리동 199번지 일원",
-      "household_count": 1,
-      "area_range": null,
-      "supply_kind": "무순위",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-02",
-      "apply_end_date": "2026-12-02",
-      "announce_date": "2026-11-26",
-      "winner_date": "2026-12-07",
-      "move_in_date": "202612",
-      "contact_phone": "0232955769",
-      "contact_address": "서울특별시 동대문구 청량리동 199번지 일원",
-      "contact_note": "사업주체: 청량리제7구역주택재개발정비사업조합",
-      "etc_note": "불법행위 재공급",
-      "status": null,
-      "special_supply_tags": [
-        "무순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930047&pblancNo=2026930047",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.907Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-opt-2026940267",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026940267",
-      "title": "달서자이 제니크",
-      "notice_type": "임의공급",
-      "region_sido": "대구",
-      "region_sigungu": null,
-      "address_detail": "대구광역시 달서구 본리동 661-9번지 일원",
-      "household_count": 10,
-      "area_range": null,
-      "supply_kind": "임의공급",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "20261202",
-      "apply_end_date": "20261202",
-      "announce_date": "20261130",
-      "winner_date": "20261207",
-      "move_in_date": "202702",
-      "contact_phone": "18332330",
-      "contact_address": "대구광역시 달서구 본리동 661-9번지 일원",
-      "contact_note": "사업주체: 교보자산신탁(주)",
-      "etc_note": "임의공급",
-      "status": null,
-      "special_supply_tags": [],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940267&pblancNo=2026940267",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.911Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-apt-2026000589",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026000589",
-      "title": "트리븐 가흥",
-      "notice_type": "APT 분양",
-      "region_sido": "경북",
-      "region_sigungu": null,
-      "address_detail": "경상북도 영주시 가흥동 1059-10 일원",
-      "household_count": 765,
-      "area_range": null,
-      "supply_kind": "분양",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-02",
-      "apply_end_date": "2026-12-04",
-      "announce_date": "2026-11-27",
-      "winner_date": "2026-12-10",
-      "move_in_date": "203002",
-      "contact_phone": "0546338898",
-      "contact_address": "경상북도 영주시 가흥동 1059-10 일원",
-      "contact_note": "사업주체: 한국자산신탁(주) · 시공사: 두산에너빌리티(주)",
-      "etc_note": "분양주택 · APT · 민영",
-      "status": null,
-      "special_supply_tags": [
-        "특별공급",
-        "1순위",
-        "2순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000589&pblancNo=2026000589",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.893Z",
+      "fetched_at": "2026-12-21T20:32:28.035Z",
       "data_source_type": "api"
     },
     {
@@ -918,686 +444,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.911Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-urbty-2026950089",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026950089",
-      "title": "청라 아크원 푸르지오",
-      "notice_type": "오피스텔·도시형·민간임대",
-      "region_sido": "인천",
-      "region_sigungu": null,
-      "address_detail": "인천광역시 서해구 청라동 86-1번지(인천경제자유구역 청라국제도시 M5BL)",
-      "household_count": 987,
-      "area_range": null,
-      "supply_kind": "임대",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-07",
-      "apply_end_date": "2026-12-07",
-      "announce_date": "2026-11-20",
-      "winner_date": "2026-12-11",
-      "move_in_date": "203108",
-      "contact_phone": "15516881",
-      "contact_address": "인천광역시 서해구 청라동 86-1번지(인천경제자유구역 청라국제도시 M5BL)",
-      "contact_note": "사업주체: (주)청라스마트시티",
-      "etc_note": "도시형/오피스텔/생활숙박시설/민간임대 · 오피스텔",
-      "status": null,
-      "special_supply_tags": [],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026950089&pblancNo=2026950089&houseSecd=02",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.906Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-remndr-2026930049",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026930049",
-      "title": "e편한세상 시흥장현 퍼스트베뉴",
-      "notice_type": "무순위·잔여세대",
-      "region_sido": "경기도",
-      "region_sigungu": null,
-      "address_detail": "경기도 시흥시 장현천로155(시흥장현 공공주택지구 B-10블록)",
-      "household_count": 1,
-      "area_range": null,
-      "supply_kind": "무순위",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-07",
-      "apply_end_date": "2026-12-07",
-      "announce_date": "2026-12-02",
-      "winner_date": "2026-12-10",
-      "move_in_date": "202703",
-      "contact_phone": "0313415336",
-      "contact_address": "경기도 시흥시 장현천로155(시흥장현 공공주택지구 B-10블록)",
-      "contact_note": "사업주체: 시흥도시공사",
-      "etc_note": "불법행위 재공급",
-      "status": null,
-      "special_supply_tags": [
-        "특별공급",
-        "무순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930049&pblancNo=2026930049",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.907Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-remndr-2026910313",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026910313",
-      "title": "아크메르 동탄 99",
-      "notice_type": "무순위·잔여세대",
-      "region_sido": "경기도",
-      "region_sigungu": null,
-      "address_detail": "경기도 화성특례시 동탄구 반송동 99번지[동탄(1) M1-2-2블록]",
-      "household_count": 371,
-      "area_range": null,
-      "supply_kind": "무순위",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-07",
-      "apply_end_date": "2026-12-07",
-      "announce_date": "2026-12-02",
-      "winner_date": "2026-12-10",
-      "move_in_date": "203201",
-      "contact_phone": "15228111",
-      "contact_address": "경기도 화성특례시 동탄구 반송동 99번지[동탄(1) M1-2-2블록]",
-      "contact_note": "사업주체: 케이비부동산신탁(주)",
-      "etc_note": "무순위",
-      "status": null,
-      "special_supply_tags": [
-        "무순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910313&pblancNo=2026910313",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.907Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-remndr-2026910312",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026910312",
-      "title": "아크메르 동탄 95",
-      "notice_type": "무순위·잔여세대",
-      "region_sido": "경기도",
-      "region_sigungu": null,
-      "address_detail": "경기도 화성특례시 동탄구 반송동 95번지[동탄(1) M1-1-2블록]",
-      "household_count": 182,
-      "area_range": null,
-      "supply_kind": "무순위",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-07",
-      "apply_end_date": "2026-12-07",
-      "announce_date": "2026-12-02",
-      "winner_date": "2026-12-10",
-      "move_in_date": "203201",
-      "contact_phone": "15228111",
-      "contact_address": "경기도 화성특례시 동탄구 반송동 95번지[동탄(1) M1-1-2블록]",
-      "contact_note": "사업주체: 케이비부동산신탁(주)",
-      "etc_note": "무순위",
-      "status": null,
-      "special_supply_tags": [
-        "무순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910312&pblancNo=2026910312",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.907Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-urbty-2026950100",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026950100",
-      "title": "호반써밋 에디션 위례",
-      "notice_type": "오피스텔·도시형·민간임대",
-      "region_sido": "경기도",
-      "region_sigungu": null,
-      "address_detail": "경기도 하남시 학암동 648, 648-1 일원 (위례택지개발지구 일반상업용지 9-1, 9-2BL)",
-      "household_count": 576,
-      "area_range": null,
-      "supply_kind": "임대",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-08",
-      "apply_end_date": "2026-12-08",
-      "announce_date": "2026-12-03",
-      "winner_date": "2026-12-11",
-      "move_in_date": "203102",
-      "contact_phone": "0260107900",
-      "contact_address": "경기도 하남시 학암동 648, 648-1 일원 (위례택지개발지구 일반상업용지 9-1, 9-2BL)",
-      "contact_note": "사업주체: (주)호반건설",
-      "etc_note": "도시형/오피스텔/생활숙박시설/민간임대 · 오피스텔",
-      "status": null,
-      "special_supply_tags": [],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026950100&pblancNo=2026950100&houseSecd=02",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.906Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-remndr-2026910308",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026910308",
-      "title": "화성 향남 롯데캐슬 시그니처",
-      "notice_type": "무순위·잔여세대",
-      "region_sido": "경기도",
-      "region_sigungu": null,
-      "address_detail": "경기도 화성시 만세구 향남읍 상신리 산 13-13 일원",
-      "household_count": 37,
-      "area_range": null,
-      "supply_kind": "무순위",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-08",
-      "apply_end_date": "2026-12-08",
-      "announce_date": "2026-12-02",
-      "winner_date": "2026-12-11",
-      "move_in_date": "202912",
-      "contact_phone": "15511542",
-      "contact_address": "경기도 화성시 만세구 향남읍 상신리 산 13-13 일원",
-      "contact_note": "사업주체: 신영부동산신탁 주식회사",
-      "etc_note": "무순위",
-      "status": null,
-      "special_supply_tags": [
-        "무순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910308&pblancNo=2026910308",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.907Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-apt-2026000592",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026000592",
-      "title": "경북도청 푸르지오 퍼스티온",
-      "notice_type": "APT 분양",
-      "region_sido": "경북",
-      "region_sigungu": null,
-      "address_detail": "경상북도 예천군 호명읍 경북도청신도시 2단계 B-10BL ",
-      "household_count": 1165,
-      "area_range": null,
-      "supply_kind": "분양",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-07",
-      "apply_end_date": "2026-12-09",
-      "announce_date": "2026-11-27",
-      "winner_date": "2026-12-15",
-      "move_in_date": "202908",
-      "contact_phone": "0548581165",
-      "contact_address": "경상북도 예천군 호명읍 경북도청신도시 2단계 B-10BL ",
-      "contact_note": "사업주체: (주)대우건설,중흥건설(주),제일건설(주) · 시공사: (주)대우건설",
-      "etc_note": "분양주택 · APT · 민영",
-      "status": null,
-      "special_supply_tags": [
-        "특별공급",
-        "1순위",
-        "2순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000592&pblancNo=2026000592",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.893Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-apt-2026000588",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026000588",
-      "title": "일광 THE S",
-      "notice_type": "APT 분양",
-      "region_sido": "부산",
-      "region_sigungu": null,
-      "address_detail": "부산광역시 기장군 일광읍 이천리 345-1번지 일원",
-      "household_count": 1968,
-      "area_range": null,
-      "supply_kind": "분양",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-07",
-      "apply_end_date": "2026-12-09",
-      "announce_date": "2026-11-27",
-      "winner_date": "2026-12-15",
-      "move_in_date": "202907",
-      "contact_phone": "0517461010",
-      "contact_address": "부산광역시 기장군 일광읍 이천리 345-1번지 일원",
-      "contact_note": "사업주체: (주)동일스위트 · 시공사: (주)동일스위트",
-      "etc_note": "분양주택 · APT · 민영",
-      "status": null,
-      "special_supply_tags": [
-        "특별공급",
-        "1순위",
-        "2순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000588&pblancNo=2026000588",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.893Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-apt-2026000574",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026000574",
-      "title": "송도 대광로제비앙 모아엘가",
-      "notice_type": "APT 분양",
-      "region_sido": "인천",
-      "region_sigungu": null,
-      "address_detail": "인천광역시 연수구 송도동 544 (송도국제도시 11공구 RC2BL)",
-      "household_count": 592,
-      "area_range": null,
-      "supply_kind": "분양",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-07",
-      "apply_end_date": "2026-12-09",
-      "announce_date": "2026-11-27",
-      "winner_date": "2026-12-15",
-      "move_in_date": "203001",
-      "contact_phone": "15513300",
-      "contact_address": "인천광역시 연수구 송도동 544 (송도국제도시 11공구 RC2BL)",
-      "contact_note": "사업주체: 주식회사 대광 에이엠씨,한아건설주식회사 · 시공사: 주식회사 대광건영,모아건설산업(주)",
-      "etc_note": "분양주택 · APT · 민영",
-      "status": null,
-      "special_supply_tags": [
-        "특별공급",
-        "1순위",
-        "2순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000574&pblancNo=2026000574",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.893Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-apt-2026000573",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026000573",
-      "title": "세종스마트시티 엘 수자인(행정중심복합도시 5-1생활권 L11블록, 꽃나루마을 28단지)",
-      "notice_type": "APT 분양",
-      "region_sido": "세종",
-      "region_sigungu": null,
-      "address_detail": "세종특별자치시 합강동 40번지 일원(행정중심복합도시 5-1생활권 L11BL)",
-      "household_count": 507,
-      "area_range": null,
-      "supply_kind": "분양",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-07",
-      "apply_end_date": "2026-12-09",
-      "announce_date": "2026-11-27",
-      "winner_date": "2026-12-16",
-      "move_in_date": "202911",
-      "contact_phone": "18662122",
-      "contact_address": "세종특별자치시 합강동 40번지 일원(행정중심복합도시 5-1생활권 L11BL)",
-      "contact_note": "사업주체: 우리자산신탁 주식회사 · 시공사: 주식회사 비에스한양",
-      "etc_note": "분양주택 · APT · 민영",
-      "status": null,
-      "special_supply_tags": [
-        "특별공급",
-        "1순위",
-        "2순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000573&pblancNo=2026000573",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.893Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-apt-2026000572",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026000572",
-      "title": "세종스마트시티 엘 수자인(행정중심복합도시 5-1생활권 L8블록, 꽃나루마을 26단지)",
-      "notice_type": "APT 분양",
-      "region_sido": "세종",
-      "region_sigungu": null,
-      "address_detail": "세종특별자치시 합강동 산74-1번지 일원(행정중심복합도시 5-1생활권 L8BL)",
-      "household_count": 218,
-      "area_range": null,
-      "supply_kind": "분양",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-07",
-      "apply_end_date": "2026-12-09",
-      "announce_date": "2026-11-27",
-      "winner_date": "2026-12-17",
-      "move_in_date": "202905",
-      "contact_phone": "18662122",
-      "contact_address": "세종특별자치시 합강동 산74-1번지 일원(행정중심복합도시 5-1생활권 L8BL)",
-      "contact_note": "사업주체: 우리자산신탁 주식회사 · 시공사: 주식회사 비에스한양",
-      "etc_note": "분양주택 · APT · 민영",
-      "status": null,
-      "special_supply_tags": [
-        "특별공급",
-        "1순위",
-        "2순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000572&pblancNo=2026000572",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.893Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-apt-2026000571",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026000571",
-      "title": "세종스마트시티 엘 수자인(행정중심복합도시 5-1생활권 L7블록, 꽃나루마을 24단지)",
-      "notice_type": "APT 분양",
-      "region_sido": "세종",
-      "region_sigungu": null,
-      "address_detail": "세종특별자치시 합강동 산74-1번지 일원(행정중심복합도시 5-1생활권 L7BL)",
-      "household_count": 648,
-      "area_range": null,
-      "supply_kind": "분양",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-07",
-      "apply_end_date": "2026-12-09",
-      "announce_date": "2026-11-27",
-      "winner_date": "2026-12-15",
-      "move_in_date": "202910",
-      "contact_phone": "18662122",
-      "contact_address": "세종특별자치시 합강동 산74-1번지 일원(행정중심복합도시 5-1생활권 L7BL)",
-      "contact_note": "사업주체: 우리자산신탁 주식회사 · 시공사: 주식회사 비에스한양",
-      "etc_note": "분양주택 · APT · 민영",
-      "status": null,
-      "special_supply_tags": [
-        "특별공급",
-        "1순위",
-        "2순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000571&pblancNo=2026000571",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.893Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-apt-2026000570",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026000570",
-      "title": "세종스마트시티 엘 수자인(행정중심복합도시 5-1생활권 L6블록, 꽃나루마을 16단지)",
-      "notice_type": "APT 분양",
-      "region_sido": "세종",
-      "region_sigungu": null,
-      "address_detail": "세종특별자치시 합강동 171-3번지 일원 (행정중심복합도시 5-1생활권 L6BL)",
-      "household_count": 818,
-      "area_range": null,
-      "supply_kind": "분양",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-07",
-      "apply_end_date": "2026-12-09",
-      "announce_date": "2026-11-27",
-      "winner_date": "2026-12-15",
-      "move_in_date": "203001",
-      "contact_phone": "18662122",
-      "contact_address": "세종특별자치시 합강동 171-3번지 일원 (행정중심복합도시 5-1생활권 L6BL)",
-      "contact_note": "사업주체: 우리자산신탁 주식회사 · 시공사: 주식회사 비에스한양",
-      "etc_note": "분양주택 · APT · 민영",
-      "status": null,
-      "special_supply_tags": [
-        "특별공급",
-        "1순위",
-        "2순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000570&pblancNo=2026000570",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.893Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-apt-2026000568",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026000568",
-      "title": "사천선인지구 S4블록(한림풀에버)",
-      "notice_type": "APT 분양",
-      "region_sido": "경남",
-      "region_sigungu": null,
-      "address_detail": "경상남도 사천시 사천선인 공공주택지구 S-4BL",
-      "household_count": 562,
-      "area_range": null,
-      "supply_kind": "분양",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-07",
-      "apply_end_date": "2026-12-09",
-      "announce_date": "2026-11-26",
-      "winner_date": "2026-12-15",
-      "move_in_date": "202911",
-      "contact_phone": "0558549600",
-      "contact_address": "경상남도 사천시 사천선인 공공주택지구 S-4BL",
-      "contact_note": "사업주체: 한림건설(주) · 시공사: 한림건설(주)",
-      "etc_note": "분양주택 · APT · 민영",
-      "status": null,
-      "special_supply_tags": [
-        "특별공급",
-        "1순위",
-        "2순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000568&pblancNo=2026000568",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.893Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-remndr-2026910310",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026910310",
-      "title": "계양신도시 카이브 유보라(AC3BL)",
-      "notice_type": "무순위·잔여세대",
-      "region_sido": "인천",
-      "region_sigungu": null,
-      "address_detail": "인천광역시 계양구 동양동 458-3번지 일원 (인천계양 테크노밸리 공공주택지구 AC3블록)",
-      "household_count": 190,
-      "area_range": null,
-      "supply_kind": "무순위",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-09",
-      "apply_end_date": "2026-12-09",
-      "announce_date": "2026-12-04",
-      "winner_date": "2026-12-14",
-      "move_in_date": "202908",
-      "contact_phone": "18000320",
-      "contact_address": "인천광역시 계양구 동양동 458-3번지 일원 (인천계양 테크노밸리 공공주택지구 AC3블록)",
-      "contact_note": "사업주체: (주)반도건설",
-      "etc_note": "무순위",
-      "status": null,
-      "special_supply_tags": [
-        "무순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910310&pblancNo=2026910310",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.907Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-remndr-2026910309",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026910309",
-      "title": "계양신도시 카이브 유보라(AC4BL)",
-      "notice_type": "무순위·잔여세대",
-      "region_sido": "인천",
-      "region_sigungu": null,
-      "address_detail": "인천광역시 계양구 동양동 420-3번지 일원 (인천계양 테크노밸리 공공주택지구 AC4블록)",
-      "household_count": 176,
-      "area_range": null,
-      "supply_kind": "무순위",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-09",
-      "apply_end_date": "2026-12-09",
-      "announce_date": "2026-12-04",
-      "winner_date": "2026-12-14",
-      "move_in_date": "202908",
-      "contact_phone": "18000320",
-      "contact_address": "인천광역시 계양구 동양동 420-3번지 일원 (인천계양 테크노밸리 공공주택지구 AC4블록)",
-      "contact_note": "사업주체: (주)반도건설",
-      "etc_note": "무순위",
-      "status": null,
-      "special_supply_tags": [
-        "무순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910309&pblancNo=2026910309",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.907Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-apt-2026000612",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026000612",
-      "title": "용인반도체클러스터 동일하이빌 파크밸리 2단지(D1-2블록)",
-      "notice_type": "APT 분양",
-      "region_sido": "경기도",
-      "region_sigungu": null,
-      "address_detail": "경기도 용인시 처인구 원삼면 용인 반도체 클러스터 일반산업단지 D1-2BL",
-      "household_count": 661,
-      "area_range": null,
-      "supply_kind": "분양",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-07",
-      "apply_end_date": "2026-12-10",
-      "announce_date": "2026-11-27",
-      "winner_date": "2026-12-16",
-      "move_in_date": "202905",
-      "contact_phone": "15330589",
-      "contact_address": "경기도 용인시 처인구 원삼면 용인 반도체 클러스터 일반산업단지 D1-2BL",
-      "contact_note": "사업주체: (주)디케이이엔씨 · 시공사: (주)동일토건",
-      "etc_note": "분양주택 · APT · 민영",
-      "status": null,
-      "special_supply_tags": [
-        "특별공급",
-        "1순위",
-        "2순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000612&pblancNo=2026000612",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.893Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-apt-2026000611",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026000611",
-      "title": "병점복합타운 주복1블록 공공분양",
-      "notice_type": "APT 분양",
-      "region_sido": "경기도",
-      "region_sigungu": null,
-      "address_detail": "경기도 화성시 병점구 병점동, 진안동 일원 병점복합타운 내 주복1블록",
-      "household_count": 726,
-      "area_range": null,
-      "supply_kind": "분양",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-07",
-      "apply_end_date": "2026-12-10",
-      "announce_date": "2026-11-26",
-      "winner_date": "2026-12-23",
-      "move_in_date": "203006",
-      "contact_phone": "03180777989",
-      "contact_address": "경기도 화성시 병점구 병점동, 진안동 일원 병점복합타운 내 주복1블록",
-      "contact_note": "사업주체: 한국토지주택공사 경기남부지역본부 · 시공사: (주)태왕이앤씨,우경건설(주), 토브디엔씨(주)",
-      "etc_note": "분양주택 · APT · 국민",
-      "status": null,
-      "special_supply_tags": [
-        "1순위",
-        "2순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000611&pblancNo=2026000611",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.893Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-urbty-2026950101",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026950101",
-      "title": "에르노 플레이스 위례",
-      "notice_type": "오피스텔·도시형·민간임대",
-      "region_sido": "경기도",
-      "region_sigungu": null,
-      "address_detail": "경기도 성남시 수정구 복정1 공공주택지구 업무1-2BL(복정동 195, 196, 197번지 일원)",
-      "household_count": 142,
-      "area_range": null,
-      "supply_kind": "임대",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-09",
-      "apply_end_date": "2026-12-10",
-      "announce_date": "2026-12-03",
-      "winner_date": "2026-12-15",
-      "move_in_date": "203001",
-      "contact_phone": "0222223955",
-      "contact_address": "경기도 성남시 수정구 복정1 공공주택지구 업무1-2BL(복정동 195, 196, 197번지 일원)",
-      "contact_note": "사업주체: 주식회사 리원개발",
-      "etc_note": "도시형/오피스텔/생활숙박시설/민간임대 · 오피스텔",
-      "status": null,
-      "special_supply_tags": [],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026950101&pblancNo=2026950101&houseSecd=02",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.906Z",
+      "fetched_at": "2026-12-21T20:31:35.792Z",
       "data_source_type": "api"
     },
     {
@@ -1630,112 +477,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.911Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-remndr-2026910315",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026910315",
-      "title": "중앙하이츠 구성 플랫폼시티",
-      "notice_type": "무순위·잔여세대",
-      "region_sido": "경기도",
-      "region_sigungu": null,
-      "address_detail": "경기도 용인시 기흥구 마북동 298-1번지 일원",
-      "household_count": 21,
-      "area_range": null,
-      "supply_kind": "무순위",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-14",
-      "apply_end_date": "2026-12-14",
-      "announce_date": "2026-12-09",
-      "winner_date": "2026-12-17",
-      "move_in_date": "202806",
-      "contact_phone": "18991008",
-      "contact_address": "경기도 용인시 기흥구 마북동 298-1번지 일원",
-      "contact_note": "사업주체: 마북동298의1번지일원가로주택정비사업조합",
-      "etc_note": "무순위",
-      "status": null,
-      "special_supply_tags": [
-        "무순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910315&pblancNo=2026910315",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.907Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-remndr-2026910321",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026910321",
-      "title": "청라 아크원 푸르지오",
-      "notice_type": "무순위·잔여세대",
-      "region_sido": "인천",
-      "region_sigungu": null,
-      "address_detail": "인천광역시 서해구 청라동 86-1번지 (청라국제업무단지 M5BL)",
-      "household_count": 324,
-      "area_range": null,
-      "supply_kind": "무순위",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-14",
-      "apply_end_date": "2026-12-14",
-      "announce_date": "2026-12-08",
-      "winner_date": "2026-12-17",
-      "move_in_date": "203108",
-      "contact_phone": "15516881",
-      "contact_address": "인천광역시 서해구 청라동 86-1번지 (청라국제업무단지 M5BL)",
-      "contact_note": "사업주체: (주)청라스마트시티",
-      "etc_note": "무순위",
-      "status": null,
-      "special_supply_tags": [
-        "무순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910321&pblancNo=2026910321",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.907Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-remndr-2026910320",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026910320",
-      "title": "평택 고덕 우미 린 더 프리미어",
-      "notice_type": "무순위·잔여세대",
-      "region_sido": "경기도",
-      "region_sigungu": null,
-      "address_detail": "경기도 평택시 고덕 국제화계획지구 내 Abc-33블록",
-      "household_count": 5,
-      "area_range": null,
-      "supply_kind": "무순위",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-14",
-      "apply_end_date": "2026-12-14",
-      "announce_date": "2026-12-08",
-      "winner_date": "2026-12-17",
-      "move_in_date": "202905",
-      "contact_phone": "0316661003",
-      "contact_address": "경기도 평택시 고덕 국제화계획지구 내 Abc-33블록",
-      "contact_note": "사업주체: 우미건설(주),지에스건설(주),이에스아이주식회사",
-      "etc_note": "무순위",
-      "status": null,
-      "special_supply_tags": [
-        "무순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910320&pblancNo=2026910320",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.907Z",
+      "fetched_at": "2026-12-21T20:31:35.792Z",
       "data_source_type": "api"
     },
     {
@@ -1768,7 +510,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.911Z",
+      "fetched_at": "2026-12-21T20:31:35.792Z",
       "data_source_type": "api"
     },
     {
@@ -1801,7 +543,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.911Z",
+      "fetched_at": "2026-12-21T20:31:35.792Z",
       "data_source_type": "api"
     },
     {
@@ -1834,181 +576,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.911Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-apt-2026000619",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026000619",
-      "title": "용인 양지 서희스타힐스 하이뷰(조합원취소분)(2회차)",
-      "notice_type": "APT 분양",
-      "region_sido": "경기도",
-      "region_sigungu": null,
-      "address_detail": "경기도 용인시 처인구 양지읍 양지리 산105-8번지 일원",
-      "household_count": 5,
-      "area_range": null,
-      "supply_kind": "분양",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-14",
-      "apply_end_date": "2026-12-15",
-      "announce_date": "2026-12-03",
-      "winner_date": "2026-12-21",
-      "move_in_date": "203009",
-      "contact_phone": "15447885",
-      "contact_address": "경기도 용인시 처인구 양지읍 양지리 산105-8번지 일원",
-      "contact_note": "사업주체: 양지지구 2블럭 지역주택조합 · 시공사: (주)서희건설",
-      "etc_note": "분양주택 · APT · 민영",
-      "status": null,
-      "special_supply_tags": [
-        "1순위",
-        "2순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000619&pblancNo=2026000619",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.893Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-urbty-2026950102",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026950102",
-      "title": "왕십리역 어반홈스 A동",
-      "notice_type": "오피스텔·도시형·민간임대",
-      "region_sido": "서울",
-      "region_sigungu": null,
-      "address_detail": "서울특별시 성동구 도선동 114,115번지",
-      "household_count": 17,
-      "area_range": null,
-      "supply_kind": "임대",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-09",
-      "apply_end_date": "2026-12-15",
-      "announce_date": "2026-12-04",
-      "winner_date": "2026-12-18",
-      "move_in_date": "202612",
-      "contact_phone": "16681252",
-      "contact_address": "서울특별시 성동구 도선동 114,115번지",
-      "contact_note": "사업주체: 교보자산신탁(주)",
-      "etc_note": "도시형/오피스텔/생활숙박시설/민간임대 · 오피스텔",
-      "status": null,
-      "special_supply_tags": [],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026950102&pblancNo=2026950102&houseSecd=02",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.906Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-remndr-2026910319",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026910319",
-      "title": "남춘천 센트레빌",
-      "notice_type": "무순위·잔여세대",
-      "region_sido": "강원",
-      "region_sigungu": null,
-      "address_detail": "강원특별자치도 춘천시 효자동 681-12 일원",
-      "household_count": 119,
-      "area_range": null,
-      "supply_kind": "무순위",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-15",
-      "apply_end_date": "2026-12-15",
-      "announce_date": "2026-12-10",
-      "winner_date": "2026-12-18",
-      "move_in_date": "203010",
-      "contact_phone": "0332533000",
-      "contact_address": "강원특별자치도 춘천시 효자동 681-12 일원",
-      "contact_note": "사업주체: (주)케이티에스테이트",
-      "etc_note": "무순위",
-      "status": null,
-      "special_supply_tags": [
-        "무순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910319&pblancNo=2026910319",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.907Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-remndr-2026910316",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026910316",
-      "title": "연산 센텀 월드메르디앙",
-      "notice_type": "무순위·잔여세대",
-      "region_sido": "부산",
-      "region_sigungu": null,
-      "address_detail": "부산광역시 연제구 연산동 418-8(외1필지)",
-      "household_count": 10,
-      "area_range": null,
-      "supply_kind": "무순위",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-15",
-      "apply_end_date": "2026-12-15",
-      "announce_date": "2026-12-10",
-      "winner_date": "2026-12-18",
-      "move_in_date": "202904",
-      "contact_phone": "0517580900",
-      "contact_address": "부산광역시 연제구 연산동 418-8(외1필지)",
-      "contact_note": "사업주체: 연산동태광맨션가로주택정비사업조합",
-      "etc_note": "무순위",
-      "status": null,
-      "special_supply_tags": [
-        "무순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910316&pblancNo=2026910316",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.907Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-remndr-2026910314",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026910314",
-      "title": "천왕역 모아엘가 트레뷰(12차)",
-      "notice_type": "무순위·잔여세대",
-      "region_sido": "서울",
-      "region_sigungu": null,
-      "address_detail": "서울특별시 구로구 오리로 1165",
-      "household_count": 18,
-      "area_range": null,
-      "supply_kind": "무순위",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-15",
-      "apply_end_date": "2026-12-15",
-      "announce_date": "2026-12-10",
-      "winner_date": "2026-12-18",
-      "move_in_date": "202703",
-      "contact_phone": "0269511232",
-      "contact_address": "서울특별시 구로구 오리로 1165",
-      "contact_note": "사업주체: 주식회사 이레에이치앤씨",
-      "etc_note": "무순위",
-      "status": null,
-      "special_supply_tags": [
-        "무순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910314&pblancNo=2026910314",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.907Z",
+      "fetched_at": "2026-12-21T20:31:35.792Z",
       "data_source_type": "api"
     },
     {
@@ -2041,7 +609,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.911Z",
+      "fetched_at": "2026-12-21T20:31:35.792Z",
       "data_source_type": "api"
     },
     {
@@ -2110,42 +678,7 @@
           "rent_note": "공고문 참조"
         }
       ],
-      "fetched_at": "2026-12-21T11:20:03.663Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-remndr-2026910317",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026910317",
-      "title": "형곡 센트럴 아테라",
-      "notice_type": "무순위·잔여세대",
-      "region_sido": "경북",
-      "region_sigungu": null,
-      "address_detail": "경상북도 구미시 형곡동 141-11번지 외 3필지",
-      "household_count": 72,
-      "area_range": null,
-      "supply_kind": "무순위",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-16",
-      "apply_end_date": "2026-12-16",
-      "announce_date": "2026-12-11",
-      "winner_date": "2026-12-21",
-      "move_in_date": "202812",
-      "contact_phone": "15513315",
-      "contact_address": "경상북도 구미시 형곡동 141-11번지 외 3필지",
-      "contact_note": "사업주체: 형곡3주공재건축정비사업조합",
-      "etc_note": "무순위",
-      "status": null,
-      "special_supply_tags": [
-        "무순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910317&pblancNo=2026910317",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.907Z",
+      "fetched_at": "2026-12-21T20:32:22.983Z",
       "data_source_type": "api"
     },
     {
@@ -2214,118 +747,7 @@
       "unit_types": [
         {}
       ],
-      "fetched_at": "2026-12-21T11:20:04.059Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-apt-2026000595",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026000595",
-      "title": "용인반도체클러스터 라온프라이빗 파크원",
-      "notice_type": "APT 분양",
-      "region_sido": "경기도",
-      "region_sigungu": null,
-      "address_detail": "경기도 용인시 처인구 원삼면 용인반도체클러스터 일반산업단지 D2BL",
-      "household_count": 564,
-      "area_range": null,
-      "supply_kind": "분양",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-14",
-      "apply_end_date": "2026-12-17",
-      "announce_date": "2026-12-04",
-      "winner_date": "2026-12-23",
-      "move_in_date": "202908",
-      "contact_phone": "15333262",
-      "contact_address": "경기도 용인시 처인구 원삼면 용인반도체클러스터 일반산업단지 D2BL",
-      "contact_note": "사업주체: 코리아신탁(주) · 시공사: 라온건설(주)",
-      "etc_note": "분양주택 · APT · 민영",
-      "status": null,
-      "special_supply_tags": [
-        "특별공급",
-        "1순위",
-        "2순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000595&pblancNo=2026000595",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.893Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-apt-2026000547",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026000547",
-      "title": "서초 롯데캐슬 아트팰리스",
-      "notice_type": "APT 분양",
-      "region_sido": "서울",
-      "region_sigungu": null,
-      "address_detail": "서울특별시 서초구 서초동 1448번지",
-      "household_count": 146,
-      "area_range": null,
-      "supply_kind": "분양",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-14",
-      "apply_end_date": "2026-12-17",
-      "announce_date": "2026-12-03",
-      "winner_date": "2026-12-23",
-      "move_in_date": "202702",
-      "contact_phone": "15518567",
-      "contact_address": "서울특별시 서초구 서초동 1448번지",
-      "contact_note": "사업주체: 주식회사 하나자산신탁 · 시공사: 롯데건설(주)",
-      "etc_note": "분양주택 · APT · 민영",
-      "status": null,
-      "special_supply_tags": [
-        "특별공급",
-        "1순위",
-        "2순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000547&pblancNo=2026000547",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.893Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-apt-2026000618",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026000618",
-      "title": "의왕역 한신더휴(조합원 취소분)",
-      "notice_type": "APT 분양",
-      "region_sido": "경기도",
-      "region_sigungu": null,
-      "address_detail": "경기도 의왕시 삼동 244-1번지 일원",
-      "household_count": 16,
-      "area_range": null,
-      "supply_kind": "분양",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-14",
-      "apply_end_date": "2026-12-17",
-      "announce_date": "2026-12-02",
-      "winner_date": "2026-12-23",
-      "move_in_date": "202906",
-      "contact_phone": "15660879",
-      "contact_address": "경기도 의왕시 삼동 244-1번지 일원",
-      "contact_note": "사업주체: 우성4차아파트 및 주변가로주택정비사업조합 · 시공사: 한신공영(주)",
-      "etc_note": "분양주택 · APT · 민영",
-      "status": null,
-      "special_supply_tags": [
-        "특별공급",
-        "1순위",
-        "2순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000618&pblancNo=2026000618",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.893Z",
+      "fetched_at": "2026-12-21T20:32:23.325Z",
       "data_source_type": "api"
     },
     {
@@ -2364,7 +786,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:51.095Z",
+      "fetched_at": "2026-12-21T20:32:10.248Z",
       "data_source_type": "scrape"
     },
     {
@@ -2449,7 +871,7 @@
         {},
         {}
       ],
-      "fetched_at": "2026-12-21T11:19:52.750Z",
+      "fetched_at": "2026-12-21T20:32:12.677Z",
       "data_source_type": "api"
     },
     {
@@ -2534,388 +956,8 @@
         {},
         {}
       ],
-      "fetched_at": "2026-12-21T11:19:53.279Z",
+      "fetched_at": "2026-12-21T20:32:13.145Z",
       "data_source_type": "api"
-    },
-    {
-      "id": "reb-apt-2026000621",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026000621",
-      "title": "의정부법조타운지구 S1블록 공공분양주택",
-      "notice_type": "APT 분양",
-      "region_sido": "경기도",
-      "region_sigungu": null,
-      "address_detail": "경기도 의정부시 고산동 698번지 일원 의정부법조타운 공공주택지구 내 S1블록",
-      "household_count": 354,
-      "area_range": null,
-      "supply_kind": "분양",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-15",
-      "apply_end_date": "2026-12-18",
-      "announce_date": "2026-12-04",
-      "winner_date": "2027-01-06",
-      "move_in_date": "203008",
-      "contact_phone": "0315282224",
-      "contact_address": "경기도 의정부시 고산동 698번지 일원 의정부법조타운 공공주택지구 내 S1블록",
-      "contact_note": "사업주체: 한국토지주택공사 경기북부지역본부 · 시공사: 남광토건(주), 경안종합건설(주), (주)창조종합건설",
-      "etc_note": "분양주택 · APT · 국민",
-      "status": null,
-      "special_supply_tags": [
-        "1순위",
-        "2순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000621&pblancNo=2026000621",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.893Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-apt-2026000617",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026000617",
-      "title": "의정부법조타운지구 S3블록 공공분양주택",
-      "notice_type": "APT 분양",
-      "region_sido": "경기도",
-      "region_sigungu": null,
-      "address_detail": "경기도 의정부시 고산동 536번지 일원 의정부법조타운 공공주택지구 내 S3블록",
-      "household_count": 544,
-      "area_range": null,
-      "supply_kind": "분양",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-15",
-      "apply_end_date": "2026-12-18",
-      "announce_date": "2026-12-04",
-      "winner_date": "2027-01-05",
-      "move_in_date": "203001",
-      "contact_phone": "0315282224",
-      "contact_address": "경기도 의정부시 고산동 536번지 일원 의정부법조타운 공공주택지구 내 S3블록",
-      "contact_note": "사업주체: 한국토지주택공사 경기북부지역본부 · 시공사: 디엘건설 주식회사, (주) 대림",
-      "etc_note": "분양주택 · APT · 국민",
-      "status": null,
-      "special_supply_tags": [
-        "1순위",
-        "2순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000617&pblancNo=2026000617",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.893Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "gh-scrape-931-0",
-      "source_agency": "GH",
-      "source_notice_id": "931",
-      "title": "[정정공고] e편한세상초지역센트럴포레(59형) 장기전세주택 예비입주자 모집",
-      "notice_type": "장기전세",
-      "region_sido": "경기도",
-      "region_sigungu": "[정정공고] e편한세상초지역센트럴포레(59형) 장기전세주택 예비입주자 모집",
-      "address_detail": "경기도 안산시 단원구 원곡동 1002 (원곡동, e편한세상 초지역 센트럴포레)",
-      "household_count": 8,
-      "area_range": "59.974 ~ 59.974",
-      "supply_kind": null,
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": null,
-      "apply_end_date": "2026-12-21",
-      "announce_date": "2026-12-11",
-      "winner_date": null,
-      "move_in_date": null,
-      "contact_phone": null,
-      "contact_address": null,
-      "contact_note": null,
-      "etc_note": null,
-      "status": "접수마감",
-      "special_supply_tags": [],
-      "detail_url": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do",
-      "attachment_urls": [
-        {
-          "url": "https://apply-cdn.gh.or.kr/sr/sr7150/selectFileDown.do?pbancNo=931&atchFileSn=1806348&atchFileDtlSn=5&mode=1&v=20261216163423",
-          "name": "(261211)_e편한세상초지역센트럴포레_장기전세주택_예비입주자_모집공고(주택번호부여)_확인.hwp (1834496 Byte)"
-        },
-        {
-          "url": "https://apply-cdn.gh.or.kr/sr/sr7150/selectFileDown.do?pbancNo=931&atchFileSn=1806348&atchFileDtlSn=5&mode=1&v=20261216163423",
-          "name": ""
-        },
-        {
-          "url": "https://apply.gh.or.kr/baoview/view/4b7824b31959429089324bce0aea596b",
-          "name": ""
-        },
-        {
-          "url": "https://apply-cdn.gh.or.kr/sr/sr7150/selectFileDown.do?pbancNo=931&atchFileSn=1806348&atchFileDtlSn=6&mode=1&v=20261216163423",
-          "name": "(261211)_e편한세상초지역센트럴포레_장기전세주택_예비입주자_모집공고(주택번호부여)_확인.pdf (1016478 Byte)"
-        },
-        {
-          "url": "https://apply-cdn.gh.or.kr/sr/sr7150/selectFileDown.do?pbancNo=931&atchFileSn=1806348&atchFileDtlSn=6&mode=1&v=20261216163423",
-          "name": ""
-        },
-        {
-          "url": "https://apply.gh.or.kr/baoview/view/44809ba4f80706228ac62d1d9a5d275b",
-          "name": ""
-        }
-      ],
-      "image_urls": [
-        {
-          "url": "https://apply-cdn.gh.or.kr/sb/sr/sr7150/selectAtchImage.do?bizCd=2106181&rcritNmtm=4&atchFileSn=1260816&atchFlag=main&v=20240326153111",
-          "label": "배치도"
-        },
-        {
-          "url": "https://apply-cdn.gh.or.kr/sb/sr/sr7150/selectAtchImage.do?bizCd=2106181&rcritNmtm=4&atchFileSn=1260817&atchFlag=main&v=20240326153126",
-          "label": "조감도"
-        },
-        {
-          "url": "https://apply-cdn.gh.or.kr/sb/sr/sr7150/selectAtchImage.do?bizCd=2106181&rcritNmtm=4&atchFileSn=1260818&atchFlag=main&v=20240326153147",
-          "label": "평면도(49형)"
-        },
-        {
-          "url": "https://apply-cdn.gh.or.kr/sb/sr/sr7150/selectAtchImage.do?bizCd=2106181&rcritNmtm=4&atchFileSn=1260819&atchFlag=main&v=20240326153206",
-          "label": "평면도(59형)"
-        }
-      ],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:20:28.408Z",
-      "data_source_type": "scrape"
-    },
-    {
-      "id": "gh-scrape-930-1",
-      "source_agency": "GH",
-      "source_notice_id": "930",
-      "title": "[정정공고] 힐스테이트 구리역(59형) 장기전세주택 입주자 및 예비입주자 모집",
-      "notice_type": "장기전세",
-      "region_sido": "경기도",
-      "region_sigungu": "[정정공고] 힐스테이트 구리역(59형) 장기전세주택 입주자 및 예비입주자 모집",
-      "address_detail": "경기도 구리시 수택동 890 힐스테이트구리역",
-      "household_count": 14,
-      "area_range": "59.81 ~ 59.81",
-      "supply_kind": null,
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": null,
-      "apply_end_date": "2026-12-21",
-      "announce_date": "2026-12-11",
-      "winner_date": null,
-      "move_in_date": null,
-      "contact_phone": null,
-      "contact_address": null,
-      "contact_note": null,
-      "etc_note": null,
-      "status": "접수마감",
-      "special_supply_tags": [],
-      "detail_url": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do",
-      "attachment_urls": [
-        {
-          "url": "https://apply-cdn.gh.or.kr/sr/sr7150/selectFileDown.do?pbancNo=930&atchFileSn=1805529&atchFileDtlSn=5&mode=1&v=20261216163204",
-          "name": "(261211)_힐스테이트_구리역_장기전세주택_입주자_및_예비입주자_모집공고(주택번호부여)_확인.hwp (548864 Byte)"
-        },
-        {
-          "url": "https://apply-cdn.gh.or.kr/sr/sr7150/selectFileDown.do?pbancNo=930&atchFileSn=1805529&atchFileDtlSn=5&mode=1&v=20261216163204",
-          "name": ""
-        },
-        {
-          "url": "https://apply.gh.or.kr/baoview/view/4898e18a22b676248e8d667a4952209a",
-          "name": ""
-        },
-        {
-          "url": "https://apply-cdn.gh.or.kr/sr/sr7150/selectFileDown.do?pbancNo=930&atchFileSn=1805529&atchFileDtlSn=6&mode=1&v=20261216163204",
-          "name": "(261211)_힐스테이트_구리역_장기전세주택_입주자_및_예비입주자_모집공고(주택번호부여)_확인.pdf (1033547 Byte)"
-        },
-        {
-          "url": "https://apply-cdn.gh.or.kr/sr/sr7150/selectFileDown.do?pbancNo=930&atchFileSn=1805529&atchFileDtlSn=6&mode=1&v=20261216163204",
-          "name": ""
-        },
-        {
-          "url": "https://apply.gh.or.kr/baoview/view/4d0fa6c8c61c5e83823f38506841149a",
-          "name": ""
-        }
-      ],
-      "image_urls": [
-        {
-          "url": "https://apply-cdn.gh.or.kr/sb/sr/sr7150/selectAtchImage.do?bizCd=2024601&rcritNmtm=2&atchFileSn=1264830&atchFlag=main&v=20240527104603",
-          "label": "단지 조감도"
-        },
-        {
-          "url": "https://apply-cdn.gh.or.kr/sb/sr/sr7150/selectAtchImage.do?bizCd=2024601&rcritNmtm=2&atchFileSn=1264832&atchFlag=main&v=20240527104640",
-          "label": "단지배치도"
-        },
-        {
-          "url": "https://apply-cdn.gh.or.kr/sb/sr/sr7150/selectAtchImage.do?bizCd=2024601&rcritNmtm=2&atchFileSn=1264834&atchFlag=main&v=20240527104713",
-          "label": "평면도(59B)"
-        },
-        {
-          "url": "https://apply-cdn.gh.or.kr/sb/sr/sr7150/selectAtchImage.do?bizCd=2024601&rcritNmtm=2&atchFileSn=1265124&atchFlag=main&v=20240527140218",
-          "label": "위치도"
-        }
-      ],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:20:28.408Z",
-      "data_source_type": "scrape"
-    },
-    {
-      "id": "gh-scrape-929-2",
-      "source_agency": "GH",
-      "source_notice_id": "929",
-      "title": "의정부역푸르지오더센트럴(39형) 장기전세주택 입주자 및 예비입주자 모집",
-      "notice_type": "장기전세",
-      "region_sido": "경기도",
-      "region_sigungu": "의정부역푸르지오더센트럴(39형) 장기전세주택 입주자 및 예비입주자 모집",
-      "address_detail": "경기도 의정부시 의정부동 755 의정부역 푸르지오 더 센트럴 (의정부동)",
-      "household_count": 5,
-      "area_range": "39.67 ~ 39.67",
-      "supply_kind": null,
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": null,
-      "apply_end_date": "2026-12-21",
-      "announce_date": "2026-12-11",
-      "winner_date": null,
-      "move_in_date": null,
-      "contact_phone": null,
-      "contact_address": null,
-      "contact_note": null,
-      "etc_note": null,
-      "status": "접수마감",
-      "special_supply_tags": [],
-      "detail_url": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do",
-      "attachment_urls": [
-        {
-          "url": "https://apply-cdn.gh.or.kr/sr/sr7150/selectFileDown.do?pbancNo=929&atchFileSn=1805525&atchFileDtlSn=3&mode=1&v=20261210103050",
-          "name": "(261211)_의정부역푸르지오더센트럴(39형)_장기전세주택_입주자_및_예비입주자_모집공고(주택번호부여)_확인.hwp (1728512 Byte)"
-        },
-        {
-          "url": "https://apply-cdn.gh.or.kr/sr/sr7150/selectFileDown.do?pbancNo=929&atchFileSn=1805525&atchFileDtlSn=3&mode=1&v=20261210103050",
-          "name": ""
-        },
-        {
-          "url": "https://apply.gh.or.kr/baoview/view/49d78bb4d145fcb08fe8baf240ca3f39",
-          "name": ""
-        },
-        {
-          "url": "https://apply-cdn.gh.or.kr/sr/sr7150/selectFileDown.do?pbancNo=929&atchFileSn=1805525&atchFileDtlSn=4&mode=1&v=20261210103051",
-          "name": "(261211)_의정부역푸르지오더센트럴(39형)_장기전세주택_입주자_및_예비입주자_모집공고(주택번호부여)_확인.pdf (1452982 Byte)"
-        },
-        {
-          "url": "https://apply-cdn.gh.or.kr/sr/sr7150/selectFileDown.do?pbancNo=929&atchFileSn=1805525&atchFileDtlSn=4&mode=1&v=20261210103051",
-          "name": ""
-        },
-        {
-          "url": "https://apply.gh.or.kr/baoview/view/4d2e23fe7d199105acd85d61d59d5eb8",
-          "name": ""
-        }
-      ],
-      "image_urls": [
-        {
-          "url": "https://apply-cdn.gh.or.kr/sb/sr/sr7150/selectAtchImage.do?bizCd=2024521&rcritNmtm=10&atchFileSn=1263777&atchFlag=main&v=20240516102246",
-          "label": "배치도"
-        },
-        {
-          "url": "https://apply-cdn.gh.or.kr/sb/sr/sr7150/selectAtchImage.do?bizCd=2024521&rcritNmtm=10&atchFileSn=1263778&atchFlag=main&v=20240516102301",
-          "label": "위치도"
-        },
-        {
-          "url": "https://apply-cdn.gh.or.kr/sb/sr/sr7150/selectAtchImage.do?bizCd=2024521&rcritNmtm=10&atchFileSn=1263779&atchFlag=main&v=20240516174659",
-          "label": "평면도 39타입"
-        },
-        {
-          "url": "https://apply-cdn.gh.or.kr/sb/sr/sr7150/selectAtchImage.do?bizCd=2024521&rcritNmtm=10&atchFileSn=1263893&atchFlag=main&v=20240516174720",
-          "label": "평면도 49타입"
-        },
-        {
-          "url": "https://apply-cdn.gh.or.kr/sb/sr/sr7150/selectAtchImage.do?bizCd=2024521&rcritNmtm=10&atchFileSn=1263894&atchFlag=main&v=20240516174744",
-          "label": "평면도 59타입"
-        }
-      ],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:20:28.408Z",
-      "data_source_type": "scrape"
-    },
-    {
-      "id": "gh-scrape-928-3",
-      "source_agency": "GH",
-      "source_notice_id": "928",
-      "title": "(고양)대곡역 두산위브(34형) 장기전세주택 예비입주자 모집",
-      "notice_type": "장기전세",
-      "region_sido": "경기도",
-      "region_sigungu": "(고양)대곡역 두산위브(34형) 장기전세주택 예비입주자 모집",
-      "address_detail": "경기도 고양시 덕양구 토당동 914 (토당동,대곡역두산위브2단지)",
-      "household_count": 4,
-      "area_range": "34.99 ~ 34.99",
-      "supply_kind": null,
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": null,
-      "apply_end_date": "2026-12-21",
-      "announce_date": "2026-12-11",
-      "winner_date": null,
-      "move_in_date": null,
-      "contact_phone": null,
-      "contact_address": null,
-      "contact_note": null,
-      "etc_note": null,
-      "status": "접수마감",
-      "special_supply_tags": [],
-      "detail_url": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do",
-      "attachment_urls": [
-        {
-          "url": "https://apply-cdn.gh.or.kr/sr/sr7150/selectFileDown.do?pbancNo=928&atchFileSn=1805524&atchFileDtlSn=1&mode=1&v=20261210102226",
-          "name": "(261211)_대곡역두산위브(34형)_장기전세주택_예비입주자_모집공고(주택번호부여)_확인.hwp (1716224 Byte)"
-        },
-        {
-          "url": "https://apply-cdn.gh.or.kr/sr/sr7150/selectFileDown.do?pbancNo=928&atchFileSn=1805524&atchFileDtlSn=1&mode=1&v=20261210102226",
-          "name": ""
-        },
-        {
-          "url": "https://apply.gh.or.kr/baoview/view/4f55799fe7a100bc820ae1b7779299e9",
-          "name": ""
-        },
-        {
-          "url": "https://apply-cdn.gh.or.kr/sr/sr7150/selectFileDown.do?pbancNo=928&atchFileSn=1805524&atchFileDtlSn=2&mode=1&v=20261210102226",
-          "name": "(261211)_대곡역두산위브(34형)_장기전세주택_예비입주자_모집공고(주택번호부여)_확인.pdf (1017579 Byte)"
-        },
-        {
-          "url": "https://apply-cdn.gh.or.kr/sr/sr7150/selectFileDown.do?pbancNo=928&atchFileSn=1805524&atchFileDtlSn=2&mode=1&v=20261210102226",
-          "name": ""
-        },
-        {
-          "url": "https://apply.gh.or.kr/baoview/view/466662cde9628f88a3aa52c7c0a8d411",
-          "name": ""
-        }
-      ],
-      "image_urls": [
-        {
-          "url": "https://apply-cdn.gh.or.kr/sb/sr/sr7150/selectAtchImage.do?bizCd=2207291&rcritNmtm=3&atchFileSn=1260820&atchFlag=main&v=20240326153325",
-          "label": "조감도"
-        },
-        {
-          "url": "https://apply-cdn.gh.or.kr/sb/sr/sr7150/selectAtchImage.do?bizCd=2207291&rcritNmtm=3&atchFileSn=1260822&atchFlag=main&v=20240326153344",
-          "label": "투시도"
-        },
-        {
-          "url": "https://apply-cdn.gh.or.kr/sb/sr/sr7150/selectAtchImage.do?bizCd=2207291&rcritNmtm=3&atchFileSn=1260823&atchFlag=main&v=20240326153359",
-          "label": "단지배치도"
-        },
-        {
-          "url": "https://apply-cdn.gh.or.kr/sb/sr/sr7150/selectAtchImage.do?bizCd=2207291&rcritNmtm=3&atchFileSn=1260824&atchFlag=main&v=20240326153420",
-          "label": "평면도_1"
-        },
-        {
-          "url": "https://apply-cdn.gh.or.kr/sb/sr/sr7150/selectAtchImage.do?bizCd=2207291&rcritNmtm=3&atchFileSn=1260825&atchFlag=main&v=20240326153444",
-          "label": "평면도_2"
-        }
-      ],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:20:28.408Z",
-      "data_source_type": "scrape"
     },
     {
       "id": "lh-2015122300021175",
@@ -2966,78 +1008,7 @@
           "rent_note": "공고문 참조"
         }
       ],
-      "fetched_at": "2026-12-21T11:19:57.703Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-apt-2026000635",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026000635",
-      "title": "시흥 은계 에피트(조합원 취소분)(2회차)",
-      "notice_type": "APT 분양",
-      "region_sido": "경기도",
-      "region_sigungu": null,
-      "address_detail": "경기도 시흥시 은행동 289-31번지 일원",
-      "household_count": 3,
-      "area_range": null,
-      "supply_kind": "분양",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-21",
-      "apply_end_date": "2026-12-22",
-      "announce_date": "2026-12-11",
-      "winner_date": "2026-12-29",
-      "move_in_date": "202701",
-      "contact_phone": "0313184998",
-      "contact_address": "경기도 시흥시 은행동 289-31번지 일원",
-      "contact_note": "사업주체: 신극동아파트 가로주택정비사업조합 · 시공사: 에이치엘디앤아이한라 주식회사",
-      "etc_note": "분양주택 · APT · 민영",
-      "status": null,
-      "special_supply_tags": [
-        "1순위",
-        "2순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000635&pblancNo=2026000635",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.892Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-remndr-2026910324",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026910324",
-      "title": "두산위브더제니스 센트럴 사하",
-      "notice_type": "무순위·잔여세대",
-      "region_sido": "부산",
-      "region_sigungu": null,
-      "address_detail": "부산광역시 사하구 장림로 199 (장림동 1154번지)",
-      "household_count": 1,
-      "area_range": null,
-      "supply_kind": "무순위",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-22",
-      "apply_end_date": "2026-12-22",
-      "announce_date": "2026-12-17",
-      "winner_date": "2026-12-28",
-      "move_in_date": "202701",
-      "contact_phone": "0512631333",
-      "contact_address": "부산광역시 사하구 장림로 199 (장림동 1154번지)",
-      "contact_note": "사업주체: 장림1구역주택재개발정비사업조합",
-      "etc_note": "무순위",
-      "status": null,
-      "special_supply_tags": [
-        "무순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910324&pblancNo=2026910324",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.907Z",
+      "fetched_at": "2026-12-21T20:32:17.385Z",
       "data_source_type": "api"
     },
     {
@@ -3070,7 +1041,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.911Z",
+      "fetched_at": "2026-12-21T20:31:35.792Z",
       "data_source_type": "api"
     },
     {
@@ -3170,7 +1141,7 @@
           "rent_note": "공고문 참조"
         }
       ],
-      "fetched_at": "2026-12-21T11:19:33.088Z",
+      "fetched_at": "2026-12-21T20:31:53.838Z",
       "data_source_type": "api"
     },
     {
@@ -3224,7 +1195,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:20:04.751Z",
+      "fetched_at": "2026-12-21T20:32:23.949Z",
       "data_source_type": "api"
     },
     {
@@ -3278,7 +1249,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:20:06.205Z",
+      "fetched_at": "2026-12-21T20:32:25.054Z",
       "data_source_type": "api"
     },
     {
@@ -3334,7 +1305,7 @@
       "unit_types": [
         {}
       ],
-      "fetched_at": "2026-12-21T11:20:06.693Z",
+      "fetched_at": "2026-12-21T20:32:25.552Z",
       "data_source_type": "api"
     },
     {
@@ -3573,7 +1544,7 @@
           "rent_note": "공고문 참조"
         }
       ],
-      "fetched_at": "2026-12-21T11:20:09.089Z",
+      "fetched_at": "2026-12-21T20:32:27.567Z",
       "data_source_type": "api"
     },
     {
@@ -3645,412 +1616,7 @@
           "rent_note": "공고문 참조"
         }
       ],
-      "fetched_at": "2026-12-21T11:20:14.411Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-apt-2026000634",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026000634",
-      "title": "영등 해모로 에클라임",
-      "notice_type": "APT 분양",
-      "region_sido": "전북",
-      "region_sigungu": null,
-      "address_detail": "전북특별자치도 익산시 영등동 530-1번지",
-      "household_count": 393,
-      "area_range": null,
-      "supply_kind": "분양",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-21",
-      "apply_end_date": "2026-12-23",
-      "announce_date": "2026-12-16",
-      "winner_date": "2026-12-30",
-      "move_in_date": "203003",
-      "contact_phone": "0638316066",
-      "contact_address": "전북특별자치도 익산시 영등동 530-1번지",
-      "contact_note": "사업주체: 영등주공1단지아파트재건축정비사업조합 · 시공사: (주)에이치제이중공업 건설부문",
-      "etc_note": "분양주택 · APT · 민영",
-      "status": null,
-      "special_supply_tags": [
-        "특별공급",
-        "1순위",
-        "2순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000634&pblancNo=2026000634",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.892Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-apt-2026000629",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026000629",
-      "title": "힐스테이트 울산역리버포레",
-      "notice_type": "APT 분양",
-      "region_sido": "울산",
-      "region_sigungu": null,
-      "address_detail": "울산광역시 울주군 삼남읍 신화리 1625번지 일원",
-      "household_count": 436,
-      "area_range": null,
-      "supply_kind": "분양",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-21",
-      "apply_end_date": "2026-12-23",
-      "announce_date": "2026-12-11",
-      "winner_date": "2026-12-30",
-      "move_in_date": "203004",
-      "contact_phone": "16600220",
-      "contact_address": "울산광역시 울주군 삼남읍 신화리 1625번지 일원",
-      "contact_note": "사업주체: 한국자산신탁(주) · 시공사: 현대엔지니어링(주)",
-      "etc_note": "분양주택 · APT · 민영",
-      "status": null,
-      "special_supply_tags": [
-        "특별공급",
-        "1순위",
-        "2순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000629&pblancNo=2026000629",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.893Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-apt-2026000624",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026000624",
-      "title": "e편한세상 센텀 리버루체",
-      "notice_type": "APT 분양",
-      "region_sido": "부산",
-      "region_sigungu": null,
-      "address_detail": "부산광역시 해운대구 반여동 668-1번지 일원",
-      "household_count": 259,
-      "area_range": null,
-      "supply_kind": "분양",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-21",
-      "apply_end_date": "2026-12-23",
-      "announce_date": "2026-12-11",
-      "winner_date": "2026-12-30",
-      "move_in_date": "202907",
-      "contact_phone": "0516332777",
-      "contact_address": "부산광역시 해운대구 반여동 668-1번지 일원",
-      "contact_note": "사업주체: 반여4구역주택재건축정비사업조합 · 시공사: 디엘이앤씨(주)",
-      "etc_note": "분양주택 · APT · 민영",
-      "status": null,
-      "special_supply_tags": [
-        "특별공급",
-        "1순위",
-        "2순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000624&pblancNo=2026000624",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.893Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-apt-2026000609",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026000609",
-      "title": "대신 해모로 클래시움",
-      "notice_type": "APT 분양",
-      "region_sido": "부산",
-      "region_sigungu": null,
-      "address_detail": "부산광역시 서구 서대신동3가 662번지 일원",
-      "household_count": 258,
-      "area_range": null,
-      "supply_kind": "분양",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-21",
-      "apply_end_date": "2026-12-23",
-      "announce_date": "2026-12-11",
-      "winner_date": "2026-12-30",
-      "move_in_date": "202903",
-      "contact_phone": "18995420",
-      "contact_address": "부산광역시 서구 서대신동3가 662번지 일원",
-      "contact_note": "사업주체: 서대신4구역주택재개발정비사업조합 · 시공사: (주)에이치제이중공업 건설부문",
-      "etc_note": "분양주택 · APT · 민영",
-      "status": null,
-      "special_supply_tags": [
-        "특별공급",
-        "1순위",
-        "2순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000609&pblancNo=2026000609",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.893Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-apt-2026000606",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026000606",
-      "title": "양정엘리온",
-      "notice_type": "APT 분양",
-      "region_sido": "부산",
-      "region_sigungu": null,
-      "address_detail": "부산광역시 부산진구 양정동 320-1번지 일원(양정1가로구역가로주택정비사업)",
-      "household_count": 70,
-      "area_range": null,
-      "supply_kind": "분양",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-21",
-      "apply_end_date": "2026-12-23",
-      "announce_date": "2026-12-11",
-      "winner_date": "2026-12-31",
-      "move_in_date": "202703",
-      "contact_phone": "0518645177",
-      "contact_address": "부산광역시 부산진구 양정동 320-1번지 일원(양정1가로구역가로주택정비사업)",
-      "contact_note": "사업주체: 양정1가로구역 가로주택정비사업조합 · 시공사: (주)온라이프건설",
-      "etc_note": "분양주택 · APT · 민영",
-      "status": null,
-      "special_supply_tags": [
-        "특별공급",
-        "1순위",
-        "2순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000606&pblancNo=2026000606",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.893Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-apt-2026000447",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026000447",
-      "title": "더루나스535",
-      "notice_type": "APT 분양",
-      "region_sido": "광주",
-      "region_sigungu": null,
-      "address_detail": "전남광주통합특별시 북구 용두동 296-1 번지 일원",
-      "household_count": 173,
-      "area_range": null,
-      "supply_kind": "분양",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-21",
-      "apply_end_date": "2026-12-23",
-      "announce_date": "2026-12-11",
-      "winner_date": "2026-12-30",
-      "move_in_date": "202912",
-      "contact_phone": "15995350",
-      "contact_address": "전남광주통합특별시 북구 용두동 296-1 번지 일원",
-      "contact_note": "사업주체: 용두동지역주택조합 · 시공사: 에스지씨이앤씨 주식회사",
-      "etc_note": "분양주택 · APT · 민영",
-      "status": null,
-      "special_supply_tags": [
-        "특별공급",
-        "1순위",
-        "2순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000447&pblancNo=2026000447",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.893Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-remndr-2026910323",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026910323",
-      "title": "동탄신도시 금강펜테리움 6차 센트럴파크(A59BL)(4차)",
-      "notice_type": "무순위·잔여세대",
-      "region_sido": "경기도",
-      "region_sigungu": null,
-      "address_detail": "경기도 화성시 동탄구 동탄신리천로8길 46, 동탄신도시 금강펜테리움 6차 센트럴파크",
-      "household_count": 7,
-      "area_range": null,
-      "supply_kind": "무순위",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-23",
-      "apply_end_date": "2026-12-23",
-      "announce_date": "2026-12-18",
-      "winner_date": "2026-12-29",
-      "move_in_date": "202702",
-      "contact_phone": "0234687746",
-      "contact_address": "경기도 화성시 동탄구 동탄신리천로8길 46, 동탄신도시 금강펜테리움 6차 센트럴파크",
-      "contact_note": "사업주체: (주)금강주택",
-      "etc_note": "무순위",
-      "status": null,
-      "special_supply_tags": [
-        "무순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910323&pblancNo=2026910323",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.907Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-apt-2026000646",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026000646",
-      "title": "힐스테이트 고덕엘리스트 A35BL",
-      "notice_type": "APT 분양",
-      "region_sido": "경기도",
-      "region_sigungu": null,
-      "address_detail": "경기도 평택시 고덕동 고덕면 일원(평택고덕국제화계획지구  A35BL)",
-      "household_count": 753,
-      "area_range": null,
-      "supply_kind": "분양",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-22",
-      "apply_end_date": "2026-12-24",
-      "announce_date": "2026-12-17",
-      "winner_date": "2027-01-04",
-      "move_in_date": "203006",
-      "contact_phone": "03180299099",
-      "contact_address": "경기도 평택시 고덕동 고덕면 일원(평택고덕국제화계획지구  A35BL)",
-      "contact_note": "사업주체: 한국토지주택공사 경기남부지역본부,현대건설(주),금호건설주식회사,계룡건설산업(주),(주)다원앤컴퍼니,에스씨건설(주) · 시공사: 현대건설 주식회사, 금호건설 주식회사, 계룡건설산업 주식회사, 주식회사 다원앤컴퍼니, 에스씨건설 주식회사",
-      "etc_note": "분양주택 · APT · 국민",
-      "status": null,
-      "special_supply_tags": [
-        "특별공급",
-        "1순위",
-        "2순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000646&pblancNo=2026000646",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.892Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-apt-2026000645",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026000645",
-      "title": "힐스테이트 고덕엘리스트 A34BL",
-      "notice_type": "APT 분양",
-      "region_sido": "경기도",
-      "region_sigungu": null,
-      "address_detail": "경기도 평택시 고덕동 고덕면 일원(평택고덕구제화계획지구 34BL)",
-      "household_count": 679,
-      "area_range": null,
-      "supply_kind": "분양",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-22",
-      "apply_end_date": "2026-12-24",
-      "announce_date": "2026-12-17",
-      "winner_date": "2027-01-05",
-      "move_in_date": "203006",
-      "contact_phone": "03180299099",
-      "contact_address": "경기도 평택시 고덕동 고덕면 일원(평택고덕구제화계획지구 34BL)",
-      "contact_note": "사업주체: 한국토지주택공사 경기남부지역본부,현대건설(주),금호건설주식회사,계룡건설산업(주),(주)다원앤컴퍼니,에스씨건설(주) · 시공사: 현대건설(주), 금호건설 주식회사, 계룡건설산업(주), (주)다원앤컴퍼니, 에스씨건설(주)",
-      "etc_note": "분양주택 · APT · 국민",
-      "status": null,
-      "special_supply_tags": [
-        "특별공급",
-        "1순위",
-        "2순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000645&pblancNo=2026000645",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.892Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-apt-2026000640",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026000640",
-      "title": "힐스테이트 고덕엘리스트 A31BL",
-      "notice_type": "APT 분양",
-      "region_sido": "경기도",
-      "region_sigungu": null,
-      "address_detail": "경기도 평택시 고덕동 고덕면 일원(평택고덕국제화계획지구 A31BL)",
-      "household_count": 690,
-      "area_range": null,
-      "supply_kind": "분양",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-22",
-      "apply_end_date": "2026-12-24",
-      "announce_date": "2026-12-17",
-      "winner_date": "2027-01-06",
-      "move_in_date": "202907",
-      "contact_phone": "03180299099",
-      "contact_address": "경기도 평택시 고덕동 고덕면 일원(평택고덕국제화계획지구 A31BL)",
-      "contact_note": "사업주체: 한국토지주택공사 경기남부지역본부,현대건설(주),금호건설주식회사,계룡건설산업(주),(주)다원앤컴퍼니,에스씨건설(주) · 시공사: 현대건설(주), 금호건설 주식회사, 계룡건설산업(주), (주)다원앤컴퍼니, 에스씨건설(주)",
-      "etc_note": "분양주택 · APT · 국민",
-      "status": null,
-      "special_supply_tags": [
-        "특별공급",
-        "1순위",
-        "2순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000640&pblancNo=2026000640",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.892Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-apt-2026000610",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026000610",
-      "title": "남한산성입구역 한신더휴 아르크엘",
-      "notice_type": "APT 분양",
-      "region_sido": "경기도",
-      "region_sigungu": null,
-      "address_detail": "경기도 성남시 중원구 금광동 4071번지 일원",
-      "household_count": 140,
-      "area_range": null,
-      "supply_kind": "분양",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-21",
-      "apply_end_date": "2026-12-24",
-      "announce_date": "2026-12-11",
-      "winner_date": "2026-12-31",
-      "move_in_date": "203005",
-      "contact_phone": "16441140",
-      "contact_address": "경기도 성남시 중원구 금광동 4071번지 일원",
-      "contact_note": "사업주체: 금광동4071번지가로주택정비사업조합 · 시공사: 한신공영(주)",
-      "etc_note": "분양주택 · APT · 민영",
-      "status": null,
-      "special_supply_tags": [
-        "특별공급",
-        "1순위",
-        "2순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000610&pblancNo=2026000610",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.893Z",
+      "fetched_at": "2026-12-21T20:32:32.181Z",
       "data_source_type": "api"
     },
     {
@@ -4104,7 +1670,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:48.375Z",
+      "fetched_at": "2026-12-21T20:32:08.666Z",
       "data_source_type": "api"
     },
     {
@@ -4234,7 +1800,7 @@
           "rent_note": "공고문 참조"
         }
       ],
-      "fetched_at": "2026-12-21T11:19:35.328Z",
+      "fetched_at": "2026-12-21T20:31:55.912Z",
       "data_source_type": "api"
     },
     {
@@ -4347,7 +1913,7 @@
           "rent_note": "공고문 참조"
         }
       ],
-      "fetched_at": "2026-12-21T11:19:37.264Z",
+      "fetched_at": "2026-12-21T20:31:57.822Z",
       "data_source_type": "api"
     },
     {
@@ -4432,7 +1998,7 @@
           "rent_note": "공고문 참조"
         }
       ],
-      "fetched_at": "2026-12-21T11:19:41.643Z",
+      "fetched_at": "2026-12-21T20:32:01.999Z",
       "data_source_type": "api"
     },
     {
@@ -4571,7 +2137,7 @@
           "rent_note": "공고문 참조"
         }
       ],
-      "fetched_at": "2026-12-21T11:19:47.934Z",
+      "fetched_at": "2026-12-21T20:32:08.270Z",
       "data_source_type": "api"
     },
     {
@@ -4640,7 +2206,7 @@
         {},
         {}
       ],
-      "fetched_at": "2026-12-21T11:19:16.061Z",
+      "fetched_at": "2026-12-21T20:31:35.978Z",
       "data_source_type": "api"
     },
     {
@@ -4706,7 +2272,7 @@
           "rent_note": "공고문 참조"
         }
       ],
-      "fetched_at": "2026-12-21T11:19:18.477Z",
+      "fetched_at": "2026-12-21T20:31:38.372Z",
       "data_source_type": "api"
     },
     {
@@ -4850,7 +2416,7 @@
           "rent_note": "공고문 참조"
         }
       ],
-      "fetched_at": "2026-12-21T11:19:23.237Z",
+      "fetched_at": "2026-12-21T20:31:43.021Z",
       "data_source_type": "api"
     },
     {
@@ -4936,7 +2502,7 @@
         {},
         {}
       ],
-      "fetched_at": "2026-12-21T11:19:23.605Z",
+      "fetched_at": "2026-12-21T20:31:43.363Z",
       "data_source_type": "api",
       "ai_analysis": {
         "price_and_finance": {
@@ -5024,7 +2590,7 @@
           "rent_note": "공고문 참조"
         }
       ],
-      "fetched_at": "2026-12-21T11:19:26.198Z",
+      "fetched_at": "2026-12-21T20:31:46.026Z",
       "data_source_type": "api"
     },
     {
@@ -5088,7 +2654,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:26.819Z",
+      "fetched_at": "2026-12-21T20:31:46.557Z",
       "data_source_type": "api"
     },
     {
@@ -5152,7 +2718,7 @@
         {},
         {}
       ],
-      "fetched_at": "2026-12-21T11:19:27.320Z",
+      "fetched_at": "2026-12-21T20:31:47.088Z",
       "data_source_type": "api"
     },
     {
@@ -5221,7 +2787,7 @@
         {},
         {}
       ],
-      "fetched_at": "2026-12-21T11:19:27.898Z",
+      "fetched_at": "2026-12-21T20:31:47.633Z",
       "data_source_type": "api"
     },
     {
@@ -5277,7 +2843,7 @@
       "unit_types": [
         {}
       ],
-      "fetched_at": "2026-12-21T11:19:28.422Z",
+      "fetched_at": "2026-12-21T20:31:48.094Z",
       "data_source_type": "api"
     },
     {
@@ -5403,7 +2969,7 @@
           "rent_note": "공고문 참조"
         }
       ],
-      "fetched_at": "2026-12-21T11:19:30.389Z",
+      "fetched_at": "2026-12-21T20:31:49.995Z",
       "data_source_type": "api"
     },
     {
@@ -5484,7 +3050,7 @@
           "rent_note": "공고문 참조"
         }
       ],
-      "fetched_at": "2026-12-21T11:19:43.837Z",
+      "fetched_at": "2026-12-21T20:32:04.061Z",
       "data_source_type": "api"
     },
     {
@@ -5559,7 +3125,7 @@
           "rent_note": "공고문 참조"
         }
       ],
-      "fetched_at": "2026-12-21T11:19:45.793Z",
+      "fetched_at": "2026-12-21T20:32:06.123Z",
       "data_source_type": "api"
     },
     {
@@ -5613,7 +3179,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:48.891Z",
+      "fetched_at": "2026-12-21T20:32:09.191Z",
       "data_source_type": "api"
     },
     {
@@ -5670,7 +3236,7 @@
         {},
         {}
       ],
-      "fetched_at": "2026-12-21T11:19:49.369Z",
+      "fetched_at": "2026-12-21T20:32:09.655Z",
       "data_source_type": "api"
     },
     {
@@ -5730,7 +3296,7 @@
         {},
         {}
       ],
-      "fetched_at": "2026-12-21T11:19:49.930Z",
+      "fetched_at": "2026-12-21T20:32:10.201Z",
       "data_source_type": "api"
     },
     {
@@ -5823,7 +3389,7 @@
           "rent_note": "공고문 참조"
         }
       ],
-      "fetched_at": "2026-12-21T11:19:51.858Z",
+      "fetched_at": "2026-12-21T20:32:12.013Z",
       "data_source_type": "api"
     },
     {
@@ -5892,265 +3458,7 @@
           "rent_note": "공고문 참조"
         }
       ],
-      "fetched_at": "2026-12-21T11:20:11.702Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-apt-2026000648",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026000648",
-      "title": "수원당수지구 B-3블록 공공분양주택",
-      "notice_type": "APT 분양",
-      "region_sido": "경기도",
-      "region_sigungu": null,
-      "address_detail": "경기도 수원시 권선구 금곡동, 당수동 일원 수원당수 공공주택지구 내 B-3블록",
-      "household_count": 394,
-      "area_range": null,
-      "supply_kind": "분양",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-28",
-      "apply_end_date": "2026-12-30",
-      "announce_date": "2026-12-18",
-      "winner_date": "2027-01-14",
-      "move_in_date": "202907",
-      "contact_phone": "0312975229",
-      "contact_address": "경기도 수원시 권선구 금곡동, 당수동 일원 수원당수 공공주택지구 내 B-3블록",
-      "contact_note": "사업주체: 한국토지주택공사 경기남부지역본부 · 시공사: 주식회사 대광건영, 주식회사 무진종합건설, 주식회사 케이디",
-      "etc_note": "분양주택 · APT · 국민",
-      "status": null,
-      "special_supply_tags": [
-        "1순위",
-        "2순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000648&pblancNo=2026000648",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.892Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-apt-2026000642",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026000642",
-      "title": "지웰 엘리움 양주 덕계역(2회차)",
-      "notice_type": "APT 분양",
-      "region_sido": "경기도",
-      "region_sigungu": null,
-      "address_detail": "경기도 양주시 덕계동 152번지 일원(양주 덕계공업지구 특별계획구역 복합용지2BL)",
-      "household_count": 240,
-      "area_range": null,
-      "supply_kind": "분양",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-28",
-      "apply_end_date": "2026-12-30",
-      "announce_date": "2026-12-18",
-      "winner_date": "2027-01-06",
-      "move_in_date": "202904",
-      "contact_phone": "15330554",
-      "contact_address": "경기도 양주시 덕계동 152번지 일원(양주 덕계공업지구 특별계획구역 복합용지2BL)",
-      "contact_note": "사업주체: 주식회사 신영피에프브이제3호 · 시공사: 대방산업개발 주식회사",
-      "etc_note": "분양주택 · APT · 민영",
-      "status": null,
-      "special_supply_tags": [
-        "특별공급",
-        "1순위",
-        "2순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000642&pblancNo=2026000642",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.892Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-apt-2026000641",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026000641",
-      "title": "엘리프 진주",
-      "notice_type": "APT 분양",
-      "region_sido": "경남",
-      "region_sigungu": null,
-      "address_detail": "경상남도 진주시 판문동 242-1 일원",
-      "household_count": 588,
-      "area_range": null,
-      "supply_kind": "분양",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-28",
-      "apply_end_date": "2026-12-30",
-      "announce_date": "2026-12-18",
-      "winner_date": "2027-01-06",
-      "move_in_date": "202911",
-      "contact_phone": "0557483331",
-      "contact_address": "경상남도 진주시 판문동 242-1 일원",
-      "contact_note": "사업주체: (주)대경종합건설 · 시공사: (주)케이알산업",
-      "etc_note": "분양주택 · APT · 민영",
-      "status": null,
-      "special_supply_tags": [
-        "특별공급",
-        "1순위",
-        "2순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000641&pblancNo=2026000641",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.892Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-apt-2026000628",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026000628",
-      "title": "영종에테르자이르네",
-      "notice_type": "APT 분양",
-      "region_sido": "인천",
-      "region_sigungu": null,
-      "address_detail": "인천광역시 영종구 운남동 1695-1번지 (영종하늘도시 A18BL)",
-      "household_count": 438,
-      "area_range": null,
-      "supply_kind": "분양",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-28",
-      "apply_end_date": "2026-12-30",
-      "announce_date": "2026-12-18",
-      "winner_date": "2027-01-07",
-      "move_in_date": "202909",
-      "contact_phone": "15514852",
-      "contact_address": "인천광역시 영종구 운남동 1695-1번지 (영종하늘도시 A18BL)",
-      "contact_note": "사업주체: 신영부동산신탁(주) · 시공사: 자이에스앤디(주)",
-      "etc_note": "분양주택 · APT · 민영",
-      "status": null,
-      "special_supply_tags": [
-        "특별공급",
-        "1순위",
-        "2순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000628&pblancNo=2026000628",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.892Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-apt-2026000620",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026000620",
-      "title": "괴정역 푸르지오 더 센트럴",
-      "notice_type": "APT 분양",
-      "region_sido": "부산",
-      "region_sigungu": null,
-      "address_detail": "부산광역시 사하구 괴정동 530-13번지 일원",
-      "household_count": 228,
-      "area_range": null,
-      "supply_kind": "분양",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-28",
-      "apply_end_date": "2026-12-30",
-      "announce_date": "2026-12-18",
-      "winner_date": "2027-01-07",
-      "move_in_date": "203002",
-      "contact_phone": "15517570",
-      "contact_address": "부산광역시 사하구 괴정동 530-13번지 일원",
-      "contact_note": "사업주체: 괴정3구역재건축정비사업조합 · 시공사: (주)대우건설",
-      "etc_note": "분양주택 · APT · 민영",
-      "status": null,
-      "special_supply_tags": [
-        "특별공급",
-        "1순위",
-        "2순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000620&pblancNo=2026000620",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.892Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-apt-2026000616",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026000616",
-      "title": "검단 서해그랑블 라비에",
-      "notice_type": "APT 분양",
-      "region_sido": "인천",
-      "region_sigungu": null,
-      "address_detail": "인천광역시 검단구 왕길동 산136번지 일원",
-      "household_count": 620,
-      "area_range": null,
-      "supply_kind": "분양",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-28",
-      "apply_end_date": "2026-12-30",
-      "announce_date": "2026-12-18",
-      "winner_date": "2027-01-07",
-      "move_in_date": "203010",
-      "contact_phone": "18440620",
-      "contact_address": "인천광역시 검단구 왕길동 산136번지 일원",
-      "contact_note": "사업주체: 주식회사 더시온 · 시공사: (주)서해종합건설",
-      "etc_note": "분양주택 · APT · 민영",
-      "status": null,
-      "special_supply_tags": [
-        "특별공급",
-        "1순위",
-        "2순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000616&pblancNo=2026000616",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.892Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-apt-2026000623",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026000623",
-      "title": "대전도안 라온프라이빗",
-      "notice_type": "APT 분양",
-      "region_sido": "대전",
-      "region_sigungu": null,
-      "address_detail": "대전광역시 서구 도안동 1573 번지 일원",
-      "household_count": 264,
-      "area_range": null,
-      "supply_kind": "분양",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-28",
-      "apply_end_date": "2026-12-30",
-      "announce_date": "2026-12-17",
-      "winner_date": "2027-01-06",
-      "move_in_date": "202912",
-      "contact_phone": "16601774",
-      "contact_address": "대전광역시 서구 도안동 1573 번지 일원",
-      "contact_note": "사업주체: 한국자산신탁(주) · 시공사: 라온건설주식회사",
-      "etc_note": "분양주택 · APT · 민영",
-      "status": null,
-      "special_supply_tags": [
-        "특별공급",
-        "1순위",
-        "2순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000623&pblancNo=2026000623",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.892Z",
+      "fetched_at": "2026-12-21T20:32:29.822Z",
       "data_source_type": "api"
     },
     {
@@ -6254,44 +3562,7 @@
           "rent_note": "공고문 참조"
         }
       ],
-      "fetched_at": "2026-12-21T11:20:05.251Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-apt-2026000569",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026000569",
-      "title": "에르노 클래식 청주",
-      "notice_type": "APT 분양",
-      "region_sido": "충북",
-      "region_sigungu": null,
-      "address_detail": "충청북도 청주시 청원구 오창읍 양청리 801번지 일원",
-      "household_count": 612,
-      "area_range": null,
-      "supply_kind": "분양",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-28",
-      "apply_end_date": "2026-12-31",
-      "announce_date": "2026-12-18",
-      "winner_date": "2027-01-08",
-      "move_in_date": "203103",
-      "contact_phone": "15335060",
-      "contact_address": "충청북도 청주시 청원구 오창읍 양청리 801번지 일원",
-      "contact_note": "사업주체: 코리아신탁(주) · 시공사: (주)대명건설",
-      "etc_note": "분양주택 · APT · 민영",
-      "status": null,
-      "special_supply_tags": [
-        "특별공급",
-        "1순위",
-        "2순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000569&pblancNo=2026000569",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.892Z",
+      "fetched_at": "2026-12-21T20:32:24.398Z",
       "data_source_type": "api"
     },
     {
@@ -6397,7 +3668,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:20:28.408Z",
+      "fetched_at": "2026-12-21T20:32:38.120Z",
       "data_source_type": "scrape"
     },
     {
@@ -6446,7 +3717,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:51.095Z",
+      "fetched_at": "2026-12-21T20:32:10.248Z",
       "data_source_type": "scrape"
     },
     {
@@ -6495,7 +3766,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:51.095Z",
+      "fetched_at": "2026-12-21T20:32:10.248Z",
       "data_source_type": "scrape"
     },
     {
@@ -6581,7 +3852,7 @@
         {},
         {}
       ],
-      "fetched_at": "2026-12-21T11:19:55.601Z",
+      "fetched_at": "2026-12-21T20:32:15.643Z",
       "data_source_type": "api",
       "ai_analysis": {
         "price_and_finance": {
@@ -6689,7 +3960,7 @@
         {},
         {}
       ],
-      "fetched_at": "2026-12-21T11:20:00.970Z",
+      "fetched_at": "2026-12-21T20:32:20.574Z",
       "data_source_type": "api",
       "ai_analysis": {
         "price_and_finance": {
@@ -6713,42 +3984,6 @@
         "analyzed_at": "2026-12-12T04:43:08.376Z",
         "source_pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69890794"
       }
-    },
-    {
-      "id": "reb-apt-2026000644",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026000644",
-      "title": "시흥거모지구 A-10블록 공공분양주택(본청약)",
-      "notice_type": "APT 분양",
-      "region_sido": "경기도",
-      "region_sigungu": null,
-      "address_detail": "경기도 시흥시 거모동, 군자동 일원 시흥거모 공공주택지구내 A-10블록",
-      "household_count": 301,
-      "area_range": null,
-      "supply_kind": "분양",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-21",
-      "apply_end_date": "2027-01-05",
-      "announce_date": "2026-12-11",
-      "winner_date": "2027-01-15",
-      "move_in_date": "203004",
-      "contact_phone": "16001004",
-      "contact_address": "경기도 시흥시 거모동, 군자동 일원 시흥거모 공공주택지구내 A-10블록",
-      "contact_note": "사업주체: 한국토지주택공사 경기남부지역본부 · 시공사: (주)서희건설, 지평토건(주), (주)삼전건설",
-      "etc_note": "분양주택 · APT · 국민",
-      "status": null,
-      "special_supply_tags": [
-        "1순위",
-        "2순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000644&pblancNo=2026000644",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:19.892Z",
-      "data_source_type": "api"
     },
     {
       "id": "sh-scrape-315160",
@@ -6791,7 +4026,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:51.095Z",
+      "fetched_at": "2026-12-21T20:32:10.247Z",
       "data_source_type": "scrape"
     },
     {
@@ -6884,7 +4119,7 @@
           "rent_note": "공고문 참조"
         }
       ],
-      "fetched_at": "2026-12-21T11:19:32.556Z",
+      "fetched_at": "2026-12-21T20:31:52.122Z",
       "data_source_type": "api"
     },
     {
@@ -7084,7 +4319,7 @@
           "rent_note": "공고문 참조"
         }
       ],
-      "fetched_at": "2026-12-21T11:19:39.467Z",
+      "fetched_at": "2026-12-21T20:32:00.109Z",
       "data_source_type": "api"
     },
     {
@@ -7128,7 +4363,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:51.095Z",
+      "fetched_at": "2026-12-21T20:32:10.247Z",
       "data_source_type": "scrape"
     },
     {
@@ -7187,7 +4422,7 @@
           "rent_note": "공고문 참조"
         }
       ],
-      "fetched_at": "2026-12-21T11:19:20.957Z",
+      "fetched_at": "2026-12-21T20:31:40.826Z",
       "data_source_type": "api"
     },
     {
@@ -7239,7 +4474,7 @@
           "rent_note": "공고문 참조"
         }
       ],
-      "fetched_at": "2026-12-21T11:19:55.075Z",
+      "fetched_at": "2026-12-21T20:32:15.174Z",
       "data_source_type": "api"
     },
     {
@@ -7303,7 +4538,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:52.211Z",
+      "fetched_at": "2026-12-21T20:32:12.335Z",
       "data_source_type": "api",
       "ai_analysis": {
         "price_and_finance": {
@@ -7359,7 +4594,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:17.212Z",
+      "fetched_at": "2026-12-21T20:31:37.082Z",
       "data_source_type": "file"
     },
     {
@@ -7393,7 +4628,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:17.212Z",
+      "fetched_at": "2026-12-21T20:31:37.082Z",
       "data_source_type": "file"
     },
     {
@@ -7427,7 +4662,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:17.212Z",
+      "fetched_at": "2026-12-21T20:31:37.082Z",
       "data_source_type": "file"
     },
     {
@@ -7461,7 +4696,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:17.212Z",
+      "fetched_at": "2026-12-21T20:31:37.082Z",
       "data_source_type": "file"
     },
     {
@@ -7495,7 +4730,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:17.212Z",
+      "fetched_at": "2026-12-21T20:31:37.082Z",
       "data_source_type": "file"
     },
     {
@@ -7529,7 +4764,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:17.212Z",
+      "fetched_at": "2026-12-21T20:31:37.082Z",
       "data_source_type": "file"
     },
     {
@@ -7563,7 +4798,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:17.212Z",
+      "fetched_at": "2026-12-21T20:31:37.082Z",
       "data_source_type": "file"
     },
     {
@@ -7597,7 +4832,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:17.212Z",
+      "fetched_at": "2026-12-21T20:31:37.082Z",
       "data_source_type": "file"
     },
     {
@@ -7631,7 +4866,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:17.212Z",
+      "fetched_at": "2026-12-21T20:31:37.082Z",
       "data_source_type": "file"
     },
     {
@@ -7665,7 +4900,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:17.212Z",
+      "fetched_at": "2026-12-21T20:31:37.082Z",
       "data_source_type": "file"
     },
     {
@@ -7699,7 +4934,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:17.212Z",
+      "fetched_at": "2026-12-21T20:31:37.082Z",
       "data_source_type": "file"
     },
     {
@@ -7733,7 +4968,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:17.212Z",
+      "fetched_at": "2026-12-21T20:31:37.082Z",
       "data_source_type": "file"
     },
     {
@@ -7767,7 +5002,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:17.212Z",
+      "fetched_at": "2026-12-21T20:31:37.082Z",
       "data_source_type": "file"
     },
     {
@@ -7801,7 +5036,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:17.212Z",
+      "fetched_at": "2026-12-21T20:31:37.082Z",
       "data_source_type": "file"
     },
     {
@@ -7835,7 +5070,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:17.212Z",
+      "fetched_at": "2026-12-21T20:31:37.082Z",
       "data_source_type": "file"
     },
     {
@@ -7869,7 +5104,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:17.212Z",
+      "fetched_at": "2026-12-21T20:31:37.082Z",
       "data_source_type": "file"
     },
     {
@@ -7903,7 +5138,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:17.212Z",
+      "fetched_at": "2026-12-21T20:31:37.082Z",
       "data_source_type": "file"
     },
     {
@@ -7937,7 +5172,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:17.212Z",
+      "fetched_at": "2026-12-21T20:31:37.082Z",
       "data_source_type": "file"
     },
     {
@@ -7971,7 +5206,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:17.212Z",
+      "fetched_at": "2026-12-21T20:31:37.082Z",
       "data_source_type": "file"
     },
     {
@@ -8005,7 +5240,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:17.212Z",
+      "fetched_at": "2026-12-21T20:31:37.082Z",
       "data_source_type": "file"
     },
     {
@@ -8039,7 +5274,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:17.212Z",
+      "fetched_at": "2026-12-21T20:31:37.082Z",
       "data_source_type": "file"
     },
     {
@@ -8073,7 +5308,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:17.212Z",
+      "fetched_at": "2026-12-21T20:31:37.082Z",
       "data_source_type": "file"
     },
     {
@@ -8107,7 +5342,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:17.212Z",
+      "fetched_at": "2026-12-21T20:31:37.082Z",
       "data_source_type": "file"
     },
     {
@@ -8141,7 +5376,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:17.212Z",
+      "fetched_at": "2026-12-21T20:31:37.082Z",
       "data_source_type": "file"
     },
     {
@@ -8175,7 +5410,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:17.212Z",
+      "fetched_at": "2026-12-21T20:31:37.082Z",
       "data_source_type": "file"
     },
     {
@@ -8209,7 +5444,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:17.212Z",
+      "fetched_at": "2026-12-21T20:31:37.082Z",
       "data_source_type": "file"
     },
     {
@@ -8243,7 +5478,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:17.212Z",
+      "fetched_at": "2026-12-21T20:31:37.082Z",
       "data_source_type": "file"
     },
     {
@@ -8277,7 +5512,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:17.212Z",
+      "fetched_at": "2026-12-21T20:31:37.082Z",
       "data_source_type": "file"
     },
     {
@@ -8311,7 +5546,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:17.212Z",
+      "fetched_at": "2026-12-21T20:31:37.082Z",
       "data_source_type": "file"
     },
     {
@@ -8345,7 +5580,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:17.212Z",
+      "fetched_at": "2026-12-21T20:31:37.082Z",
       "data_source_type": "file"
     },
     {
@@ -8379,7 +5614,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:17.212Z",
+      "fetched_at": "2026-12-21T20:31:37.082Z",
       "data_source_type": "file"
     },
     {
@@ -8413,7 +5648,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:17.212Z",
+      "fetched_at": "2026-12-21T20:31:37.082Z",
       "data_source_type": "file"
     },
     {
@@ -8447,7 +5682,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:17.212Z",
+      "fetched_at": "2026-12-21T20:31:37.082Z",
       "data_source_type": "file"
     },
     {
@@ -8481,7 +5716,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:17.212Z",
+      "fetched_at": "2026-12-21T20:31:37.082Z",
       "data_source_type": "file"
     },
     {
@@ -8515,7 +5750,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:17.212Z",
+      "fetched_at": "2026-12-21T20:31:37.082Z",
       "data_source_type": "file"
     },
     {
@@ -8549,7 +5784,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:17.212Z",
+      "fetched_at": "2026-12-21T20:31:37.082Z",
       "data_source_type": "file"
     },
     {
@@ -8583,7 +5818,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:17.212Z",
+      "fetched_at": "2026-12-21T20:31:37.082Z",
       "data_source_type": "file"
     },
     {
@@ -8617,7 +5852,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:17.212Z",
+      "fetched_at": "2026-12-21T20:31:37.082Z",
       "data_source_type": "file"
     },
     {
@@ -8651,7 +5886,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:17.213Z",
+      "fetched_at": "2026-12-21T20:31:37.082Z",
       "data_source_type": "file"
     },
     {
@@ -8685,7 +5920,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:17.213Z",
+      "fetched_at": "2026-12-21T20:31:37.082Z",
       "data_source_type": "file"
     },
     {
@@ -8719,7 +5954,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:17.213Z",
+      "fetched_at": "2026-12-21T20:31:37.082Z",
       "data_source_type": "file"
     },
     {
@@ -8753,7 +5988,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:17.213Z",
+      "fetched_at": "2026-12-21T20:31:37.082Z",
       "data_source_type": "file"
     },
     {
@@ -8787,7 +6022,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:17.213Z",
+      "fetched_at": "2026-12-21T20:31:37.082Z",
       "data_source_type": "file"
     },
     {
@@ -8821,7 +6056,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:17.213Z",
+      "fetched_at": "2026-12-21T20:31:37.082Z",
       "data_source_type": "file"
     },
     {
@@ -8855,7 +6090,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:17.213Z",
+      "fetched_at": "2026-12-21T20:31:37.083Z",
       "data_source_type": "file"
     },
     {
@@ -8889,7 +6124,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:17.214Z",
+      "fetched_at": "2026-12-21T20:31:37.083Z",
       "data_source_type": "file"
     },
     {
@@ -8923,7 +6158,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:17.214Z",
+      "fetched_at": "2026-12-21T20:31:37.084Z",
       "data_source_type": "file"
     },
     {
@@ -8962,7 +6197,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:51.095Z",
+      "fetched_at": "2026-12-21T20:32:10.248Z",
       "data_source_type": "scrape"
     },
     {
@@ -9016,7 +6251,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:51.095Z",
+      "fetched_at": "2026-12-21T20:32:10.248Z",
       "data_source_type": "scrape"
     },
     {
@@ -9070,7 +6305,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:51.095Z",
+      "fetched_at": "2026-12-21T20:32:10.248Z",
       "data_source_type": "scrape"
     },
     {
@@ -9119,7 +6354,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:51.095Z",
+      "fetched_at": "2026-12-21T20:32:10.248Z",
       "data_source_type": "scrape"
     },
     {
@@ -9188,7 +6423,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:51.095Z",
+      "fetched_at": "2026-12-21T20:32:10.248Z",
       "data_source_type": "scrape"
     },
     {
@@ -9237,7 +6472,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:51.095Z",
+      "fetched_at": "2026-12-21T20:32:10.248Z",
       "data_source_type": "scrape"
     },
     {
@@ -9281,7 +6516,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:51.095Z",
+      "fetched_at": "2026-12-21T20:32:10.248Z",
       "data_source_type": "scrape"
     },
     {
@@ -9360,7 +6595,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:51.095Z",
+      "fetched_at": "2026-12-21T20:32:10.248Z",
       "data_source_type": "scrape"
     },
     {
@@ -9409,7 +6644,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:51.095Z",
+      "fetched_at": "2026-12-21T20:32:10.248Z",
       "data_source_type": "scrape"
     },
     {
@@ -9458,7 +6693,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:51.095Z",
+      "fetched_at": "2026-12-21T20:32:10.248Z",
       "data_source_type": "scrape"
     },
     {
@@ -9497,7 +6732,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:51.095Z",
+      "fetched_at": "2026-12-21T20:32:10.248Z",
       "data_source_type": "scrape"
     },
     {
@@ -9541,7 +6776,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:51.095Z",
+      "fetched_at": "2026-12-21T20:32:10.248Z",
       "data_source_type": "scrape"
     },
     {
@@ -9574,7 +6809,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:51.095Z",
+      "fetched_at": "2026-12-21T20:32:10.248Z",
       "data_source_type": "scrape"
     },
     {
@@ -9638,7 +6873,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:51.095Z",
+      "fetched_at": "2026-12-21T20:32:10.248Z",
       "data_source_type": "scrape"
     },
     {
@@ -9682,7 +6917,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:51.095Z",
+      "fetched_at": "2026-12-21T20:32:10.248Z",
       "data_source_type": "scrape"
     },
     {
@@ -9731,7 +6966,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:51.095Z",
+      "fetched_at": "2026-12-21T20:32:10.248Z",
       "data_source_type": "scrape"
     },
     {
@@ -9785,7 +7020,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:51.095Z",
+      "fetched_at": "2026-12-21T20:32:10.248Z",
       "data_source_type": "scrape"
     },
     {
@@ -9824,7 +7059,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:51.095Z",
+      "fetched_at": "2026-12-21T20:32:10.248Z",
       "data_source_type": "scrape"
     },
     {
@@ -9863,7 +7098,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:51.095Z",
+      "fetched_at": "2026-12-21T20:32:10.248Z",
       "data_source_type": "scrape"
     },
     {
@@ -9907,7 +7142,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:51.095Z",
+      "fetched_at": "2026-12-21T20:32:10.248Z",
       "data_source_type": "scrape"
     },
     {
@@ -9971,7 +7206,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:51.095Z",
+      "fetched_at": "2026-12-21T20:32:10.248Z",
       "data_source_type": "scrape"
     },
     {
@@ -10020,7 +7255,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:51.095Z",
+      "fetched_at": "2026-12-21T20:32:10.248Z",
       "data_source_type": "scrape"
     },
     {
@@ -10059,7 +7294,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:51.095Z",
+      "fetched_at": "2026-12-21T20:32:10.248Z",
       "data_source_type": "scrape"
     },
     {
@@ -10098,7 +7333,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:51.095Z",
+      "fetched_at": "2026-12-21T20:32:10.248Z",
       "data_source_type": "scrape"
     },
     {
@@ -10137,7 +7372,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:51.095Z",
+      "fetched_at": "2026-12-21T20:32:10.248Z",
       "data_source_type": "scrape"
     },
     {
@@ -10191,7 +7426,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:51.095Z",
+      "fetched_at": "2026-12-21T20:32:10.248Z",
       "data_source_type": "scrape"
     },
     {
@@ -10230,7 +7465,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:51.095Z",
+      "fetched_at": "2026-12-21T20:32:10.248Z",
       "data_source_type": "scrape"
     },
     {
@@ -10263,7 +7498,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:51.095Z",
+      "fetched_at": "2026-12-21T20:32:10.248Z",
       "data_source_type": "scrape"
     },
     {
@@ -10302,7 +7537,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:51.095Z",
+      "fetched_at": "2026-12-21T20:32:10.248Z",
       "data_source_type": "scrape"
     },
     {
@@ -10346,7 +7581,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-21T11:19:51.095Z",
+      "fetched_at": "2026-12-21T20:32:10.248Z",
       "data_source_type": "scrape"
     }
   ]
