@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T11:14:17.987Z",
-  "count": 208,
+  "generated_at": "2026-12-25T18:02:23.354Z",
+  "count": 205,
   "notices": [
     {
       "id": "gh-401",
@@ -33,7 +33,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:01.613Z",
+      "fetched_at": "2026-12-25T18:00:50.749Z",
       "data_source_type": "file"
     },
     {
@@ -85,7 +85,7 @@
           "rent_note": "공고문 참조"
         }
       ],
-      "fetched_at": "2026-12-25T11:13:19.383Z",
+      "fetched_at": "2026-12-25T18:01:05.788Z",
       "data_source_type": "api"
     },
     {
@@ -362,108 +362,7 @@
           "rent_note": "공고문 참조"
         }
       ],
-      "fetched_at": "2026-12-25T11:14:01.488Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-urbty-2026950089",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026950089",
-      "title": "청라 아크원 푸르지오",
-      "notice_type": "오피스텔·도시형·민간임대",
-      "region_sido": "인천",
-      "region_sigungu": null,
-      "address_detail": "인천광역시 서해구 청라동 86-1번지(인천경제자유구역 청라국제도시 M5BL)",
-      "household_count": 987,
-      "area_range": null,
-      "supply_kind": "임대",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-07",
-      "apply_end_date": "2026-12-07",
-      "announce_date": "2026-11-20",
-      "winner_date": "2026-12-11",
-      "move_in_date": "203108",
-      "contact_phone": "15516881",
-      "contact_address": "인천광역시 서해구 청라동 86-1번지(인천경제자유구역 청라국제도시 M5BL)",
-      "contact_note": "사업주체: (주)청라스마트시티",
-      "etc_note": "도시형/오피스텔/생활숙박시설/민간임대 · 오피스텔",
-      "status": null,
-      "special_supply_tags": [],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026950089&pblancNo=2026950089&houseSecd=02",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.315Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-urbty-2026950100",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026950100",
-      "title": "호반써밋 에디션 위례",
-      "notice_type": "오피스텔·도시형·민간임대",
-      "region_sido": "경기도",
-      "region_sigungu": null,
-      "address_detail": "경기도 하남시 학암동 648, 648-1 일원 (위례택지개발지구 일반상업용지 9-1, 9-2BL)",
-      "household_count": 576,
-      "area_range": null,
-      "supply_kind": "임대",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-08",
-      "apply_end_date": "2026-12-08",
-      "announce_date": "2026-12-03",
-      "winner_date": "2026-12-11",
-      "move_in_date": "203102",
-      "contact_phone": "0260107900",
-      "contact_address": "경기도 하남시 학암동 648, 648-1 일원 (위례택지개발지구 일반상업용지 9-1, 9-2BL)",
-      "contact_note": "사업주체: (주)호반건설",
-      "etc_note": "도시형/오피스텔/생활숙박시설/민간임대 · 오피스텔",
-      "status": null,
-      "special_supply_tags": [],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026950100&pblancNo=2026950100&houseSecd=02",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.315Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-remndr-2026910308",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026910308",
-      "title": "화성 향남 롯데캐슬 시그니처",
-      "notice_type": "무순위·잔여세대",
-      "region_sido": "경기도",
-      "region_sigungu": null,
-      "address_detail": "경기도 화성시 만세구 향남읍 상신리 산 13-13 일원",
-      "household_count": 37,
-      "area_range": null,
-      "supply_kind": "무순위",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-08",
-      "apply_end_date": "2026-12-08",
-      "announce_date": "2026-12-02",
-      "winner_date": "2026-12-11",
-      "move_in_date": "202912",
-      "contact_phone": "15511542",
-      "contact_address": "경기도 화성시 만세구 향남읍 상신리 산 13-13 일원",
-      "contact_note": "사업주체: 신영부동산신탁 주식회사",
-      "etc_note": "무순위",
-      "status": null,
-      "special_supply_tags": [
-        "무순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910308&pblancNo=2026910308",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.316Z",
+      "fetched_at": "2026-12-25T18:01:49.157Z",
       "data_source_type": "api"
     },
     {
@@ -500,7 +399,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.304Z",
+      "fetched_at": "2026-12-25T18:00:58.592Z",
       "data_source_type": "api"
     },
     {
@@ -537,7 +436,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.304Z",
+      "fetched_at": "2026-12-25T18:00:58.592Z",
       "data_source_type": "api"
     },
     {
@@ -574,7 +473,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.304Z",
+      "fetched_at": "2026-12-25T18:00:58.592Z",
       "data_source_type": "api"
     },
     {
@@ -611,7 +510,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.304Z",
+      "fetched_at": "2026-12-25T18:00:58.592Z",
       "data_source_type": "api"
     },
     {
@@ -648,7 +547,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.305Z",
+      "fetched_at": "2026-12-25T18:00:58.592Z",
       "data_source_type": "api"
     },
     {
@@ -685,7 +584,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.305Z",
+      "fetched_at": "2026-12-25T18:00:58.592Z",
       "data_source_type": "api"
     },
     {
@@ -722,7 +621,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.305Z",
+      "fetched_at": "2026-12-25T18:00:58.592Z",
       "data_source_type": "api"
     },
     {
@@ -759,7 +658,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.305Z",
+      "fetched_at": "2026-12-25T18:00:58.592Z",
       "data_source_type": "api"
     },
     {
@@ -794,7 +693,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.316Z",
+      "fetched_at": "2026-12-25T18:00:58.602Z",
       "data_source_type": "api"
     },
     {
@@ -829,7 +728,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.316Z",
+      "fetched_at": "2026-12-25T18:00:58.602Z",
       "data_source_type": "api"
     },
     {
@@ -866,7 +765,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.304Z",
+      "fetched_at": "2026-12-25T18:00:58.592Z",
       "data_source_type": "api"
     },
     {
@@ -902,7 +801,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.305Z",
+      "fetched_at": "2026-12-25T18:00:58.592Z",
       "data_source_type": "api"
     },
     {
@@ -935,7 +834,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.315Z",
+      "fetched_at": "2026-12-25T18:00:58.601Z",
       "data_source_type": "api"
     },
     {
@@ -968,7 +867,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.320Z",
+      "fetched_at": "2026-12-25T18:00:58.612Z",
       "data_source_type": "api"
     },
     {
@@ -1003,7 +902,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.316Z",
+      "fetched_at": "2026-12-25T18:00:58.602Z",
       "data_source_type": "api"
     },
     {
@@ -1038,7 +937,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.316Z",
+      "fetched_at": "2026-12-25T18:00:58.602Z",
       "data_source_type": "api"
     },
     {
@@ -1073,7 +972,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.316Z",
+      "fetched_at": "2026-12-25T18:00:58.602Z",
       "data_source_type": "api"
     },
     {
@@ -1106,7 +1005,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.320Z",
+      "fetched_at": "2026-12-25T18:00:58.612Z",
       "data_source_type": "api"
     },
     {
@@ -1139,7 +1038,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.320Z",
+      "fetched_at": "2026-12-25T18:00:58.612Z",
       "data_source_type": "api"
     },
     {
@@ -1172,7 +1071,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.320Z",
+      "fetched_at": "2026-12-25T18:00:58.612Z",
       "data_source_type": "api"
     },
     {
@@ -1208,7 +1107,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.304Z",
+      "fetched_at": "2026-12-25T18:00:58.592Z",
       "data_source_type": "api"
     },
     {
@@ -1241,7 +1140,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.315Z",
+      "fetched_at": "2026-12-25T18:00:58.601Z",
       "data_source_type": "api"
     },
     {
@@ -1276,7 +1175,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.316Z",
+      "fetched_at": "2026-12-25T18:00:58.602Z",
       "data_source_type": "api"
     },
     {
@@ -1311,7 +1210,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.316Z",
+      "fetched_at": "2026-12-25T18:00:58.602Z",
       "data_source_type": "api"
     },
     {
@@ -1346,7 +1245,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.316Z",
+      "fetched_at": "2026-12-25T18:00:58.602Z",
       "data_source_type": "api"
     },
     {
@@ -1379,7 +1278,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.320Z",
+      "fetched_at": "2026-12-25T18:00:58.612Z",
       "data_source_type": "api"
     },
     {
@@ -1448,7 +1347,7 @@
           "rent_note": "공고문 참조"
         }
       ],
-      "fetched_at": "2026-12-25T11:13:06.896Z",
+      "fetched_at": "2026-12-25T18:00:52.835Z",
       "data_source_type": "api"
     },
     {
@@ -1483,7 +1382,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.316Z",
+      "fetched_at": "2026-12-25T18:00:58.602Z",
       "data_source_type": "api"
     },
     {
@@ -1552,7 +1451,7 @@
       "unit_types": [
         {}
       ],
-      "fetched_at": "2026-12-25T11:14:02.215Z",
+      "fetched_at": "2026-12-25T18:01:49.967Z",
       "data_source_type": "api"
     },
     {
@@ -1589,7 +1488,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.304Z",
+      "fetched_at": "2026-12-25T18:00:58.592Z",
       "data_source_type": "api"
     },
     {
@@ -1626,7 +1525,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.304Z",
+      "fetched_at": "2026-12-25T18:00:58.592Z",
       "data_source_type": "api"
     },
     {
@@ -1663,7 +1562,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.304Z",
+      "fetched_at": "2026-12-25T18:00:58.592Z",
       "data_source_type": "api"
     },
     {
@@ -1702,7 +1601,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:33.794Z",
+      "fetched_at": "2026-12-25T18:01:22.181Z",
       "data_source_type": "scrape"
     },
     {
@@ -1787,7 +1686,7 @@
         {},
         {}
       ],
-      "fetched_at": "2026-12-25T11:13:53.676Z",
+      "fetched_at": "2026-12-25T18:01:41.137Z",
       "data_source_type": "api"
     },
     {
@@ -1872,7 +1771,7 @@
         {},
         {}
       ],
-      "fetched_at": "2026-12-25T11:13:54.166Z",
+      "fetched_at": "2026-12-25T18:01:41.729Z",
       "data_source_type": "api"
     },
     {
@@ -1908,7 +1807,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.304Z",
+      "fetched_at": "2026-12-25T18:00:58.592Z",
       "data_source_type": "api"
     },
     {
@@ -1944,7 +1843,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.304Z",
+      "fetched_at": "2026-12-25T18:00:58.592Z",
       "data_source_type": "api"
     },
     {
@@ -1996,7 +1895,7 @@
           "rent_note": "공고문 참조"
         }
       ],
-      "fetched_at": "2026-12-25T11:13:58.690Z",
+      "fetched_at": "2026-12-25T18:01:46.470Z",
       "data_source_type": "api"
     },
     {
@@ -2032,7 +1931,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.304Z",
+      "fetched_at": "2026-12-25T18:00:58.592Z",
       "data_source_type": "api"
     },
     {
@@ -2067,7 +1966,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.316Z",
+      "fetched_at": "2026-12-25T18:00:58.602Z",
       "data_source_type": "api"
     },
     {
@@ -2100,7 +1999,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.320Z",
+      "fetched_at": "2026-12-25T18:00:58.611Z",
       "data_source_type": "api"
     },
     {
@@ -2200,7 +2099,7 @@
           "rent_note": "공고문 참조"
         }
       ],
-      "fetched_at": "2026-12-25T11:13:33.719Z",
+      "fetched_at": "2026-12-25T18:01:21.701Z",
       "data_source_type": "api"
     },
     {
@@ -2254,7 +2153,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:14:02.881Z",
+      "fetched_at": "2026-12-25T18:01:50.599Z",
       "data_source_type": "api"
     },
     {
@@ -2308,7 +2207,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:14:04.275Z",
+      "fetched_at": "2026-12-25T18:01:52.057Z",
       "data_source_type": "api"
     },
     {
@@ -2345,7 +2244,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.304Z",
+      "fetched_at": "2026-12-25T18:00:58.592Z",
       "data_source_type": "api"
     },
     {
@@ -2382,7 +2281,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.304Z",
+      "fetched_at": "2026-12-25T18:00:58.592Z",
       "data_source_type": "api"
     },
     {
@@ -2419,7 +2318,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.304Z",
+      "fetched_at": "2026-12-25T18:00:58.592Z",
       "data_source_type": "api"
     },
     {
@@ -2456,7 +2355,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.304Z",
+      "fetched_at": "2026-12-25T18:00:58.592Z",
       "data_source_type": "api"
     },
     {
@@ -2493,7 +2392,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.304Z",
+      "fetched_at": "2026-12-25T18:00:58.592Z",
       "data_source_type": "api"
     },
     {
@@ -2530,7 +2429,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.304Z",
+      "fetched_at": "2026-12-25T18:00:58.592Z",
       "data_source_type": "api"
     },
     {
@@ -2565,7 +2464,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.316Z",
+      "fetched_at": "2026-12-25T18:00:58.602Z",
       "data_source_type": "api"
     },
     {
@@ -2598,7 +2497,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.320Z",
+      "fetched_at": "2026-12-25T18:00:58.612Z",
       "data_source_type": "api"
     },
     {
@@ -2635,7 +2534,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.304Z",
+      "fetched_at": "2026-12-25T18:00:58.592Z",
       "data_source_type": "api"
     },
     {
@@ -2672,7 +2571,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.304Z",
+      "fetched_at": "2026-12-25T18:00:58.592Z",
       "data_source_type": "api"
     },
     {
@@ -2709,7 +2608,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.304Z",
+      "fetched_at": "2026-12-25T18:00:58.592Z",
       "data_source_type": "api"
     },
     {
@@ -2746,7 +2645,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.304Z",
+      "fetched_at": "2026-12-25T18:00:58.592Z",
       "data_source_type": "api"
     },
     {
@@ -2800,7 +2699,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:49.282Z",
+      "fetched_at": "2026-12-25T18:01:36.745Z",
       "data_source_type": "api",
       "ai_analysis": {
         "price_and_finance": {
@@ -2858,7 +2757,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.316Z",
+      "fetched_at": "2026-12-25T18:00:58.602Z",
       "data_source_type": "api"
     },
     {
@@ -2893,7 +2792,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.316Z",
+      "fetched_at": "2026-12-25T18:00:58.602Z",
       "data_source_type": "api"
     },
     {
@@ -2928,7 +2827,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.316Z",
+      "fetched_at": "2026-12-25T18:00:58.602Z",
       "data_source_type": "api"
     },
     {
@@ -2963,7 +2862,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.316Z",
+      "fetched_at": "2026-12-25T18:00:58.602Z",
       "data_source_type": "api"
     },
     {
@@ -2998,7 +2897,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.316Z",
+      "fetched_at": "2026-12-25T18:00:58.602Z",
       "data_source_type": "api"
     },
     {
@@ -3128,7 +3027,7 @@
           "rent_note": "공고문 참조"
         }
       ],
-      "fetched_at": "2026-12-25T11:13:35.900Z",
+      "fetched_at": "2026-12-25T18:01:23.936Z",
       "data_source_type": "api"
     },
     {
@@ -3241,7 +3140,7 @@
           "rent_note": "공고문 참조"
         }
       ],
-      "fetched_at": "2026-12-25T11:13:38.077Z",
+      "fetched_at": "2026-12-25T18:01:26.146Z",
       "data_source_type": "api"
     },
     {
@@ -3326,7 +3225,7 @@
           "rent_note": "공고문 참조"
         }
       ],
-      "fetched_at": "2026-12-25T11:13:42.410Z",
+      "fetched_at": "2026-12-25T18:01:30.109Z",
       "data_source_type": "api"
     },
     {
@@ -3465,7 +3364,7 @@
           "rent_note": "공고문 참조"
         }
       ],
-      "fetched_at": "2026-12-25T11:13:48.852Z",
+      "fetched_at": "2026-12-25T18:01:36.264Z",
       "data_source_type": "api"
     },
     {
@@ -3551,7 +3450,7 @@
         {},
         {}
       ],
-      "fetched_at": "2026-12-25T11:13:15.720Z",
+      "fetched_at": "2026-12-25T18:01:01.901Z",
       "data_source_type": "api",
       "ai_analysis": {
         "price_and_finance": {
@@ -3642,7 +3541,7 @@
         {},
         {}
       ],
-      "fetched_at": "2026-12-25T11:13:16.291Z",
+      "fetched_at": "2026-12-25T18:01:02.774Z",
       "data_source_type": "api"
     },
     {
@@ -3708,7 +3607,7 @@
           "rent_note": "공고문 참조"
         }
       ],
-      "fetched_at": "2026-12-25T11:13:18.927Z",
+      "fetched_at": "2026-12-25T18:01:05.304Z",
       "data_source_type": "api"
     },
     {
@@ -3852,7 +3751,7 @@
           "rent_note": "공고문 참조"
         }
       ],
-      "fetched_at": "2026-12-25T11:13:23.621Z",
+      "fetched_at": "2026-12-25T18:01:10.265Z",
       "data_source_type": "api"
     },
     {
@@ -3938,7 +3837,7 @@
         {},
         {}
       ],
-      "fetched_at": "2026-12-25T11:13:23.975Z",
+      "fetched_at": "2026-12-25T18:01:10.664Z",
       "data_source_type": "api",
       "ai_analysis": {
         "price_and_finance": {
@@ -4026,7 +3925,7 @@
           "rent_note": "공고문 참조"
         }
       ],
-      "fetched_at": "2026-12-25T11:13:26.621Z",
+      "fetched_at": "2026-12-25T18:01:13.188Z",
       "data_source_type": "api"
     },
     {
@@ -4090,7 +3989,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:27.244Z",
+      "fetched_at": "2026-12-25T18:01:13.833Z",
       "data_source_type": "api"
     },
     {
@@ -4154,7 +4053,7 @@
         {},
         {}
       ],
-      "fetched_at": "2026-12-25T11:13:27.788Z",
+      "fetched_at": "2026-12-25T18:01:14.417Z",
       "data_source_type": "api"
     },
     {
@@ -4223,7 +4122,7 @@
         {},
         {}
       ],
-      "fetched_at": "2026-12-25T11:13:28.345Z",
+      "fetched_at": "2026-12-25T18:01:15.082Z",
       "data_source_type": "api"
     },
     {
@@ -4279,7 +4178,7 @@
       "unit_types": [
         {}
       ],
-      "fetched_at": "2026-12-25T11:13:28.854Z",
+      "fetched_at": "2026-12-25T18:01:15.589Z",
       "data_source_type": "api"
     },
     {
@@ -4405,7 +4304,7 @@
           "rent_note": "공고문 참조"
         }
       ],
-      "fetched_at": "2026-12-25T11:13:31.010Z",
+      "fetched_at": "2026-12-25T18:01:17.744Z",
       "data_source_type": "api"
     },
     {
@@ -4486,7 +4385,7 @@
           "rent_note": "공고문 참조"
         }
       ],
-      "fetched_at": "2026-12-25T11:13:44.515Z",
+      "fetched_at": "2026-12-25T18:01:32.216Z",
       "data_source_type": "api"
     },
     {
@@ -4561,7 +4460,7 @@
           "rent_note": "공고문 참조"
         }
       ],
-      "fetched_at": "2026-12-25T11:13:46.664Z",
+      "fetched_at": "2026-12-25T18:01:34.123Z",
       "data_source_type": "api"
     },
     {
@@ -4615,7 +4514,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:49.808Z",
+      "fetched_at": "2026-12-25T18:01:37.285Z",
       "data_source_type": "api"
     },
     {
@@ -4672,7 +4571,7 @@
         {},
         {}
       ],
-      "fetched_at": "2026-12-25T11:13:50.320Z",
+      "fetched_at": "2026-12-25T18:01:37.802Z",
       "data_source_type": "api"
     },
     {
@@ -4732,7 +4631,7 @@
         {},
         {}
       ],
-      "fetched_at": "2026-12-25T11:13:50.828Z",
+      "fetched_at": "2026-12-25T18:01:38.410Z",
       "data_source_type": "api"
     },
     {
@@ -4825,7 +4724,7 @@
           "rent_note": "공고문 참조"
         }
       ],
-      "fetched_at": "2026-12-25T11:13:52.971Z",
+      "fetched_at": "2026-12-25T18:01:40.350Z",
       "data_source_type": "api"
     },
     {
@@ -4861,7 +4760,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.304Z",
+      "fetched_at": "2026-12-25T18:00:58.591Z",
       "data_source_type": "api"
     },
     {
@@ -4898,7 +4797,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.304Z",
+      "fetched_at": "2026-12-25T18:00:58.591Z",
       "data_source_type": "api"
     },
     {
@@ -4935,7 +4834,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.304Z",
+      "fetched_at": "2026-12-25T18:00:58.591Z",
       "data_source_type": "api"
     },
     {
@@ -4972,7 +4871,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.304Z",
+      "fetched_at": "2026-12-25T18:00:58.591Z",
       "data_source_type": "api"
     },
     {
@@ -5009,7 +4908,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.304Z",
+      "fetched_at": "2026-12-25T18:00:58.592Z",
       "data_source_type": "api"
     },
     {
@@ -5046,7 +4945,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.304Z",
+      "fetched_at": "2026-12-25T18:00:58.592Z",
       "data_source_type": "api"
     },
     {
@@ -5083,7 +4982,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.304Z",
+      "fetched_at": "2026-12-25T18:00:58.592Z",
       "data_source_type": "api"
     },
     {
@@ -5119,7 +5018,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.316Z",
+      "fetched_at": "2026-12-25T18:00:58.602Z",
       "data_source_type": "api"
     },
     {
@@ -5223,7 +5122,7 @@
           "rent_note": "공고문 참조"
         }
       ],
-      "fetched_at": "2026-12-25T11:14:03.450Z",
+      "fetched_at": "2026-12-25T18:01:51.208Z",
       "data_source_type": "api"
     },
     {
@@ -5260,7 +5159,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.304Z",
+      "fetched_at": "2026-12-25T18:00:58.592Z",
       "data_source_type": "api"
     },
     {
@@ -5366,7 +5265,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:14:10.845Z",
+      "fetched_at": "2026-12-25T18:02:16.181Z",
       "data_source_type": "scrape"
     },
     {
@@ -5415,7 +5314,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:33.794Z",
+      "fetched_at": "2026-12-25T18:01:22.181Z",
       "data_source_type": "scrape"
     },
     {
@@ -5464,7 +5363,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:33.794Z",
+      "fetched_at": "2026-12-25T18:01:22.181Z",
       "data_source_type": "scrape"
     },
     {
@@ -5550,7 +5449,7 @@
         {},
         {}
       ],
-      "fetched_at": "2026-12-25T11:13:56.682Z",
+      "fetched_at": "2026-12-25T18:01:44.408Z",
       "data_source_type": "api",
       "ai_analysis": {
         "price_and_finance": {
@@ -5658,7 +5557,7 @@
         {},
         {}
       ],
-      "fetched_at": "2026-12-25T11:14:01.848Z",
+      "fetched_at": "2026-12-25T18:01:49.569Z",
       "data_source_type": "api",
       "ai_analysis": {
         "price_and_finance": {
@@ -5716,7 +5615,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.304Z",
+      "fetched_at": "2026-12-25T18:00:58.592Z",
       "data_source_type": "api"
     },
     {
@@ -5749,7 +5648,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.315Z",
+      "fetched_at": "2026-12-25T18:00:58.601Z",
       "data_source_type": "api"
     },
     {
@@ -5809,7 +5708,7 @@
         {},
         {}
       ],
-      "fetched_at": "2026-12-25T11:13:01.508Z",
+      "fetched_at": "2026-12-25T18:00:47.146Z",
       "data_source_type": "api"
     },
     {
@@ -5868,7 +5767,7 @@
         {},
         {}
       ],
-      "fetched_at": "2026-12-25T11:13:02.073Z",
+      "fetched_at": "2026-12-25T18:00:47.697Z",
       "data_source_type": "api"
     },
     {
@@ -5922,7 +5821,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:02.593Z",
+      "fetched_at": "2026-12-25T18:00:48.277Z",
       "data_source_type": "api"
     },
     {
@@ -5982,7 +5881,7 @@
         {},
         {}
       ],
-      "fetched_at": "2026-12-25T11:13:03.090Z",
+      "fetched_at": "2026-12-25T18:00:48.841Z",
       "data_source_type": "api"
     },
     {
@@ -6044,7 +5943,7 @@
         {},
         {}
       ],
-      "fetched_at": "2026-12-25T11:13:03.686Z",
+      "fetched_at": "2026-12-25T18:00:49.495Z",
       "data_source_type": "api"
     },
     {
@@ -6103,7 +6002,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.271Z",
+      "fetched_at": "2026-12-25T18:00:50.188Z",
       "data_source_type": "api"
     },
     {
@@ -6159,7 +6058,7 @@
       "unit_types": [
         {}
       ],
-      "fetched_at": "2026-12-25T11:13:09.570Z",
+      "fetched_at": "2026-12-25T18:00:55.309Z",
       "data_source_type": "api"
     },
     {
@@ -6217,7 +6116,7 @@
         {},
         {}
       ],
-      "fetched_at": "2026-12-25T11:13:10.043Z",
+      "fetched_at": "2026-12-25T18:00:55.936Z",
       "data_source_type": "api"
     },
     {
@@ -6274,7 +6173,7 @@
         {},
         {}
       ],
-      "fetched_at": "2026-12-25T11:13:10.567Z",
+      "fetched_at": "2026-12-25T18:00:56.478Z",
       "data_source_type": "api"
     },
     {
@@ -6328,7 +6227,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:11.067Z",
+      "fetched_at": "2026-12-25T18:00:57.017Z",
       "data_source_type": "api"
     },
     {
@@ -6429,7 +6328,7 @@
           "rent_note": "공고문 참조"
         }
       ],
-      "fetched_at": "2026-12-25T11:13:13.191Z",
+      "fetched_at": "2026-12-25T18:00:59.154Z",
       "data_source_type": "api"
     },
     {
@@ -6589,7 +6488,7 @@
           "rent_note": "공고문 참조"
         }
       ],
-      "fetched_at": "2026-12-25T11:13:15.362Z",
+      "fetched_at": "2026-12-25T18:01:01.316Z",
       "data_source_type": "api"
     },
     {
@@ -6625,7 +6524,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.304Z",
+      "fetched_at": "2026-12-25T18:00:58.591Z",
       "data_source_type": "api"
     },
     {
@@ -6662,7 +6561,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.304Z",
+      "fetched_at": "2026-12-25T18:00:58.591Z",
       "data_source_type": "api"
     },
     {
@@ -6706,7 +6605,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:33.794Z",
+      "fetched_at": "2026-12-25T18:01:22.181Z",
       "data_source_type": "scrape"
     },
     {
@@ -6835,7 +6734,7 @@
           "rent_note": "공고문 참조"
         }
       ],
-      "fetched_at": "2026-12-25T11:13:09.051Z",
+      "fetched_at": "2026-12-25T18:00:54.752Z",
       "data_source_type": "api"
     },
     {
@@ -6872,7 +6771,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.304Z",
+      "fetched_at": "2026-12-25T18:00:58.591Z",
       "data_source_type": "api"
     },
     {
@@ -6909,7 +6808,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.304Z",
+      "fetched_at": "2026-12-25T18:00:58.591Z",
       "data_source_type": "api"
     },
     {
@@ -7002,7 +6901,7 @@
           "rent_note": "공고문 참조"
         }
       ],
-      "fetched_at": "2026-12-25T11:13:33.170Z",
+      "fetched_at": "2026-12-25T18:01:19.913Z",
       "data_source_type": "api"
     },
     {
@@ -7202,7 +7101,7 @@
           "rent_note": "공고문 참조"
         }
       ],
-      "fetched_at": "2026-12-25T11:13:40.300Z",
+      "fetched_at": "2026-12-25T18:01:28.164Z",
       "data_source_type": "api"
     },
     {
@@ -7246,7 +7145,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:33.794Z",
+      "fetched_at": "2026-12-25T18:01:22.181Z",
       "data_source_type": "scrape"
     },
     {
@@ -7290,7 +7189,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:33.794Z",
+      "fetched_at": "2026-12-25T18:01:22.181Z",
       "data_source_type": "scrape"
     },
     {
@@ -7327,7 +7226,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:04.304Z",
+      "fetched_at": "2026-12-25T18:00:58.591Z",
       "data_source_type": "api"
     },
     {
@@ -7386,7 +7285,7 @@
           "rent_note": "공고문 참조"
         }
       ],
-      "fetched_at": "2026-12-25T11:13:21.387Z",
+      "fetched_at": "2026-12-25T18:01:07.866Z",
       "data_source_type": "api"
     },
     {
@@ -7438,7 +7337,7 @@
           "rent_note": "공고문 참조"
         }
       ],
-      "fetched_at": "2026-12-25T11:13:56.190Z",
+      "fetched_at": "2026-12-25T18:01:43.822Z",
       "data_source_type": "api"
     },
     {
@@ -7502,7 +7401,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:53.310Z",
+      "fetched_at": "2026-12-25T18:01:40.729Z",
       "data_source_type": "api",
       "ai_analysis": {
         "price_and_finance": {
@@ -7558,7 +7457,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:01.616Z",
+      "fetched_at": "2026-12-25T18:00:50.752Z",
       "data_source_type": "file"
     },
     {
@@ -7592,7 +7491,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:01.616Z",
+      "fetched_at": "2026-12-25T18:00:50.752Z",
       "data_source_type": "file"
     },
     {
@@ -7626,7 +7525,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:01.616Z",
+      "fetched_at": "2026-12-25T18:00:50.753Z",
       "data_source_type": "file"
     },
     {
@@ -7660,7 +7559,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:01.616Z",
+      "fetched_at": "2026-12-25T18:00:50.753Z",
       "data_source_type": "file"
     },
     {
@@ -7694,7 +7593,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:01.616Z",
+      "fetched_at": "2026-12-25T18:00:50.753Z",
       "data_source_type": "file"
     },
     {
@@ -7728,7 +7627,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:01.616Z",
+      "fetched_at": "2026-12-25T18:00:50.753Z",
       "data_source_type": "file"
     },
     {
@@ -7762,7 +7661,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:01.616Z",
+      "fetched_at": "2026-12-25T18:00:50.753Z",
       "data_source_type": "file"
     },
     {
@@ -7796,7 +7695,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:01.616Z",
+      "fetched_at": "2026-12-25T18:00:50.753Z",
       "data_source_type": "file"
     },
     {
@@ -7830,7 +7729,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:01.616Z",
+      "fetched_at": "2026-12-25T18:00:50.753Z",
       "data_source_type": "file"
     },
     {
@@ -7864,7 +7763,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:01.616Z",
+      "fetched_at": "2026-12-25T18:00:50.753Z",
       "data_source_type": "file"
     },
     {
@@ -7898,7 +7797,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:01.616Z",
+      "fetched_at": "2026-12-25T18:00:50.753Z",
       "data_source_type": "file"
     },
     {
@@ -7932,7 +7831,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:01.616Z",
+      "fetched_at": "2026-12-25T18:00:50.753Z",
       "data_source_type": "file"
     },
     {
@@ -7966,7 +7865,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:01.616Z",
+      "fetched_at": "2026-12-25T18:00:50.753Z",
       "data_source_type": "file"
     },
     {
@@ -8000,7 +7899,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:01.616Z",
+      "fetched_at": "2026-12-25T18:00:50.753Z",
       "data_source_type": "file"
     },
     {
@@ -8034,7 +7933,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:01.616Z",
+      "fetched_at": "2026-12-25T18:00:50.753Z",
       "data_source_type": "file"
     },
     {
@@ -8068,7 +7967,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:01.616Z",
+      "fetched_at": "2026-12-25T18:00:50.753Z",
       "data_source_type": "file"
     },
     {
@@ -8102,7 +8001,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:01.616Z",
+      "fetched_at": "2026-12-25T18:00:50.753Z",
       "data_source_type": "file"
     },
     {
@@ -8136,7 +8035,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:01.616Z",
+      "fetched_at": "2026-12-25T18:00:50.753Z",
       "data_source_type": "file"
     },
     {
@@ -8170,7 +8069,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:01.616Z",
+      "fetched_at": "2026-12-25T18:00:50.753Z",
       "data_source_type": "file"
     },
     {
@@ -8204,7 +8103,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:01.617Z",
+      "fetched_at": "2026-12-25T18:00:50.753Z",
       "data_source_type": "file"
     },
     {
@@ -8238,7 +8137,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:01.617Z",
+      "fetched_at": "2026-12-25T18:00:50.753Z",
       "data_source_type": "file"
     },
     {
@@ -8272,7 +8171,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:01.617Z",
+      "fetched_at": "2026-12-25T18:00:50.753Z",
       "data_source_type": "file"
     },
     {
@@ -8306,7 +8205,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:01.617Z",
+      "fetched_at": "2026-12-25T18:00:50.753Z",
       "data_source_type": "file"
     },
     {
@@ -8340,7 +8239,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:01.617Z",
+      "fetched_at": "2026-12-25T18:00:50.753Z",
       "data_source_type": "file"
     },
     {
@@ -8374,7 +8273,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:01.617Z",
+      "fetched_at": "2026-12-25T18:00:50.753Z",
       "data_source_type": "file"
     },
     {
@@ -8408,7 +8307,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:01.617Z",
+      "fetched_at": "2026-12-25T18:00:50.753Z",
       "data_source_type": "file"
     },
     {
@@ -8442,7 +8341,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:01.617Z",
+      "fetched_at": "2026-12-25T18:00:50.753Z",
       "data_source_type": "file"
     },
     {
@@ -8476,7 +8375,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:01.617Z",
+      "fetched_at": "2026-12-25T18:00:50.753Z",
       "data_source_type": "file"
     },
     {
@@ -8510,7 +8409,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:01.617Z",
+      "fetched_at": "2026-12-25T18:00:50.753Z",
       "data_source_type": "file"
     },
     {
@@ -8544,7 +8443,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:01.617Z",
+      "fetched_at": "2026-12-25T18:00:50.753Z",
       "data_source_type": "file"
     },
     {
@@ -8578,7 +8477,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:01.617Z",
+      "fetched_at": "2026-12-25T18:00:50.753Z",
       "data_source_type": "file"
     },
     {
@@ -8612,7 +8511,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:01.617Z",
+      "fetched_at": "2026-12-25T18:00:50.753Z",
       "data_source_type": "file"
     },
     {
@@ -8646,7 +8545,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:01.617Z",
+      "fetched_at": "2026-12-25T18:00:50.753Z",
       "data_source_type": "file"
     },
     {
@@ -8680,7 +8579,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:01.617Z",
+      "fetched_at": "2026-12-25T18:00:50.753Z",
       "data_source_type": "file"
     },
     {
@@ -8714,7 +8613,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:01.617Z",
+      "fetched_at": "2026-12-25T18:00:50.753Z",
       "data_source_type": "file"
     },
     {
@@ -8748,7 +8647,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:01.617Z",
+      "fetched_at": "2026-12-25T18:00:50.753Z",
       "data_source_type": "file"
     },
     {
@@ -8782,7 +8681,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:01.617Z",
+      "fetched_at": "2026-12-25T18:00:50.753Z",
       "data_source_type": "file"
     },
     {
@@ -8816,7 +8715,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:01.617Z",
+      "fetched_at": "2026-12-25T18:00:50.753Z",
       "data_source_type": "file"
     },
     {
@@ -8850,7 +8749,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:01.617Z",
+      "fetched_at": "2026-12-25T18:00:50.753Z",
       "data_source_type": "file"
     },
     {
@@ -8884,7 +8783,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:01.617Z",
+      "fetched_at": "2026-12-25T18:00:50.753Z",
       "data_source_type": "file"
     },
     {
@@ -8918,7 +8817,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:01.617Z",
+      "fetched_at": "2026-12-25T18:00:50.754Z",
       "data_source_type": "file"
     },
     {
@@ -8952,7 +8851,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:01.617Z",
+      "fetched_at": "2026-12-25T18:00:50.754Z",
       "data_source_type": "file"
     },
     {
@@ -8986,7 +8885,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:01.617Z",
+      "fetched_at": "2026-12-25T18:00:50.754Z",
       "data_source_type": "file"
     },
     {
@@ -9020,7 +8919,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:01.617Z",
+      "fetched_at": "2026-12-25T18:00:50.754Z",
       "data_source_type": "file"
     },
     {
@@ -9054,7 +8953,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:01.617Z",
+      "fetched_at": "2026-12-25T18:00:50.754Z",
       "data_source_type": "file"
     },
     {
@@ -9088,7 +8987,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:01.618Z",
+      "fetched_at": "2026-12-25T18:00:50.755Z",
       "data_source_type": "file"
     },
     {
@@ -9122,7 +9021,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:01.619Z",
+      "fetched_at": "2026-12-25T18:00:50.755Z",
       "data_source_type": "file"
     },
     {
@@ -9176,7 +9075,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:33.794Z",
+      "fetched_at": "2026-12-25T18:01:22.181Z",
       "data_source_type": "scrape"
     },
     {
@@ -9215,7 +9114,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:33.794Z",
+      "fetched_at": "2026-12-25T18:01:22.181Z",
       "data_source_type": "scrape"
     },
     {
@@ -9269,7 +9168,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:33.794Z",
+      "fetched_at": "2026-12-25T18:01:22.181Z",
       "data_source_type": "scrape"
     },
     {
@@ -9323,7 +9222,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:33.794Z",
+      "fetched_at": "2026-12-25T18:01:22.181Z",
       "data_source_type": "scrape"
     },
     {
@@ -9372,7 +9271,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:33.794Z",
+      "fetched_at": "2026-12-25T18:01:22.181Z",
       "data_source_type": "scrape"
     },
     {
@@ -9441,7 +9340,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:33.794Z",
+      "fetched_at": "2026-12-25T18:01:22.181Z",
       "data_source_type": "scrape"
     },
     {
@@ -9490,7 +9389,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:33.794Z",
+      "fetched_at": "2026-12-25T18:01:22.181Z",
       "data_source_type": "scrape"
     },
     {
@@ -9534,7 +9433,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:33.794Z",
+      "fetched_at": "2026-12-25T18:01:22.181Z",
       "data_source_type": "scrape"
     },
     {
@@ -9613,7 +9512,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:33.794Z",
+      "fetched_at": "2026-12-25T18:01:22.181Z",
       "data_source_type": "scrape"
     },
     {
@@ -9662,7 +9561,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:33.794Z",
+      "fetched_at": "2026-12-25T18:01:22.181Z",
       "data_source_type": "scrape"
     },
     {
@@ -9711,7 +9610,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:33.794Z",
+      "fetched_at": "2026-12-25T18:01:22.181Z",
       "data_source_type": "scrape"
     },
     {
@@ -9750,7 +9649,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:33.794Z",
+      "fetched_at": "2026-12-25T18:01:22.181Z",
       "data_source_type": "scrape"
     },
     {
@@ -9794,7 +9693,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:33.794Z",
+      "fetched_at": "2026-12-25T18:01:22.181Z",
       "data_source_type": "scrape"
     },
     {
@@ -9827,7 +9726,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:33.794Z",
+      "fetched_at": "2026-12-25T18:01:22.181Z",
       "data_source_type": "scrape"
     },
     {
@@ -9891,7 +9790,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:33.794Z",
+      "fetched_at": "2026-12-25T18:01:22.181Z",
       "data_source_type": "scrape"
     },
     {
@@ -9935,7 +9834,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:33.794Z",
+      "fetched_at": "2026-12-25T18:01:22.181Z",
       "data_source_type": "scrape"
     },
     {
@@ -9984,7 +9883,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:33.794Z",
+      "fetched_at": "2026-12-25T18:01:22.181Z",
       "data_source_type": "scrape"
     },
     {
@@ -10038,7 +9937,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:33.794Z",
+      "fetched_at": "2026-12-25T18:01:22.181Z",
       "data_source_type": "scrape"
     },
     {
@@ -10077,7 +9976,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:33.794Z",
+      "fetched_at": "2026-12-25T18:01:22.181Z",
       "data_source_type": "scrape"
     },
     {
@@ -10116,7 +10015,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:33.794Z",
+      "fetched_at": "2026-12-25T18:01:22.181Z",
       "data_source_type": "scrape"
     },
     {
@@ -10160,7 +10059,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:33.794Z",
+      "fetched_at": "2026-12-25T18:01:22.181Z",
       "data_source_type": "scrape"
     },
     {
@@ -10224,7 +10123,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:33.794Z",
+      "fetched_at": "2026-12-25T18:01:22.181Z",
       "data_source_type": "scrape"
     },
     {
@@ -10273,7 +10172,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:33.794Z",
+      "fetched_at": "2026-12-25T18:01:22.181Z",
       "data_source_type": "scrape"
     },
     {
@@ -10312,7 +10211,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:33.794Z",
+      "fetched_at": "2026-12-25T18:01:22.181Z",
       "data_source_type": "scrape"
     },
     {
@@ -10351,7 +10250,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:33.794Z",
+      "fetched_at": "2026-12-25T18:01:22.181Z",
       "data_source_type": "scrape"
     },
     {
@@ -10390,7 +10289,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:33.794Z",
+      "fetched_at": "2026-12-25T18:01:22.181Z",
       "data_source_type": "scrape"
     },
     {
@@ -10444,7 +10343,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:33.794Z",
+      "fetched_at": "2026-12-25T18:01:22.182Z",
       "data_source_type": "scrape"
     },
     {
@@ -10483,7 +10382,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:33.794Z",
+      "fetched_at": "2026-12-25T18:01:22.182Z",
       "data_source_type": "scrape"
     },
     {
@@ -10516,7 +10415,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2026-12-25T11:13:33.794Z",
+      "fetched_at": "2026-12-25T18:01:22.182Z",
       "data_source_type": "scrape"
     }
   ]
