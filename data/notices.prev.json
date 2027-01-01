@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T14:06:59.434Z",
-  "count": 199,
+  "generated_at": "2027-01-01T21:55:32.574Z",
+  "count": 194,
   "notices": [
     {
       "id": "gh-401",
@@ -33,7 +33,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:26.300Z",
+      "fetched_at": "2027-01-01T21:52:36.780Z",
       "data_source_type": "file"
     },
     {
@@ -85,7 +85,7 @@
           "rent_note": "공고문 참조"
         }
       ],
-      "fetched_at": "2027-01-01T14:06:06.514Z",
+      "fetched_at": "2027-01-01T21:53:16.726Z",
       "data_source_type": "api"
     },
     {
@@ -121,7 +121,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:32.110Z",
+      "fetched_at": "2027-01-01T21:52:40.456Z",
       "data_source_type": "api"
     },
     {
@@ -157,178 +157,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:32.110Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-urbty-2026950102",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026950102",
-      "title": "왕십리역 어반홈스 A동",
-      "notice_type": "오피스텔·도시형·민간임대",
-      "region_sido": "서울",
-      "region_sigungu": null,
-      "address_detail": "서울특별시 성동구 도선동 114,115번지",
-      "household_count": 17,
-      "area_range": null,
-      "supply_kind": "임대",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-09",
-      "apply_end_date": "2026-12-15",
-      "announce_date": "2026-12-04",
-      "winner_date": "2026-12-18",
-      "move_in_date": "202612",
-      "contact_phone": "16681252",
-      "contact_address": "서울특별시 성동구 도선동 114,115번지",
-      "contact_note": "사업주체: 교보자산신탁(주)",
-      "etc_note": "도시형/오피스텔/생활숙박시설/민간임대 · 오피스텔",
-      "status": null,
-      "special_supply_tags": [],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026950102&pblancNo=2026950102&houseSecd=02",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:32.119Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-remndr-2026910319",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026910319",
-      "title": "남춘천 센트레빌",
-      "notice_type": "무순위·잔여세대",
-      "region_sido": "강원",
-      "region_sigungu": null,
-      "address_detail": "강원특별자치도 춘천시 효자동 681-12 일원",
-      "household_count": 119,
-      "area_range": null,
-      "supply_kind": "무순위",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-15",
-      "apply_end_date": "2026-12-15",
-      "announce_date": "2026-12-10",
-      "winner_date": "2026-12-18",
-      "move_in_date": "203010",
-      "contact_phone": "0332533000",
-      "contact_address": "강원특별자치도 춘천시 효자동 681-12 일원",
-      "contact_note": "사업주체: (주)케이티에스테이트",
-      "etc_note": "무순위",
-      "status": null,
-      "special_supply_tags": [
-        "무순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910319&pblancNo=2026910319",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:32.120Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-remndr-2026910316",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026910316",
-      "title": "연산 센텀 월드메르디앙",
-      "notice_type": "무순위·잔여세대",
-      "region_sido": "부산",
-      "region_sigungu": null,
-      "address_detail": "부산광역시 연제구 연산동 418-8(외1필지)",
-      "household_count": 10,
-      "area_range": null,
-      "supply_kind": "무순위",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-15",
-      "apply_end_date": "2026-12-15",
-      "announce_date": "2026-12-10",
-      "winner_date": "2026-12-18",
-      "move_in_date": "202904",
-      "contact_phone": "0517580900",
-      "contact_address": "부산광역시 연제구 연산동 418-8(외1필지)",
-      "contact_note": "사업주체: 연산동태광맨션가로주택정비사업조합",
-      "etc_note": "무순위",
-      "status": null,
-      "special_supply_tags": [
-        "무순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910316&pblancNo=2026910316",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:32.120Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-remndr-2026910314",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026910314",
-      "title": "천왕역 모아엘가 트레뷰(12차)",
-      "notice_type": "무순위·잔여세대",
-      "region_sido": "서울",
-      "region_sigungu": null,
-      "address_detail": "서울특별시 구로구 오리로 1165",
-      "household_count": 18,
-      "area_range": null,
-      "supply_kind": "무순위",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2026-12-15",
-      "apply_end_date": "2026-12-15",
-      "announce_date": "2026-12-10",
-      "winner_date": "2026-12-18",
-      "move_in_date": "202703",
-      "contact_phone": "0269511232",
-      "contact_address": "서울특별시 구로구 오리로 1165",
-      "contact_note": "사업주체: 주식회사 이레에이치앤씨",
-      "etc_note": "무순위",
-      "status": null,
-      "special_supply_tags": [
-        "무순위"
-      ],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910314&pblancNo=2026910314",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:32.120Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "reb-opt-2026940269",
-      "source_agency": "청약홈",
-      "source_notice_id": "2026940269",
-      "title": "풍무역세권 수자인 그라센트 2차(6차)",
-      "notice_type": "임의공급",
-      "region_sido": "경기도",
-      "region_sigungu": null,
-      "address_detail": "경기도 김포시 풍무역세권도시개발사업 B1BL(김포시 사우동 167-1번지)",
-      "household_count": 6,
-      "area_range": null,
-      "supply_kind": "임의공급",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "20261211",
-      "apply_end_date": "20261215",
-      "announce_date": "20261209",
-      "winner_date": "20261218",
-      "move_in_date": "202901",
-      "contact_phone": "15511710",
-      "contact_address": "경기도 김포시 풍무역세권도시개발사업 B1BL(김포시 사우동 167-1번지)",
-      "contact_note": "사업주체: 주식회사 비에스한양, 주식회사 비에스산업",
-      "etc_note": "임의공급",
-      "status": null,
-      "special_supply_tags": [],
-      "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940269&pblancNo=2026940269",
-      "attachment_urls": [],
-      "image_urls": [],
-      "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:32.130Z",
+      "fetched_at": "2027-01-01T21:52:40.456Z",
       "data_source_type": "api"
     },
     {
@@ -397,7 +226,7 @@
           "rent_note": "공고문 참조"
         }
       ],
-      "fetched_at": "2027-01-01T14:05:53.973Z",
+      "fetched_at": "2027-01-01T21:53:03.334Z",
       "data_source_type": "api"
     },
     {
@@ -432,7 +261,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:32.120Z",
+      "fetched_at": "2027-01-01T21:52:40.465Z",
       "data_source_type": "api"
     },
     {
@@ -469,7 +298,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:32.110Z",
+      "fetched_at": "2027-01-01T21:52:40.456Z",
       "data_source_type": "api"
     },
     {
@@ -506,7 +335,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:32.110Z",
+      "fetched_at": "2027-01-01T21:52:40.456Z",
       "data_source_type": "api"
     },
     {
@@ -543,7 +372,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:32.110Z",
+      "fetched_at": "2027-01-01T21:52:40.456Z",
       "data_source_type": "api"
     },
     {
@@ -582,7 +411,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:57.930Z",
+      "fetched_at": "2027-01-01T21:53:10.791Z",
       "data_source_type": "scrape"
     },
     {
@@ -618,7 +447,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:32.110Z",
+      "fetched_at": "2027-01-01T21:52:40.456Z",
       "data_source_type": "api"
     },
     {
@@ -654,7 +483,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:32.110Z",
+      "fetched_at": "2027-01-01T21:52:40.456Z",
       "data_source_type": "api"
     },
     {
@@ -690,7 +519,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:32.110Z",
+      "fetched_at": "2027-01-01T21:52:40.456Z",
       "data_source_type": "api"
     },
     {
@@ -725,7 +554,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:32.120Z",
+      "fetched_at": "2027-01-01T21:52:40.465Z",
       "data_source_type": "api"
     },
     {
@@ -758,7 +587,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:32.130Z",
+      "fetched_at": "2027-01-01T21:52:40.467Z",
       "data_source_type": "api"
     },
     {
@@ -795,7 +624,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:32.110Z",
+      "fetched_at": "2027-01-01T21:52:40.456Z",
       "data_source_type": "api"
     },
     {
@@ -832,7 +661,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:32.110Z",
+      "fetched_at": "2027-01-01T21:52:40.456Z",
       "data_source_type": "api"
     },
     {
@@ -869,7 +698,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:32.110Z",
+      "fetched_at": "2027-01-01T21:52:40.456Z",
       "data_source_type": "api"
     },
     {
@@ -906,7 +735,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:32.110Z",
+      "fetched_at": "2027-01-01T21:52:40.456Z",
       "data_source_type": "api"
     },
     {
@@ -943,7 +772,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:32.110Z",
+      "fetched_at": "2027-01-01T21:52:40.456Z",
       "data_source_type": "api"
     },
     {
@@ -980,7 +809,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:32.110Z",
+      "fetched_at": "2027-01-01T21:52:40.456Z",
       "data_source_type": "api"
     },
     {
@@ -1015,7 +844,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:32.120Z",
+      "fetched_at": "2027-01-01T21:52:40.465Z",
       "data_source_type": "api"
     },
     {
@@ -1048,7 +877,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:32.130Z",
+      "fetched_at": "2027-01-01T21:52:40.468Z",
       "data_source_type": "api"
     },
     {
@@ -1085,7 +914,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:32.110Z",
+      "fetched_at": "2027-01-01T21:52:40.456Z",
       "data_source_type": "api"
     },
     {
@@ -1122,7 +951,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:32.110Z",
+      "fetched_at": "2027-01-01T21:52:40.456Z",
       "data_source_type": "api"
     },
     {
@@ -1159,7 +988,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:32.110Z",
+      "fetched_at": "2027-01-01T21:52:40.456Z",
       "data_source_type": "api"
     },
     {
@@ -1196,7 +1025,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:32.110Z",
+      "fetched_at": "2027-01-01T21:52:40.456Z",
       "data_source_type": "api"
     },
     {
@@ -1232,7 +1061,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:32.120Z",
+      "fetched_at": "2027-01-01T21:52:40.465Z",
       "data_source_type": "api"
     },
     {
@@ -1267,7 +1096,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:32.120Z",
+      "fetched_at": "2027-01-01T21:52:40.465Z",
       "data_source_type": "api"
     },
     {
@@ -1302,7 +1131,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:32.120Z",
+      "fetched_at": "2027-01-01T21:52:40.465Z",
       "data_source_type": "api"
     },
     {
@@ -1337,7 +1166,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:32.120Z",
+      "fetched_at": "2027-01-01T21:52:40.465Z",
       "data_source_type": "api"
     },
     {
@@ -1372,7 +1201,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:32.120Z",
+      "fetched_at": "2027-01-01T21:52:40.465Z",
       "data_source_type": "api"
     },
     {
@@ -1458,7 +1287,7 @@
         {},
         {}
       ],
-      "fetched_at": "2027-01-01T14:06:02.820Z",
+      "fetched_at": "2027-01-01T21:53:12.004Z",
       "data_source_type": "api"
     },
     {
@@ -1527,7 +1356,7 @@
         {},
         {}
       ],
-      "fetched_at": "2027-01-01T14:06:03.431Z",
+      "fetched_at": "2027-01-01T21:53:12.589Z",
       "data_source_type": "api"
     },
     {
@@ -1671,7 +1500,7 @@
           "rent_note": "공고문 참조"
         }
       ],
-      "fetched_at": "2027-01-01T14:06:10.802Z",
+      "fetched_at": "2027-01-01T21:53:20.875Z",
       "data_source_type": "api"
     },
     {
@@ -1757,7 +1586,7 @@
         {},
         {}
       ],
-      "fetched_at": "2027-01-01T14:06:11.157Z",
+      "fetched_at": "2027-01-01T21:53:21.263Z",
       "data_source_type": "api"
     },
     {
@@ -1821,7 +1650,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:06:14.366Z",
+      "fetched_at": "2027-01-01T21:53:24.359Z",
       "data_source_type": "api"
     },
     {
@@ -1885,7 +1714,7 @@
         {},
         {}
       ],
-      "fetched_at": "2027-01-01T14:06:14.849Z",
+      "fetched_at": "2027-01-01T21:53:24.909Z",
       "data_source_type": "api"
     },
     {
@@ -1954,7 +1783,7 @@
         {},
         {}
       ],
-      "fetched_at": "2027-01-01T14:06:15.395Z",
+      "fetched_at": "2027-01-01T21:53:25.504Z",
       "data_source_type": "api"
     },
     {
@@ -2010,7 +1839,7 @@
       "unit_types": [
         {}
       ],
-      "fetched_at": "2027-01-01T14:06:15.855Z",
+      "fetched_at": "2027-01-01T21:53:26.065Z",
       "data_source_type": "api"
     },
     {
@@ -2046,7 +1875,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:32.109Z",
+      "fetched_at": "2027-01-01T21:52:40.456Z",
       "data_source_type": "api"
     },
     {
@@ -2083,7 +1912,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:32.109Z",
+      "fetched_at": "2027-01-01T21:52:40.456Z",
       "data_source_type": "api"
     },
     {
@@ -2120,7 +1949,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:32.109Z",
+      "fetched_at": "2027-01-01T21:52:40.456Z",
       "data_source_type": "api"
     },
     {
@@ -2157,7 +1986,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:32.110Z",
+      "fetched_at": "2027-01-01T21:52:40.456Z",
       "data_source_type": "api"
     },
     {
@@ -2194,7 +2023,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:32.110Z",
+      "fetched_at": "2027-01-01T21:52:40.456Z",
       "data_source_type": "api"
     },
     {
@@ -2231,7 +2060,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:32.110Z",
+      "fetched_at": "2027-01-01T21:52:40.456Z",
       "data_source_type": "api"
     },
     {
@@ -2268,7 +2097,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:32.110Z",
+      "fetched_at": "2027-01-01T21:52:40.456Z",
       "data_source_type": "api"
     },
     {
@@ -2304,7 +2133,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:32.120Z",
+      "fetched_at": "2027-01-01T21:52:40.465Z",
       "data_source_type": "api"
     },
     {
@@ -2341,7 +2170,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:32.110Z",
+      "fetched_at": "2027-01-01T21:52:40.456Z",
       "data_source_type": "api"
     },
     {
@@ -2376,7 +2205,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:32.120Z",
+      "fetched_at": "2027-01-01T21:52:40.465Z",
       "data_source_type": "api"
     },
     {
@@ -2411,7 +2240,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:32.120Z",
+      "fetched_at": "2027-01-01T21:52:40.465Z",
       "data_source_type": "api"
     },
     {
@@ -2447,7 +2276,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:32.110Z",
+      "fetched_at": "2027-01-01T21:52:40.456Z",
       "data_source_type": "api"
     },
     {
@@ -2480,7 +2309,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:32.119Z",
+      "fetched_at": "2027-01-01T21:52:40.464Z",
       "data_source_type": "api"
     },
     {
@@ -2515,7 +2344,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:32.120Z",
+      "fetched_at": "2027-01-01T21:52:40.465Z",
       "data_source_type": "api"
     },
     {
@@ -2575,7 +2404,7 @@
         {},
         {}
       ],
-      "fetched_at": "2027-01-01T14:05:33.040Z",
+      "fetched_at": "2027-01-01T21:52:44.172Z",
       "data_source_type": "api"
     },
     {
@@ -2634,7 +2463,7 @@
         {},
         {}
       ],
-      "fetched_at": "2027-01-01T14:05:33.590Z",
+      "fetched_at": "2027-01-01T21:52:44.691Z",
       "data_source_type": "api"
     },
     {
@@ -2688,7 +2517,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:34.165Z",
+      "fetched_at": "2027-01-01T21:52:45.246Z",
       "data_source_type": "api"
     },
     {
@@ -2748,7 +2577,7 @@
         {},
         {}
       ],
-      "fetched_at": "2027-01-01T14:05:48.556Z",
+      "fetched_at": "2027-01-01T21:52:57.852Z",
       "data_source_type": "api"
     },
     {
@@ -2807,7 +2636,7 @@
         {},
         {}
       ],
-      "fetched_at": "2027-01-01T14:05:49.108Z",
+      "fetched_at": "2027-01-01T21:52:58.374Z",
       "data_source_type": "api"
     },
     {
@@ -2861,7 +2690,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:49.675Z",
+      "fetched_at": "2027-01-01T21:52:58.969Z",
       "data_source_type": "api"
     },
     {
@@ -2921,7 +2750,7 @@
         {},
         {}
       ],
-      "fetched_at": "2027-01-01T14:05:50.167Z",
+      "fetched_at": "2027-01-01T21:52:59.495Z",
       "data_source_type": "api"
     },
     {
@@ -2983,7 +2812,7 @@
         {},
         {}
       ],
-      "fetched_at": "2027-01-01T14:05:50.774Z",
+      "fetched_at": "2027-01-01T21:53:00.079Z",
       "data_source_type": "api"
     },
     {
@@ -3042,7 +2871,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:51.338Z",
+      "fetched_at": "2027-01-01T21:53:00.726Z",
       "data_source_type": "api"
     },
     {
@@ -3098,7 +2927,7 @@
       "unit_types": [
         {}
       ],
-      "fetched_at": "2027-01-01T14:05:56.563Z",
+      "fetched_at": "2027-01-01T21:53:05.980Z",
       "data_source_type": "api"
     },
     {
@@ -3156,7 +2985,7 @@
         {},
         {}
       ],
-      "fetched_at": "2027-01-01T14:05:57.053Z",
+      "fetched_at": "2027-01-01T21:53:06.490Z",
       "data_source_type": "api"
     },
     {
@@ -3213,7 +3042,7 @@
         {},
         {}
       ],
-      "fetched_at": "2027-01-01T14:05:57.587Z",
+      "fetched_at": "2027-01-01T21:53:07.046Z",
       "data_source_type": "api"
     },
     {
@@ -3267,7 +3096,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:58.085Z",
+      "fetched_at": "2027-01-01T21:53:07.583Z",
       "data_source_type": "api"
     },
     {
@@ -3368,7 +3197,7 @@
           "rent_note": "공고문 참조"
         }
       ],
-      "fetched_at": "2027-01-01T14:06:00.193Z",
+      "fetched_at": "2027-01-01T21:53:09.474Z",
       "data_source_type": "api"
     },
     {
@@ -3528,7 +3357,7 @@
           "rent_note": "공고문 참조"
         }
       ],
-      "fetched_at": "2027-01-01T14:06:02.328Z",
+      "fetched_at": "2027-01-01T21:53:11.445Z",
       "data_source_type": "api"
     },
     {
@@ -3564,7 +3393,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:32.109Z",
+      "fetched_at": "2027-01-01T21:52:40.456Z",
       "data_source_type": "api"
     },
     {
@@ -3601,7 +3430,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:32.109Z",
+      "fetched_at": "2027-01-01T21:52:40.456Z",
       "data_source_type": "api"
     },
     {
@@ -3634,7 +3463,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:32.130Z",
+      "fetched_at": "2027-01-01T21:52:40.467Z",
       "data_source_type": "api"
     },
     {
@@ -3678,7 +3507,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:57.930Z",
+      "fetched_at": "2027-01-01T21:53:10.791Z",
       "data_source_type": "scrape"
     },
     {
@@ -3758,7 +3587,7 @@
         {},
         {}
       ],
-      "fetched_at": "2027-01-01T14:05:42.327Z",
+      "fetched_at": "2027-01-01T21:52:51.900Z",
       "data_source_type": "api",
       "ai_analysis": {
         "price_and_finance": {
@@ -3909,7 +3738,7 @@
           "rent_note": "공고문 참조"
         }
       ],
-      "fetched_at": "2027-01-01T14:05:56.108Z",
+      "fetched_at": "2027-01-01T21:53:05.484Z",
       "data_source_type": "api"
     },
     {
@@ -3946,7 +3775,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:32.109Z",
+      "fetched_at": "2027-01-01T21:52:40.456Z",
       "data_source_type": "api"
     },
     {
@@ -3983,7 +3812,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:32.109Z",
+      "fetched_at": "2027-01-01T21:52:40.456Z",
       "data_source_type": "api"
     },
     {
@@ -4020,7 +3849,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:32.109Z",
+      "fetched_at": "2027-01-01T21:52:40.456Z",
       "data_source_type": "api"
     },
     {
@@ -4074,7 +3903,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:43.293Z",
+      "fetched_at": "2027-01-01T21:52:52.454Z",
       "data_source_type": "api"
     },
     {
@@ -4137,7 +3966,7 @@
         {},
         {}
       ],
-      "fetched_at": "2027-01-01T14:05:26.064Z",
+      "fetched_at": "2027-01-01T21:52:35.823Z",
       "data_source_type": "api"
     },
     {
@@ -4200,7 +4029,7 @@
         {},
         {}
       ],
-      "fetched_at": "2027-01-01T14:05:26.667Z",
+      "fetched_at": "2027-01-01T21:52:36.408Z",
       "data_source_type": "api"
     },
     {
@@ -4254,7 +4083,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:27.350Z",
+      "fetched_at": "2027-01-01T21:52:37.145Z",
       "data_source_type": "api"
     },
     {
@@ -4310,177 +4139,7 @@
       "unit_types": [
         {}
       ],
-      "fetched_at": "2027-01-01T14:05:31.568Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "lh-2015122300021269",
-      "source_agency": "LH",
-      "source_notice_id": "2015122300021269",
-      "title": "[기존임차인]세종시 분양전환형 든든전세주택 입주자 모집공고",
-      "notice_type": "주거복지 · 매입임대",
-      "region_sido": "세종",
-      "region_sigungu": null,
-      "address_detail": null,
-      "household_count": null,
-      "area_range": null,
-      "supply_kind": "임대",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2027.01.11",
-      "apply_end_date": "2027.01.13",
-      "announce_date": "2026.12.30",
-      "winner_date": "2027.02.22",
-      "move_in_date": null,
-      "contact_phone": "",
-      "contact_address": "",
-      "contact_note": "",
-      "etc_note": null,
-      "status": "공고중",
-      "special_supply_tags": [],
-      "detail_url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021269&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-      "attachment_urls": [
-        {
-          "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70223400",
-          "label": "기타 첨부파일",
-          "name": "[기존임차인]26년12월분양전환형든든전세매입임대주택주택목록(고운동2083).xlsx"
-        },
-        {
-          "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70225922",
-          "label": "공고문(hwp)",
-          "name": "★[기존임차인]세종시분양전환형든든전세주택입주자모집공고문.hwpx"
-        },
-        {
-          "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70225925",
-          "label": "공고문(PDF)",
-          "name": "★[기존임차인]세종시분양전환형든든전세주택입주자모집공고문.pdf"
-        },
-        {
-          "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70227107",
-          "label": "기타 첨부파일",
-          "name": "분양전환형든든전세주택_QnA.hwpx"
-        }
-      ],
-      "image_urls": [],
-      "unit_types": [
-        {}
-      ],
-      "fetched_at": "2027-01-01T14:05:32.034Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "lh-2015122300021268",
-      "source_agency": "LH",
-      "source_notice_id": "2015122300021268",
-      "title": "세종시 분양전환형 든든전세주택 입주자 모집공고",
-      "notice_type": "주거복지 · 매입임대",
-      "region_sido": "세종",
-      "region_sigungu": null,
-      "address_detail": null,
-      "household_count": null,
-      "area_range": null,
-      "supply_kind": "임대",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2027.01.11",
-      "apply_end_date": "2027.01.13",
-      "announce_date": "2026.12.30",
-      "winner_date": "2027.02.22",
-      "move_in_date": null,
-      "contact_phone": "",
-      "contact_address": "",
-      "contact_note": "",
-      "etc_note": null,
-      "status": "정정공고중",
-      "special_supply_tags": [],
-      "detail_url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021268&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-      "attachment_urls": [
-        {
-          "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70223443",
-          "label": "기타 첨부파일",
-          "name": "26년12월분양전환형든든전세매입임대주택주택목록(고운동2083).xlsx"
-        },
-        {
-          "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70225913",
-          "label": "공고문(hwp)",
-          "name": "★세종시분양전환형든든전세주택입주자모집공고문.hwpx"
-        },
-        {
-          "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70225914",
-          "label": "공고문(PDF)",
-          "name": "★세종시분양전환형든든전세주택입주자모집공고문.pdf"
-        },
-        {
-          "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70227006",
-          "label": "기타 첨부파일",
-          "name": "분양전환형든든전세주택_QnA.hwpx"
-        }
-      ],
-      "image_urls": [],
-      "unit_types": [
-        {}
-      ],
-      "fetched_at": "2027-01-01T14:05:32.483Z",
-      "data_source_type": "api"
-    },
-    {
-      "id": "lh-2015122300021260",
-      "source_agency": "LH",
-      "source_notice_id": "2015122300021260",
-      "title": "[경기 군포·안산시] 26년 3차 기숙사형 청년주택 예비입주자 모집공고",
-      "notice_type": "주거복지 · 매입임대",
-      "region_sido": "경기도",
-      "region_sigungu": null,
-      "address_detail": null,
-      "household_count": null,
-      "area_range": null,
-      "supply_kind": "임대",
-      "deposit_range": null,
-      "monthly_rent_range": null,
-      "price_range": null,
-      "apply_start_date": "2027.01.11",
-      "apply_end_date": "2027.01.13",
-      "announce_date": "2026.12.30",
-      "winner_date": "2027.03.19",
-      "move_in_date": null,
-      "contact_phone": "",
-      "contact_address": "",
-      "contact_note": "",
-      "etc_note": null,
-      "status": "공고중",
-      "special_supply_tags": [],
-      "detail_url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021260&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-      "attachment_urls": [
-        {
-          "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70209261",
-          "label": "공고문(hwp)",
-          "name": "26년3차경기남부지역본부기숙사형청년주택예비입주자모집공고문.hwpx"
-        },
-        {
-          "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70209262",
-          "label": "공고문(PDF)",
-          "name": "26년3차경기남부지역본부기숙사형청년주택예비입주자모집공고문.pdf"
-        },
-        {
-          "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70209319",
-          "label": "기타 첨부파일",
-          "name": "26년3차기숙사형공고주택내역_게시용.xlsx"
-        },
-        {
-          "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70205476",
-          "label": "기타 첨부파일",
-          "name": "기숙사형청년주택_QnA.hwpx"
-        }
-      ],
-      "image_urls": [],
-      "unit_types": [
-        {},
-        {},
-        {}
-      ],
-      "fetched_at": "2027-01-01T14:05:34.717Z",
+      "fetched_at": "2027-01-01T21:52:40.098Z",
       "data_source_type": "api"
     },
     {
@@ -4534,7 +4193,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:36.075Z",
+      "fetched_at": "2027-01-01T21:52:41.568Z",
       "data_source_type": "api"
     },
     {
@@ -4591,7 +4250,7 @@
         {},
         {}
       ],
-      "fetched_at": "2027-01-01T14:05:36.542Z",
+      "fetched_at": "2027-01-01T21:52:42.076Z",
       "data_source_type": "api"
     },
     {
@@ -4650,7 +4309,177 @@
         {},
         {}
       ],
-      "fetched_at": "2027-01-01T14:05:37.032Z",
+      "fetched_at": "2027-01-01T21:52:42.601Z",
+      "data_source_type": "api"
+    },
+    {
+      "id": "lh-2015122300021269",
+      "source_agency": "LH",
+      "source_notice_id": "2015122300021269",
+      "title": "[기존임차인]세종시 분양전환형 든든전세주택 입주자 모집공고",
+      "notice_type": "주거복지 · 매입임대",
+      "region_sido": "세종",
+      "region_sigungu": null,
+      "address_detail": null,
+      "household_count": null,
+      "area_range": null,
+      "supply_kind": "임대",
+      "deposit_range": null,
+      "monthly_rent_range": null,
+      "price_range": null,
+      "apply_start_date": "2027.01.11",
+      "apply_end_date": "2027.01.13",
+      "announce_date": "2026.12.30",
+      "winner_date": "2027.02.22",
+      "move_in_date": null,
+      "contact_phone": "",
+      "contact_address": "",
+      "contact_note": "",
+      "etc_note": null,
+      "status": "공고중",
+      "special_supply_tags": [],
+      "detail_url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021269&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+      "attachment_urls": [
+        {
+          "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70223400",
+          "label": "기타 첨부파일",
+          "name": "[기존임차인]26년12월분양전환형든든전세매입임대주택주택목록(고운동2083).xlsx"
+        },
+        {
+          "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70225922",
+          "label": "공고문(hwp)",
+          "name": "★[기존임차인]세종시분양전환형든든전세주택입주자모집공고문.hwpx"
+        },
+        {
+          "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70225925",
+          "label": "공고문(PDF)",
+          "name": "★[기존임차인]세종시분양전환형든든전세주택입주자모집공고문.pdf"
+        },
+        {
+          "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70227107",
+          "label": "기타 첨부파일",
+          "name": "분양전환형든든전세주택_QnA.hwpx"
+        }
+      ],
+      "image_urls": [],
+      "unit_types": [
+        {}
+      ],
+      "fetched_at": "2027-01-01T21:52:43.087Z",
+      "data_source_type": "api"
+    },
+    {
+      "id": "lh-2015122300021268",
+      "source_agency": "LH",
+      "source_notice_id": "2015122300021268",
+      "title": "세종시 분양전환형 든든전세주택 입주자 모집공고",
+      "notice_type": "주거복지 · 매입임대",
+      "region_sido": "세종",
+      "region_sigungu": null,
+      "address_detail": null,
+      "household_count": null,
+      "area_range": null,
+      "supply_kind": "임대",
+      "deposit_range": null,
+      "monthly_rent_range": null,
+      "price_range": null,
+      "apply_start_date": "2027.01.11",
+      "apply_end_date": "2027.01.13",
+      "announce_date": "2026.12.30",
+      "winner_date": "2027.02.22",
+      "move_in_date": null,
+      "contact_phone": "",
+      "contact_address": "",
+      "contact_note": "",
+      "etc_note": null,
+      "status": "정정공고중",
+      "special_supply_tags": [],
+      "detail_url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021268&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+      "attachment_urls": [
+        {
+          "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70223443",
+          "label": "기타 첨부파일",
+          "name": "26년12월분양전환형든든전세매입임대주택주택목록(고운동2083).xlsx"
+        },
+        {
+          "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70225913",
+          "label": "공고문(hwp)",
+          "name": "★세종시분양전환형든든전세주택입주자모집공고문.hwpx"
+        },
+        {
+          "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70225914",
+          "label": "공고문(PDF)",
+          "name": "★세종시분양전환형든든전세주택입주자모집공고문.pdf"
+        },
+        {
+          "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70227006",
+          "label": "기타 첨부파일",
+          "name": "분양전환형든든전세주택_QnA.hwpx"
+        }
+      ],
+      "image_urls": [],
+      "unit_types": [
+        {}
+      ],
+      "fetched_at": "2027-01-01T21:52:43.603Z",
+      "data_source_type": "api"
+    },
+    {
+      "id": "lh-2015122300021260",
+      "source_agency": "LH",
+      "source_notice_id": "2015122300021260",
+      "title": "[경기 군포·안산시] 26년 3차 기숙사형 청년주택 예비입주자 모집공고",
+      "notice_type": "주거복지 · 매입임대",
+      "region_sido": "경기도",
+      "region_sigungu": null,
+      "address_detail": null,
+      "household_count": null,
+      "area_range": null,
+      "supply_kind": "임대",
+      "deposit_range": null,
+      "monthly_rent_range": null,
+      "price_range": null,
+      "apply_start_date": "2027.01.11",
+      "apply_end_date": "2027.01.13",
+      "announce_date": "2026.12.30",
+      "winner_date": "2027.03.19",
+      "move_in_date": null,
+      "contact_phone": "",
+      "contact_address": "",
+      "contact_note": "",
+      "etc_note": null,
+      "status": "공고중",
+      "special_supply_tags": [],
+      "detail_url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021260&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+      "attachment_urls": [
+        {
+          "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70209261",
+          "label": "공고문(hwp)",
+          "name": "26년3차경기남부지역본부기숙사형청년주택예비입주자모집공고문.hwpx"
+        },
+        {
+          "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70209262",
+          "label": "공고문(PDF)",
+          "name": "26년3차경기남부지역본부기숙사형청년주택예비입주자모집공고문.pdf"
+        },
+        {
+          "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70209319",
+          "label": "기타 첨부파일",
+          "name": "26년3차기숙사형공고주택내역_게시용.xlsx"
+        },
+        {
+          "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70205476",
+          "label": "기타 첨부파일",
+          "name": "기숙사형청년주택_QnA.hwpx"
+        }
+      ],
+      "image_urls": [],
+      "unit_types": [
+        {},
+        {},
+        {}
+      ],
+      "fetched_at": "2027-01-01T21:52:45.785Z",
       "data_source_type": "api"
     },
     {
@@ -4804,7 +4633,7 @@
           "rent_note": "공고문 참조"
         }
       ],
-      "fetched_at": "2027-01-01T14:05:37.466Z",
+      "fetched_at": "2027-01-01T21:52:46.253Z",
       "data_source_type": "api"
     },
     {
@@ -4858,7 +4687,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:37.969Z",
+      "fetched_at": "2027-01-01T21:52:46.835Z",
       "data_source_type": "api"
     },
     {
@@ -4918,7 +4747,7 @@
         {},
         {}
       ],
-      "fetched_at": "2027-01-01T14:05:38.527Z",
+      "fetched_at": "2027-01-01T21:52:47.369Z",
       "data_source_type": "api"
     },
     {
@@ -4976,7 +4805,7 @@
         {},
         {}
       ],
-      "fetched_at": "2027-01-01T14:05:39.069Z",
+      "fetched_at": "2027-01-01T21:52:47.904Z",
       "data_source_type": "api"
     },
     {
@@ -5032,7 +4861,7 @@
       "unit_types": [
         {}
       ],
-      "fetched_at": "2027-01-01T14:05:39.541Z",
+      "fetched_at": "2027-01-01T21:52:48.408Z",
       "data_source_type": "api"
     },
     {
@@ -5083,7 +4912,7 @@
       "unit_types": [
         {}
       ],
-      "fetched_at": "2027-01-01T14:05:41.565Z",
+      "fetched_at": "2027-01-01T21:52:50.630Z",
       "data_source_type": "api"
     },
     {
@@ -5171,7 +5000,7 @@
         {},
         {}
       ],
-      "fetched_at": "2027-01-01T14:05:41.978Z",
+      "fetched_at": "2027-01-01T21:52:51.108Z",
       "data_source_type": "api"
     },
     {
@@ -5208,7 +5037,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:32.109Z",
+      "fetched_at": "2027-01-01T21:52:40.456Z",
       "data_source_type": "api"
     },
     {
@@ -5252,7 +5081,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:57.930Z",
+      "fetched_at": "2027-01-01T21:53:10.791Z",
       "data_source_type": "scrape"
     },
     {
@@ -5319,7 +5148,7 @@
           "rent_note": "공고문 참조"
         }
       ],
-      "fetched_at": "2027-01-01T14:05:40.004Z",
+      "fetched_at": "2027-01-01T21:52:48.935Z",
       "data_source_type": "api"
     },
     {
@@ -5403,7 +5232,7 @@
           "rent_note": "공고문 참조"
         }
       ],
-      "fetched_at": "2027-01-01T14:05:40.443Z",
+      "fetched_at": "2027-01-01T21:52:49.409Z",
       "data_source_type": "api"
     },
     {
@@ -5465,7 +5294,7 @@
           "rent_note": "공고문 참조"
         }
       ],
-      "fetched_at": "2027-01-01T14:05:45.459Z",
+      "fetched_at": "2027-01-01T21:52:53.394Z",
       "data_source_type": "api"
     },
     {
@@ -5514,7 +5343,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:35.134Z",
+      "fetched_at": "2027-01-01T21:52:40.566Z",
       "data_source_type": "api"
     },
     {
@@ -5563,7 +5392,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:35.561Z",
+      "fetched_at": "2027-01-01T21:52:41.011Z",
       "data_source_type": "api"
     },
     {
@@ -5632,7 +5461,7 @@
       "unit_types": [
         {}
       ],
-      "fetched_at": "2027-01-01T14:05:40.795Z",
+      "fetched_at": "2027-01-01T21:52:49.793Z",
       "data_source_type": "api",
       "ai_analysis": {
         "price_and_finance": {
@@ -5698,7 +5527,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:43.717Z",
+      "fetched_at": "2027-01-01T21:52:52.914Z",
       "data_source_type": "api"
     },
     {
@@ -5812,7 +5641,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:57.930Z",
+      "fetched_at": "2027-01-01T21:53:10.791Z",
       "data_source_type": "scrape"
     },
     {
@@ -5907,7 +5736,7 @@
         {},
         {}
       ],
-      "fetched_at": "2027-01-01T14:05:41.145Z",
+      "fetched_at": "2027-01-01T21:52:50.183Z",
       "data_source_type": "api",
       "ai_analysis": {
         "price_and_finance": {
@@ -5965,7 +5794,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:32.109Z",
+      "fetched_at": "2027-01-01T21:52:40.456Z",
       "data_source_type": "api"
     },
     {
@@ -6071,7 +5900,7 @@
           "rent_note": "공고문 참조"
         }
       ],
-      "fetched_at": "2027-01-01T14:05:31.062Z",
+      "fetched_at": "2027-01-01T21:52:39.558Z",
       "data_source_type": "api"
     },
     {
@@ -6108,7 +5937,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:32.109Z",
+      "fetched_at": "2027-01-01T21:52:40.456Z",
       "data_source_type": "api"
     },
     {
@@ -6204,7 +6033,7 @@
           "rent_note": "공고문 참조"
         }
       ],
-      "fetched_at": "2027-01-01T14:05:47.998Z",
+      "fetched_at": "2027-01-01T21:52:57.250Z",
       "data_source_type": "api"
     },
     {
@@ -6263,7 +6092,7 @@
           "rent_note": "공고문 참조"
         }
       ],
-      "fetched_at": "2027-01-01T14:06:08.571Z",
+      "fetched_at": "2027-01-01T21:53:18.550Z",
       "data_source_type": "api"
     },
     {
@@ -6349,7 +6178,7 @@
         {},
         {}
       ],
-      "fetched_at": "2027-01-01T14:05:42.823Z",
+      "fetched_at": "2027-01-01T21:52:51.502Z",
       "data_source_type": "api",
       "ai_analysis": {
         "price_and_finance": {
@@ -6407,7 +6236,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:32.109Z",
+      "fetched_at": "2027-01-01T21:52:40.456Z",
       "data_source_type": "api"
     },
     {
@@ -6443,7 +6272,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:32.109Z",
+      "fetched_at": "2027-01-01T21:52:40.456Z",
       "data_source_type": "api"
     },
     {
@@ -6487,7 +6316,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:57.930Z",
+      "fetched_at": "2027-01-01T21:53:10.791Z",
       "data_source_type": "scrape"
     },
     {
@@ -6565,7 +6394,7 @@
           "rent_note": "공고문 참조"
         }
       ],
-      "fetched_at": "2027-01-01T14:05:47.517Z",
+      "fetched_at": "2027-01-01T21:52:55.516Z",
       "data_source_type": "api"
     },
     {
@@ -6624,8 +6453,30 @@
           "rent_note": "공고문 참조"
         }
       ],
-      "fetched_at": "2027-01-01T14:05:29.371Z",
-      "data_source_type": "api"
+      "fetched_at": "2027-01-01T21:52:39.047Z",
+      "data_source_type": "api",
+      "ai_analysis": {
+        "price_and_finance": {
+          "max_price": "전주평화4(나군 26.37㎡ 기준) 최고 임대보증금 9,996,000원, 월 임대료 142,450원 (가군 최저 임대보증금 2,681,000원, 월 임대료 53,310원)",
+          "payment_schedule": "계약금(계약 시 5%), 잔금(입주 시 95%)",
+          "financing_conditions": null
+        },
+        "qualification_and_conditions": {
+          "residence_requirement": "입주자모집공고일(2027.01.01.) 현재 전주시에 거주하고 주민등록이 등재된 성년자",
+          "home_ownership": "무주택세대구성원 (세대에 속한 전원이 무주택)",
+          "restrictions": "불법양도·전대자 입주자격 제한(적발 후 4년 미경과자 불가), 동일유형 예비입주자 중복선정 불가, 기존 임대주택 거주자는 입주 전 기존 주택 명도 필요"
+        },
+        "supply_and_selection": {
+          "supply_types": "영구임대주택 예비입주자(전용 26㎡ 상시모집), 일반공급(1순위, 2순위)",
+          "selection_method": "순위별 우선 선정 후 동일순위 내 경쟁 시 배점 합산 -> 전주시 전입일자가 오래된 자 -> 세대구성원 수가 많은 자 -> 신청자 연령이 높은 자 -> 추첨 순"
+        },
+        "location_and_complex": {
+          "location_info": "전북특별자치도 전주시 완산구 덕적골2길 25, 22 (평화주공1단지 / 중앙난방, 복도식), 전북특별자치도 전주시 완산구 모악로 4726 (평화주공4단지 / 중앙난방, 복도식)",
+          "move_in_date": "공가 발생 시 예비입주자 순번에 따라 개별 안내 후 계약 체결 및 입주 (실제 입주까지 상당기간 소요 가능)"
+        },
+        "analyzed_at": "2027-01-01T21:55:04.552Z",
+        "source_pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70252285"
+      }
     },
     {
       "id": "gh-509",
@@ -6658,7 +6509,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:26.303Z",
+      "fetched_at": "2027-01-01T21:52:36.783Z",
       "data_source_type": "file"
     },
     {
@@ -6692,7 +6543,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:26.303Z",
+      "fetched_at": "2027-01-01T21:52:36.783Z",
       "data_source_type": "file"
     },
     {
@@ -6726,7 +6577,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:26.303Z",
+      "fetched_at": "2027-01-01T21:52:36.783Z",
       "data_source_type": "file"
     },
     {
@@ -6760,7 +6611,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:26.304Z",
+      "fetched_at": "2027-01-01T21:52:36.783Z",
       "data_source_type": "file"
     },
     {
@@ -6794,7 +6645,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:26.304Z",
+      "fetched_at": "2027-01-01T21:52:36.783Z",
       "data_source_type": "file"
     },
     {
@@ -6828,7 +6679,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:26.304Z",
+      "fetched_at": "2027-01-01T21:52:36.783Z",
       "data_source_type": "file"
     },
     {
@@ -6862,7 +6713,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:26.304Z",
+      "fetched_at": "2027-01-01T21:52:36.783Z",
       "data_source_type": "file"
     },
     {
@@ -6896,7 +6747,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:26.304Z",
+      "fetched_at": "2027-01-01T21:52:36.783Z",
       "data_source_type": "file"
     },
     {
@@ -6930,7 +6781,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:26.304Z",
+      "fetched_at": "2027-01-01T21:52:36.783Z",
       "data_source_type": "file"
     },
     {
@@ -6964,7 +6815,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:26.304Z",
+      "fetched_at": "2027-01-01T21:52:36.783Z",
       "data_source_type": "file"
     },
     {
@@ -6998,7 +6849,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:26.304Z",
+      "fetched_at": "2027-01-01T21:52:36.783Z",
       "data_source_type": "file"
     },
     {
@@ -7032,7 +6883,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:26.304Z",
+      "fetched_at": "2027-01-01T21:52:36.783Z",
       "data_source_type": "file"
     },
     {
@@ -7066,7 +6917,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:26.304Z",
+      "fetched_at": "2027-01-01T21:52:36.783Z",
       "data_source_type": "file"
     },
     {
@@ -7100,7 +6951,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:26.304Z",
+      "fetched_at": "2027-01-01T21:52:36.783Z",
       "data_source_type": "file"
     },
     {
@@ -7134,7 +6985,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:26.304Z",
+      "fetched_at": "2027-01-01T21:52:36.784Z",
       "data_source_type": "file"
     },
     {
@@ -7168,7 +7019,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:26.304Z",
+      "fetched_at": "2027-01-01T21:52:36.784Z",
       "data_source_type": "file"
     },
     {
@@ -7202,7 +7053,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:26.304Z",
+      "fetched_at": "2027-01-01T21:52:36.784Z",
       "data_source_type": "file"
     },
     {
@@ -7236,7 +7087,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:26.304Z",
+      "fetched_at": "2027-01-01T21:52:36.784Z",
       "data_source_type": "file"
     },
     {
@@ -7270,7 +7121,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:26.304Z",
+      "fetched_at": "2027-01-01T21:52:36.784Z",
       "data_source_type": "file"
     },
     {
@@ -7304,7 +7155,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:26.304Z",
+      "fetched_at": "2027-01-01T21:52:36.784Z",
       "data_source_type": "file"
     },
     {
@@ -7338,7 +7189,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:26.304Z",
+      "fetched_at": "2027-01-01T21:52:36.784Z",
       "data_source_type": "file"
     },
     {
@@ -7372,7 +7223,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:26.304Z",
+      "fetched_at": "2027-01-01T21:52:36.784Z",
       "data_source_type": "file"
     },
     {
@@ -7406,7 +7257,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:26.304Z",
+      "fetched_at": "2027-01-01T21:52:36.784Z",
       "data_source_type": "file"
     },
     {
@@ -7440,7 +7291,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:26.304Z",
+      "fetched_at": "2027-01-01T21:52:36.784Z",
       "data_source_type": "file"
     },
     {
@@ -7474,7 +7325,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:26.304Z",
+      "fetched_at": "2027-01-01T21:52:36.784Z",
       "data_source_type": "file"
     },
     {
@@ -7508,7 +7359,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:26.304Z",
+      "fetched_at": "2027-01-01T21:52:36.784Z",
       "data_source_type": "file"
     },
     {
@@ -7542,7 +7393,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:26.304Z",
+      "fetched_at": "2027-01-01T21:52:36.784Z",
       "data_source_type": "file"
     },
     {
@@ -7576,7 +7427,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:26.304Z",
+      "fetched_at": "2027-01-01T21:52:36.784Z",
       "data_source_type": "file"
     },
     {
@@ -7610,7 +7461,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:26.304Z",
+      "fetched_at": "2027-01-01T21:52:36.784Z",
       "data_source_type": "file"
     },
     {
@@ -7644,7 +7495,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:26.304Z",
+      "fetched_at": "2027-01-01T21:52:36.784Z",
       "data_source_type": "file"
     },
     {
@@ -7678,7 +7529,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:26.304Z",
+      "fetched_at": "2027-01-01T21:52:36.784Z",
       "data_source_type": "file"
     },
     {
@@ -7712,7 +7563,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:26.304Z",
+      "fetched_at": "2027-01-01T21:52:36.784Z",
       "data_source_type": "file"
     },
     {
@@ -7746,7 +7597,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:26.304Z",
+      "fetched_at": "2027-01-01T21:52:36.784Z",
       "data_source_type": "file"
     },
     {
@@ -7780,7 +7631,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:26.304Z",
+      "fetched_at": "2027-01-01T21:52:36.784Z",
       "data_source_type": "file"
     },
     {
@@ -7814,7 +7665,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:26.304Z",
+      "fetched_at": "2027-01-01T21:52:36.784Z",
       "data_source_type": "file"
     },
     {
@@ -7848,7 +7699,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:26.304Z",
+      "fetched_at": "2027-01-01T21:52:36.784Z",
       "data_source_type": "file"
     },
     {
@@ -7882,7 +7733,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:26.304Z",
+      "fetched_at": "2027-01-01T21:52:36.784Z",
       "data_source_type": "file"
     },
     {
@@ -7916,7 +7767,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:26.304Z",
+      "fetched_at": "2027-01-01T21:52:36.784Z",
       "data_source_type": "file"
     },
     {
@@ -7950,7 +7801,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:26.304Z",
+      "fetched_at": "2027-01-01T21:52:36.784Z",
       "data_source_type": "file"
     },
     {
@@ -7984,7 +7835,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:26.304Z",
+      "fetched_at": "2027-01-01T21:52:36.784Z",
       "data_source_type": "file"
     },
     {
@@ -8018,7 +7869,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:26.304Z",
+      "fetched_at": "2027-01-01T21:52:36.784Z",
       "data_source_type": "file"
     },
     {
@@ -8052,7 +7903,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:26.305Z",
+      "fetched_at": "2027-01-01T21:52:36.784Z",
       "data_source_type": "file"
     },
     {
@@ -8086,7 +7937,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:26.305Z",
+      "fetched_at": "2027-01-01T21:52:36.784Z",
       "data_source_type": "file"
     },
     {
@@ -8120,7 +7971,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:26.305Z",
+      "fetched_at": "2027-01-01T21:52:36.784Z",
       "data_source_type": "file"
     },
     {
@@ -8154,7 +8005,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:26.305Z",
+      "fetched_at": "2027-01-01T21:52:36.784Z",
       "data_source_type": "file"
     },
     {
@@ -8188,7 +8039,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:26.306Z",
+      "fetched_at": "2027-01-01T21:52:36.785Z",
       "data_source_type": "file"
     },
     {
@@ -8222,7 +8073,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:26.306Z",
+      "fetched_at": "2027-01-01T21:52:36.786Z",
       "data_source_type": "file"
     },
     {
@@ -8271,7 +8122,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:57.930Z",
+      "fetched_at": "2027-01-01T21:53:10.791Z",
       "data_source_type": "scrape"
     },
     {
@@ -8310,7 +8161,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:57.930Z",
+      "fetched_at": "2027-01-01T21:53:10.791Z",
       "data_source_type": "scrape"
     },
     {
@@ -8379,7 +8230,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:57.930Z",
+      "fetched_at": "2027-01-01T21:53:10.791Z",
       "data_source_type": "scrape"
     },
     {
@@ -8433,7 +8284,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:57.930Z",
+      "fetched_at": "2027-01-01T21:53:10.791Z",
       "data_source_type": "scrape"
     },
     {
@@ -8472,7 +8323,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:57.930Z",
+      "fetched_at": "2027-01-01T21:53:10.791Z",
       "data_source_type": "scrape"
     },
     {
@@ -8511,7 +8362,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:57.930Z",
+      "fetched_at": "2027-01-01T21:53:10.791Z",
       "data_source_type": "scrape"
     },
     {
@@ -8565,7 +8416,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:57.930Z",
+      "fetched_at": "2027-01-01T21:53:10.791Z",
       "data_source_type": "scrape"
     },
     {
@@ -8604,7 +8455,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:57.930Z",
+      "fetched_at": "2027-01-01T21:53:10.791Z",
       "data_source_type": "scrape"
     },
     {
@@ -8658,7 +8509,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:57.930Z",
+      "fetched_at": "2027-01-01T21:53:10.791Z",
       "data_source_type": "scrape"
     },
     {
@@ -8712,7 +8563,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:57.930Z",
+      "fetched_at": "2027-01-01T21:53:10.791Z",
       "data_source_type": "scrape"
     },
     {
@@ -8761,7 +8612,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:57.930Z",
+      "fetched_at": "2027-01-01T21:53:10.791Z",
       "data_source_type": "scrape"
     },
     {
@@ -8830,7 +8681,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:57.930Z",
+      "fetched_at": "2027-01-01T21:53:10.791Z",
       "data_source_type": "scrape"
     },
     {
@@ -8879,7 +8730,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:57.930Z",
+      "fetched_at": "2027-01-01T21:53:10.791Z",
       "data_source_type": "scrape"
     },
     {
@@ -8923,7 +8774,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:57.930Z",
+      "fetched_at": "2027-01-01T21:53:10.791Z",
       "data_source_type": "scrape"
     },
     {
@@ -9002,7 +8853,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:57.930Z",
+      "fetched_at": "2027-01-01T21:53:10.791Z",
       "data_source_type": "scrape"
     },
     {
@@ -9051,7 +8902,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:57.930Z",
+      "fetched_at": "2027-01-01T21:53:10.791Z",
       "data_source_type": "scrape"
     },
     {
@@ -9100,7 +8951,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:57.930Z",
+      "fetched_at": "2027-01-01T21:53:10.791Z",
       "data_source_type": "scrape"
     },
     {
@@ -9139,7 +8990,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:57.930Z",
+      "fetched_at": "2027-01-01T21:53:10.791Z",
       "data_source_type": "scrape"
     },
     {
@@ -9183,7 +9034,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:57.930Z",
+      "fetched_at": "2027-01-01T21:53:10.791Z",
       "data_source_type": "scrape"
     },
     {
@@ -9216,7 +9067,7 @@
       "attachment_urls": [],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:57.930Z",
+      "fetched_at": "2027-01-01T21:53:10.791Z",
       "data_source_type": "scrape"
     },
     {
@@ -9280,7 +9131,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:57.930Z",
+      "fetched_at": "2027-01-01T21:53:10.791Z",
       "data_source_type": "scrape"
     },
     {
@@ -9324,7 +9175,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:57.930Z",
+      "fetched_at": "2027-01-01T21:53:10.791Z",
       "data_source_type": "scrape"
     },
     {
@@ -9373,7 +9224,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:57.930Z",
+      "fetched_at": "2027-01-01T21:53:10.791Z",
       "data_source_type": "scrape"
     },
     {
@@ -9427,7 +9278,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:57.930Z",
+      "fetched_at": "2027-01-01T21:53:10.791Z",
       "data_source_type": "scrape"
     },
     {
@@ -9466,7 +9317,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:57.930Z",
+      "fetched_at": "2027-01-01T21:53:10.791Z",
       "data_source_type": "scrape"
     },
     {
@@ -9505,7 +9356,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:57.930Z",
+      "fetched_at": "2027-01-01T21:53:10.791Z",
       "data_source_type": "scrape"
     },
     {
@@ -9549,7 +9400,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:57.930Z",
+      "fetched_at": "2027-01-01T21:53:10.791Z",
       "data_source_type": "scrape"
     },
     {
@@ -9613,7 +9464,7 @@
       ],
       "image_urls": [],
       "unit_types": [],
-      "fetched_at": "2027-01-01T14:05:57.930Z",
+      "fetched_at": "2027-01-01T21:53:10.791Z",
       "data_source_type": "scrape"
     }
   ]
